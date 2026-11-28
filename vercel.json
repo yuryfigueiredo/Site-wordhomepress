@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "moon-aerogel-answers-a-cost-question-before-a-conductivity-one"
+        }
+      ],
+      "destination": "/a-moon-aerogel-answers-a-cost-question-before-a-conductivity-one.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "late-apple-deals-report-channel-trouble-before-savings"
         }
       ],
