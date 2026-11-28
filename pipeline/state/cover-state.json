@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "broken-heat-records-test-the-archive",
+  "currentCoverId": "moon-aerogel-answers-a-cost-question-before-a-conductivity-one",
   "changes": [
-    {
-      "at": "2026-11-14T15:29:06.424Z",
-      "dia": "2026-11-14",
-      "rodada": "2026-11-14T12:23",
-      "id": "little-red-dots-black-hole-hypothesis",
-      "tipo": "rotacionada",
-      "era": "nasa-stakes-ten-billion-dollars-lunar-infrastructure"
-    },
     {
       "at": "2026-11-14T20:49:15.369Z",
       "dia": "2026-11-14",
@@ -648,6 +640,14 @@
       "id": "broken-heat-records-test-the-archive",
       "tipo": "rotacionada",
       "era": "smart-telescope-discount-forces-a-skipped-comparison"
+    },
+    {
+      "at": "2026-11-28T17:23:31.482Z",
+      "dia": "2026-11-28",
+      "rodada": "2026-11-28T14:23",
+      "id": "moon-aerogel-answers-a-cost-question-before-a-conductivity-one",
+      "tipo": "do dia",
+      "era": "broken-heat-records-test-the-archive"
     }
   ],
   "capaVistas": [
@@ -718,6 +718,7 @@
     "black-friday-smart-home-deal-pages-count-stock-not-software",
     "moon-salad-trials-measure-the-chamber-not-the-crop",
     "broken-heat-records-test-the-archive",
-    "smart-telescope-discount-forces-a-skipped-comparison"
+    "smart-telescope-discount-forces-a-skipped-comparison",
+    "moon-aerogel-answers-a-cost-question-before-a-conductivity-one"
   ]
 }
