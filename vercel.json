@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "a-smart-telescope-deal-list-reports-how-few-were-tested"
+        }
+      ],
+      "destination": "/a-a-smart-telescope-deal-list-reports-how-few-were-tested.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion"
         }
       ],

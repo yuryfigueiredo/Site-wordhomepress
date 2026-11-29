@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:27:39.095Z",
+  "updated": "2026-11-29T05:27:03.634Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -765,14 +765,16 @@
       "outcome": "publicada",
       "at": "2026-11-29T01:27:39.093Z",
       "id": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion"
+    },
+    "https://www.space.com/stargazing/skywatching-kit/every-smart-telescope-weve-reviewed-and-highly-rate-that-is-cheaper-for-black-friday-full-list": {
+      "slug": "five-of-our-highest-rated-smart-telescopes-are-still-on-sale-aft",
+      "topic": "Five of our highest rated smart telescopes are still on sale after Black Friday — full list",
+      "outcome": "publicada",
+      "at": "2026-11-29T05:27:03.632Z",
+      "id": "a-smart-telescope-deal-list-reports-how-few-were-tested"
     }
   },
   "publishes": [
-    {
-      "id": "manufactured-water-has-to-be-kept-in-rock",
-      "at": "2026-11-16T05:34:29.305Z",
-      "score": 6.8
-    },
     {
       "id": "a-solar-magnetic-pattern-is-a-method-claim-first",
       "at": "2026-11-16T09:27:53.394Z",
@@ -1066,6 +1068,11 @@
     {
       "id": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion",
       "at": "2026-11-29T01:27:39.093Z",
+      "score": 6.8
+    },
+    {
+      "id": "a-smart-telescope-deal-list-reports-how-few-were-tested",
+      "at": "2026-11-29T05:27:03.632Z",
       "score": 6.8
     }
   ]
