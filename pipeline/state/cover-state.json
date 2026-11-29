@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion",
+  "currentCoverId": "james-webb-nearly-pristine-galaxy-rests-on-an-absence",
   "changes": [
-    {
-      "at": "2026-11-15T09:32:11.236Z",
-      "dia": "2026-11-15",
-      "rodada": "2026-11-15T06:23",
-      "id": "alien-invasions-promise-a-fight-and-the-warning-has-none",
-      "tipo": "do dia",
-      "era": "new-method-measures-microplastics-in-the-air-using-an-uncrewed-a"
-    },
     {
       "at": "2026-11-15T13:35:15.910Z",
       "dia": "2026-11-15",
@@ -648,6 +640,14 @@
       "id": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion",
       "tipo": "rotacionada",
       "era": "a-smart-telescope-deal-list-reports-how-few-were-tested"
+    },
+    {
+      "at": "2026-11-29T13:34:50.809Z",
+      "dia": "2026-11-29",
+      "rodada": "2026-11-29T10:23",
+      "id": "james-webb-nearly-pristine-galaxy-rests-on-an-absence",
+      "tipo": "do dia",
+      "era": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion"
     }
   ],
   "capaVistas": [
@@ -721,6 +721,7 @@
     "smart-telescope-discount-forces-a-skipped-comparison",
     "moon-aerogel-answers-a-cost-question-before-a-conductivity-one",
     "event-horizon-telescope-pairs-a-jets-shape-with-its-motion",
-    "a-smart-telescope-deal-list-reports-how-few-were-tested"
+    "a-smart-telescope-deal-list-reports-how-few-were-tested",
+    "james-webb-nearly-pristine-galaxy-rests-on-an-absence"
   ]
 }

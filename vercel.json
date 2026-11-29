@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "james-webb-nearly-pristine-galaxy-rests-on-an-absence"
+        }
+      ],
+      "destination": "/a-james-webb-nearly-pristine-galaxy-rests-on-an-absence.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "birdbuddy-feeders-held-their-black-friday-price"
         }
       ],

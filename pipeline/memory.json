@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:29:38.919Z",
+  "updated": "2026-11-29T13:34:51.891Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -779,14 +779,16 @@
       "outcome": "publicada",
       "at": "2026-11-29T09:29:38.917Z",
       "id": "birdbuddy-feeders-held-their-black-friday-price"
+    },
+    "https://www.sciencedaily.com/releases/2026/11/261126063322.htm": {
+      "slug": "james-webb-discovers-a-nearly-pristine-galaxy-from-13-billion-ye",
+      "topic": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+      "outcome": "publicada",
+      "at": "2026-11-29T13:34:51.890Z",
+      "id": "james-webb-nearly-pristine-galaxy-rests-on-an-absence"
     }
   },
   "publishes": [
-    {
-      "id": "https-www-theverge-com-tech-1034083-audible-audio-discovery-ai-f",
-      "at": "2026-11-16T15:32:43.941Z",
-      "score": 7.8
-    },
     {
       "id": "neuromancer-tv-series-story-william-gibson-couldnt-fit-book",
       "at": "2026-11-16T21:33:43.140Z",
@@ -1081,6 +1083,11 @@
       "id": "birdbuddy-feeders-held-their-black-friday-price",
       "at": "2026-11-29T09:29:38.917Z",
       "score": 6.3
+    },
+    {
+      "id": "james-webb-nearly-pristine-galaxy-rests-on-an-absence",
+      "at": "2026-11-29T13:34:51.890Z",
+      "score": 6.8
     }
   ]
 }
