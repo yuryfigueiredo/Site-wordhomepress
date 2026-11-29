@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-11-28T16:34:22.450Z",
+  "updated": "2026-11-29T01:27:39.088Z",
   "runs": {
     "analyst": {
-      "id": "moon-aerogel-answers-a-cost-question-before-a-conductivity-one",
-      "date": "2026-11-28",
-      "opening_move": "dated_fact",
-      "ending_move": "verification",
-      "title_pattern": "moon aerogel answers a",
+      "id": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion",
+      "date": "2026-11-29",
+      "opening_move": "correction",
+      "ending_move": "flat_statement",
+      "title_pattern": "event horizon telescope turns",
       "humor_lines": 1
     },
     "lab": {

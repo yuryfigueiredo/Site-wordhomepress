@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "smart-telescope-discount-forces-a-skipped-comparison",
+  "currentCoverId": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion",
   "changes": [
-    {
-      "at": "2026-11-14T23:23:42.064Z",
-      "dia": "2026-11-14",
-      "rodada": "2026-11-14T20:23",
-      "id": "james-webb-telescope-reveals-giant-exoplanet",
-      "tipo": "rotacionada",
-      "era": "m-john-harrison-booker-prize-win"
-    },
     {
       "at": "2026-11-15T01:38:40.040Z",
       "dia": "2026-11-14",
@@ -648,6 +640,14 @@
       "id": "smart-telescope-discount-forces-a-skipped-comparison",
       "tipo": "rotacionada",
       "era": "moon-aerogel-answers-a-cost-question-before-a-conductivity-one"
+    },
+    {
+      "at": "2026-11-29T01:27:38.022Z",
+      "dia": "2026-11-28",
+      "rodada": "2026-11-28T22:23",
+      "id": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion",
+      "tipo": "do dia",
+      "era": "smart-telescope-discount-forces-a-skipped-comparison"
     }
   ],
   "capaVistas": [
@@ -719,6 +719,7 @@
     "moon-salad-trials-measure-the-chamber-not-the-crop",
     "broken-heat-records-test-the-archive",
     "smart-telescope-discount-forces-a-skipped-comparison",
-    "moon-aerogel-answers-a-cost-question-before-a-conductivity-one"
+    "moon-aerogel-answers-a-cost-question-before-a-conductivity-one",
+    "event-horizon-telescope-pairs-a-jets-shape-with-its-motion"
   ]
 }

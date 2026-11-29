@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T16:34:22.453Z",
+  "updated": "2026-11-29T01:27:39.095Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -758,14 +758,16 @@
       "outcome": "publicada",
       "at": "2026-11-28T16:34:22.452Z",
       "id": "moon-aerogel-answers-a-cost-question-before-a-conductivity-one"
+    },
+    "https://phys.org/news/2026-11-event-horizon-telescope-views-dynamics.html": {
+      "slug": "event-horizon-telescope-views-the-dynamics-and-geometry-of-a-bla",
+      "topic": "Event Horizon Telescope views the dynamics and geometry of a black hole jet in extreme detail",
+      "outcome": "publicada",
+      "at": "2026-11-29T01:27:39.093Z",
+      "id": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion"
     }
   },
   "publishes": [
-    {
-      "id": "slow-radio-clock-points-at-an-unseen-companion",
-      "at": "2026-11-16T01:29:03.676Z",
-      "score": 6.8
-    },
     {
       "id": "manufactured-water-has-to-be-kept-in-rock",
       "at": "2026-11-16T05:34:29.305Z",
@@ -1060,6 +1062,11 @@
       "id": "moon-aerogel-answers-a-cost-question-before-a-conductivity-one",
       "at": "2026-11-28T16:34:22.452Z",
       "score": 8.5
+    },
+    {
+      "id": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion",
+      "at": "2026-11-29T01:27:39.093Z",
+      "score": 6.8
     }
   ]
 }

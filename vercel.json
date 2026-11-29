@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion"
+        }
+      ],
+      "destination": "/a-event-horizon-telescope-pairs-a-jets-shape-with-its-motion.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "moon-aerogel-answers-a-cost-question-before-a-conductivity-one"
         }
       ],

@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Event Horizon Telescope Turns a Black Hole Jet Into a Shape That Moves</title>
+      <link>https://www.homeworldpress.com/article.html?id=event-horizon-telescope-pairs-a-jets-shape-with-its-motion</link>
+      <description>One headline carries two words the array usually delivers separately, and the pairing is harder than either.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=event-horizon-telescope-pairs-a-jets-shape-with-its-motion</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Moon aerogel answers a cost question before a conductivity one</title>
       <link>https://www.homeworldpress.com/article.html?id=moon-aerogel-answers-a-cost-question-before-a-conductivity-one</link>
@@ -78,14 +86,6 @@
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=redesigned-insertion-enzymes-make-target-choice-the-product</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Discounts on One Black Friday Page All Add Up</title>
-      <link>https://www.homeworldpress.com/article.html?id=black-friday-card-percentages-describe-one-button</link>
-      <description>Seventy-eight product cards reconcile their percentages to the point. Eight of them describe a price the reader should not pay.</description>
-      <category>tech</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=black-friday-card-percentages-describe-one-button</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
