@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu"
+        }
+      ],
+      "destination": "/a-these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "james-webb-nearly-pristine-galaxy-rests-on-an-absence"
         }
       ],

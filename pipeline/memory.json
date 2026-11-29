@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:34:51.891Z",
+  "updated": "2026-11-29T23:31:37.817Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -786,14 +786,14 @@
       "outcome": "publicada",
       "at": "2026-11-29T13:34:51.890Z",
       "id": "james-webb-nearly-pristine-galaxy-rests-on-an-absence"
+    },
+    "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer": {
+      "outcome": "publicada",
+      "at": "2026-11-29T23:31:37.816Z",
+      "id": "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu"
     }
   },
   "publishes": [
-    {
-      "id": "neuromancer-tv-series-story-william-gibson-couldnt-fit-book",
-      "at": "2026-11-16T21:33:43.140Z",
-      "score": 6.8
-    },
     {
       "id": "nasa-million-dollar-moon-base-prize-design-studies",
       "at": "2026-11-17T01:31:47.945Z",
@@ -1088,6 +1088,11 @@
       "id": "james-webb-nearly-pristine-galaxy-rests-on-an-absence",
       "at": "2026-11-29T13:34:51.890Z",
       "score": 6.8
+    },
+    {
+      "id": "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu",
+      "at": "2026-11-29T23:31:37.816Z",
+      "score": 7.3
     }
   ]
 }

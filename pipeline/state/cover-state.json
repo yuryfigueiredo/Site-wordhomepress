@@ -1,30 +1,6 @@
 {
-  "currentCoverId": "james-webb-nearly-pristine-galaxy-rests-on-an-absence",
+  "currentCoverId": "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu",
   "changes": [
-    {
-      "at": "2026-11-15T13:35:15.910Z",
-      "dia": "2026-11-15",
-      "rodada": "2026-11-15T10:23",
-      "id": "second-pass-webb-images-planet-never-hidden",
-      "tipo": "do dia",
-      "era": "alien-invasions-promise-a-fight-and-the-warning-has-none"
-    },
-    {
-      "at": "2026-11-15T17:34:39.219Z",
-      "dia": "2026-11-15",
-      "rodada": "2026-11-15T14:23",
-      "id": "drawing-a-pinpoint-costs-a-mission-its-orbit",
-      "tipo": "do dia",
-      "era": "second-pass-webb-images-planet-never-hidden"
-    },
-    {
-      "at": "2026-11-15T21:23:24.640Z",
-      "dia": "2026-11-15",
-      "rodada": "2026-11-15T18:23",
-      "id": "alien-invasions-promise-a-fight-and-the-warning-has-none",
-      "tipo": "rotacionada",
-      "era": "drawing-a-pinpoint-costs-a-mission-its-orbit"
-    },
     {
       "at": "2026-11-16T01:29:02.811Z",
       "dia": "2026-11-15",
@@ -648,6 +624,14 @@
       "id": "james-webb-nearly-pristine-galaxy-rests-on-an-absence",
       "tipo": "do dia",
       "era": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion"
+    },
+    {
+      "at": "2026-11-29T23:31:36.295Z",
+      "dia": "2026-11-29",
+      "rodada": "2026-11-29T18:23",
+      "id": "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu",
+      "tipo": "do dia",
+      "era": "james-webb-nearly-pristine-galaxy-rests-on-an-absence"
     }
   ],
   "capaVistas": [
@@ -722,6 +706,7 @@
     "moon-aerogel-answers-a-cost-question-before-a-conductivity-one",
     "event-horizon-telescope-pairs-a-jets-shape-with-its-motion",
     "a-smart-telescope-deal-list-reports-how-few-were-tested",
-    "james-webb-nearly-pristine-galaxy-rests-on-an-absence"
+    "james-webb-nearly-pristine-galaxy-rests-on-an-absence",
+    "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu"
   ]
 }

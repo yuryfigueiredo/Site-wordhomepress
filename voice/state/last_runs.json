@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-11-29T13:34:51.888Z",
+  "updated": "2026-11-29T23:31:37.813Z",
   "runs": {
     "analyst": {
-      "id": "james-webb-nearly-pristine-galaxy-rests-on-an-absence",
+      "id": "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu",
       "date": "2026-11-29",
-      "opening_move": "dated_fact",
-      "ending_move": "verification",
-      "title_pattern": "james webb's nearly pristine",
+      "opening_move": "correction",
+      "ending_move": "consequence",
+      "title_pattern": "cyber monday laptop discounts",
       "humor_lines": 1
     },
     "lab": {
