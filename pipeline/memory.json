@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:27:03.634Z",
+  "updated": "2026-11-29T09:29:38.919Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -772,14 +772,16 @@
       "outcome": "publicada",
       "at": "2026-11-29T05:27:03.632Z",
       "id": "a-smart-telescope-deal-list-reports-how-few-were-tested"
+    },
+    "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale": {
+      "slug": "birdbuddys-latest-smart-feeders-are-still-at-their-low-black-fri",
+      "topic": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+      "outcome": "publicada",
+      "at": "2026-11-29T09:29:38.917Z",
+      "id": "birdbuddy-feeders-held-their-black-friday-price"
     }
   },
   "publishes": [
-    {
-      "id": "a-solar-magnetic-pattern-is-a-method-claim-first",
-      "at": "2026-11-16T09:27:53.394Z",
-      "score": 6.8
-    },
     {
       "id": "https-www-theverge-com-tech-1034083-audible-audio-discovery-ai-f",
       "at": "2026-11-16T15:32:43.941Z",
@@ -1074,6 +1076,11 @@
       "id": "a-smart-telescope-deal-list-reports-how-few-were-tested",
       "at": "2026-11-29T05:27:03.632Z",
       "score": 6.8
+    },
+    {
+      "id": "birdbuddy-feeders-held-their-black-friday-price",
+      "at": "2026-11-29T09:29:38.917Z",
+      "score": 6.3
     }
   ]
 }

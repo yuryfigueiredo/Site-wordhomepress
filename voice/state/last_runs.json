@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-11-29T05:27:03.625Z",
+  "updated": "2026-11-29T09:29:38.912Z",
   "runs": {
     "analyst": {
-      "id": "a-smart-telescope-deal-list-reports-how-few-were-tested",
+      "id": "birdbuddy-feeders-held-their-black-friday-price",
       "date": "2026-11-29",
-      "opening_move": "dated_fact",
-      "ending_move": "verification",
-      "title_pattern": "deals lists reveal how",
+      "opening_move": "document",
+      "ending_move": "small_observation",
+      "title_pattern": "birdbuddy's feeders held their",
       "humor_lines": 1
     },
     "lab": {

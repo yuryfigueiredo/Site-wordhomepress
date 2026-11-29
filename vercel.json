@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "birdbuddy-feeders-held-their-black-friday-price"
+        }
+      ],
+      "destination": "/a-birdbuddy-feeders-held-their-black-friday-price.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "a-smart-telescope-deal-list-reports-how-few-were-tested"
         }
       ],

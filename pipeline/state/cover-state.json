@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "a-smart-telescope-deal-list-reports-how-few-were-tested",
+  "currentCoverId": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion",
   "changes": [
-    {
-      "at": "2026-11-15T05:44:36.568Z",
-      "dia": "2026-11-15",
-      "rodada": "2026-11-15T02:23",
-      "id": "new-method-measures-microplastics-in-the-air-using-an-uncrewed-a",
-      "tipo": "rotacionada",
-      "era": "swift-space-telescope-reentry-failure-analysis"
-    },
     {
       "at": "2026-11-15T09:32:11.236Z",
       "dia": "2026-11-15",
@@ -648,6 +640,14 @@
       "id": "a-smart-telescope-deal-list-reports-how-few-were-tested",
       "tipo": "do dia",
       "era": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion"
+    },
+    {
+      "at": "2026-11-29T09:29:37.904Z",
+      "dia": "2026-11-29",
+      "rodada": "2026-11-29T06:23",
+      "id": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion",
+      "tipo": "rotacionada",
+      "era": "a-smart-telescope-deal-list-reports-how-few-were-tested"
     }
   ],
   "capaVistas": [
