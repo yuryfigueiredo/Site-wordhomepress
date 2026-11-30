@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "govee-table-lamp-2-cyber-monday-discount-buying-analysis"
+        }
+      ],
+      "destination": "/a-govee-table-lamp-2-cyber-monday-discount-buying-analysis.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "gravitational-wave-detection-reports-mass-planets-arrive-by-model"
         }
       ],

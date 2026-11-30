@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-11-30T17:32:53.402Z",
+  "updated": "2026-11-30T21:28:40.935Z",
   "runs": {
     "analyst": {
-      "id": "gravitational-wave-detection-reports-mass-planets-arrive-by-model",
+      "id": "govee-table-lamp-2-cyber-monday-discount-buying-analysis",
       "date": "2026-11-30",
-      "opening_move": "document",
-      "ending_move": "verification",
-      "title_pattern": "a ripple in space-time",
+      "opening_move": "object",
+      "ending_move": "admitted_limit",
+      "title_pattern": "a discounted lamp still",
       "humor_lines": 1
     },
     "lab": {
