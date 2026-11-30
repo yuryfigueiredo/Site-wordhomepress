@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-11-30T05:28:37.356Z",
+  "updated": "2026-11-30T13:30:52.098Z",
   "runs": {
     "analyst": {
-      "id": "cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers",
+      "id": "lake-sediment-atomic-calendar-needs-an-independent-anchor",
       "date": "2026-11-30",
-      "opening_move": "document",
-      "ending_move": "verification",
-      "title_pattern": "cleaner ice makes the",
+      "opening_move": "scene",
+      "ending_move": "flat_statement",
+      "title_pattern": "a hard marker year",
       "humor_lines": 1
     },
     "lab": {

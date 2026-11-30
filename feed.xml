@@ -8,6 +8,14 @@
     <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>A Hard Marker Year Does More Work Than a Smoothed Curve</title>
+      <link>https://www.homeworldpress.com/article.html?id=lake-sediment-atomic-calendar-needs-an-independent-anchor</link>
+      <description>A report on a South American lake sequence promises clearer timing for environmental change. Whether it delivers depends on whether the new anchor is independent of the mud it dates.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=lake-sediment-atomic-calendar-needs-an-independent-anchor</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Cleaner Ice Makes the North Pole a Harder Dataset</title>
       <link>https://www.homeworldpress.com/article.html?id=cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers</link>
       <description>A reported drop in impurity content matters less as chemistry than as a change in what researchers must explain, and the release carried none of the quantities needed to say how much anything moves.</description>
@@ -77,14 +85,6 @@
       <description>Space.com's November markdown is the one figure a buyer can check before purchase, and it moves the instrument across a class boundary.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=smart-telescope-discount-forces-a-skipped-comparison</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Broken Heat Records Report on the Archive That Holds Them</title>
-      <link>https://www.homeworldpress.com/article.html?id=broken-heat-records-test-the-archive</link>
-      <description>A string of hot days tells you how the comparison window was built and who chose it. The warming itself lives in the distribution behind the maximum, and releases rarely print that.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=broken-heat-records-test-the-archive</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

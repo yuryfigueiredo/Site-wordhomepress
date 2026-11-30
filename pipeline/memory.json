@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T09:37:54.591Z",
+  "updated": "2026-11-30T13:30:52.107Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -804,14 +804,16 @@
       "topic": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
       "outcome": "falha_texto",
       "at": "2026-11-30T09:37:54.591Z"
+    },
+    "https://phys.org/news/2026-11-atomic-calendar-south-american-lake.html": {
+      "slug": "an-atomic-calendar-in-south-american-lake-sediments-offers-a-cle",
+      "topic": "An atomic calendar in South American lake sediments offers a clearer timeline of environmental change",
+      "outcome": "publicada",
+      "at": "2026-11-30T13:30:52.106Z",
+      "id": "lake-sediment-atomic-calendar-needs-an-independent-anchor"
     }
   },
   "publishes": [
-    {
-      "id": "surveyor-6-lunar-hop-first-surface-launch",
-      "at": "2026-11-17T19:21:45.093Z",
-      "score": 7.3
-    },
     {
       "id": "jbls-headphones-that-are-great-for-in-flight-entertainment-are-6",
       "at": "2026-11-17T23:33:08.829Z",
@@ -1105,6 +1107,11 @@
     {
       "id": "cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers",
       "at": "2026-11-30T05:28:37.376Z",
+      "score": 6.8
+    },
+    {
+      "id": "lake-sediment-atomic-calendar-needs-an-independent-anchor",
+      "at": "2026-11-30T13:30:52.106Z",
       "score": 6.8
     }
   ]

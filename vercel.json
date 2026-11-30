@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "lake-sediment-atomic-calendar-needs-an-independent-anchor"
+        }
+      ],
+      "destination": "/a-lake-sediment-atomic-calendar-needs-an-independent-anchor.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers"
         }
       ],
