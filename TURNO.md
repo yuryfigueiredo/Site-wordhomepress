@@ -1,15 +1,11 @@
-# Turno — 2026-11-30 05:28 UTC
+# Turno — 2026-11-30 09:37 UTC
 
-- **coleta** — fila: 33 pautas acumuladas em 2 rodada(s) (11/12 feeds ok nesta) → pipeline/leads/2026-11-30.md · 51 vista(s) fora da janela de 3 filas voltaram a ser coletáveis · 10 novata(s) cortada(s) por fonte/teto, voltam na próxima rodada · feeds fora: Publishing Perspectives: fetch failed (UND_ERR_SOCKET)
+- **coleta** — fila: 34 pautas acumuladas em 3 rodada(s) (11/12 feeds ok nesta) → pipeline/leads/2026-11-30.md · 10 novata(s) cortada(s) por fonte/teto, voltam na próxima rodada · feeds fora: Publishing Perspectives: fetch failed (UND_ERR_SOCKET)
 - **rotação diária** — rotação diária aplicada (capa intacta).
 - **manutenção** — errors 0 | ✗ warnings 18
-- **cadência** — 0/5 publicação(ões) hoje
-- **pauta** — Ice at Mars’ north pole is far cleaner than scientists thought (Science Daily Astronomy, score 4)
-- **brief** — pipeline/drafts/ice-at-mars-north-pole-is-far-cleaner-than-scientists-thought/ criado
-- **texto** — escrito por qoder/Efficient: cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers (1243 palavras)
-- **foto** — ✓ foto encontrada: images/posts/ice-at-mars-north-pole-is-far-cleaner-than-scientists-thought.jpg (Photo by Conservation Commons on Unsplash)
-- **capa** — ice-at-mars-north-pole-is-far-cleaner-than-scientists-thought usa foto real (images/posts/ice-at-mars-north-pole-is-far-cleaner-than-scientists-thought.jpg) — nenhuma placa gerada
-- **edição** — aprovado na tentativa 1
-- **nota** — 6.8/10 · 6.8/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)
-- **publicação** — publicado localmente: cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers · nota 6.8/10 · cadência hoje: 1/5
-- **fim** — rodada completa. O commit `turno:` e o push são do runner (Actions ou hwp-turno.sh); o deploy é da Vercel.
+- **cadência** — 1/5 publicação(ões) hoje
+- **pauta** — Dropping missiles from orbit? 2 European companies sign agreement to study the idea (Space.com, score 3)
+- **brief** — pipeline/drafts/dropping-missiles-from-orbit-2-european-companies-sign-agreement/ criado
+- **capa** — index-hero: +1 (capa rotacionada: these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu (7.3, Nov 29, 2026) · piso 6.5 · rodada 2026-11-30T06:23)
+- **fim** — o redator não entregou texto: qoder: 1 modelo(s) ocupado(s); esperando 15s e voltando (60s nesta fatia). · não saiu texto em 14min, em nenhum provedor armado. O que houve: ·   · qoder/Efficient: HTTP 500: timeout de 45s no CLI · não tentados: gemini (falta GEMINI_API_KEY), nvidia (falta NVIDIA_API_KEY), nvidia-2 (falta NVIDIA_API_KEY_2), groq (falta GROQ_API_KEY), cerebras (falta CEREBRAS_API_KEY), mistral (falta MISTRAL_API_KEY), openrouter (falta OPENROUTER_API_KEY) · A rodada termina aqui de propósito: sem texto não há o que checar nem publicar.
+- **portão** — VERMELHO: o redator não entregou texto: qoder: 1 modelo(s) ocupado(s); esperando 15s e voltando (60s nesta fatia). · não saiu texto em 14min, em nenhum provedor armado. O que houve: ·   · qoder/Efficient: HTTP 500: timeout de 45s no CLI · não tentados: gemini (falta GEMINI_API_KEY), nvidia (falta NVIDIA_API_KEY), nvidia-2 (falta NVIDIA_API_KEY_2), groq (falta GROQ_API_KEY), cerebras (falta CEREBRAS_API_KEY), mistral (falta MISTRAL_API_KEY), openrouter (falta OPENROUTER_API_KEY) · A rodada termina aqui de propósito: sem texto não há o que checar nem publicar.

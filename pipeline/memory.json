@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T05:28:37.377Z",
+  "updated": "2026-11-30T09:37:54.591Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -798,6 +798,12 @@
       "outcome": "publicada",
       "at": "2026-11-30T05:28:37.376Z",
       "id": "cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers"
+    },
+    "https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea": {
+      "slug": "dropping-missiles-from-orbit-2-european-companies-sign-agreement",
+      "topic": "Dropping missiles from orbit? 2 European companies sign agreement to study the idea",
+      "outcome": "falha_texto",
+      "at": "2026-11-30T09:37:54.591Z"
     }
   },
   "publishes": [
