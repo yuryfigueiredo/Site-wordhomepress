@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-11-29T23:31:37.813Z",
+  "updated": "2026-11-30T05:28:37.356Z",
   "runs": {
     "analyst": {
-      "id": "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu",
-      "date": "2026-11-29",
-      "opening_move": "correction",
-      "ending_move": "consequence",
-      "title_pattern": "cyber monday laptop discounts",
+      "id": "cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers",
+      "date": "2026-11-30",
+      "opening_move": "document",
+      "ending_move": "verification",
+      "title_pattern": "cleaner ice makes the",
       "humor_lines": 1
     },
     "lab": {

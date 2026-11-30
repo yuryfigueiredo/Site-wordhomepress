@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cleaner Ice Makes the North Pole a Harder Dataset</title>
+      <link>https://www.homeworldpress.com/article.html?id=cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers</link>
+      <description>A reported drop in impurity content matters less as chemistry than as a change in what researchers must explain, and the release carried none of the quantities needed to say how much anything moves.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Cyber Monday Laptop Discounts Are Measured Against a Price That Moved</title>
       <link>https://www.homeworldpress.com/article.html?id=these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu</link>
@@ -77,14 +85,6 @@
       <description>A string of hot days tells you how the comparison window was built and who chose it. The warming itself lives in the distribution behind the maximum, and releases rarely print that.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=broken-heat-records-test-the-archive</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Moon Salad Trials Say More About the Chamber Than the Crop</title>
-      <link>https://www.homeworldpress.com/article.html?id=moon-salad-trials-measure-the-chamber-not-the-crop</link>
-      <description>Three promising crops in a growth chamber tell us about controlled-environment hardware. The edible yield, the repeats and the failure log are still missing.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=moon-salad-trials-measure-the-chamber-not-the-crop</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T23:31:37.817Z",
+  "updated": "2026-11-30T05:28:37.377Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -791,14 +791,16 @@
       "outcome": "publicada",
       "at": "2026-11-29T23:31:37.816Z",
       "id": "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu"
+    },
+    "https://www.sciencedaily.com/releases/2026/11/261127203631.htm": {
+      "slug": "ice-at-mars-north-pole-is-far-cleaner-than-scientists-thought",
+      "topic": "Ice at Mars’ north pole is far cleaner than scientists thought",
+      "outcome": "publicada",
+      "at": "2026-11-30T05:28:37.376Z",
+      "id": "cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers"
     }
   },
   "publishes": [
-    {
-      "id": "nasa-million-dollar-moon-base-prize-design-studies",
-      "at": "2026-11-17T01:31:47.945Z",
-      "score": 6.3
-    },
     {
       "id": "surveyor-6-lunar-hop-first-surface-launch",
       "at": "2026-11-17T19:21:45.093Z",
@@ -1093,6 +1095,11 @@
       "id": "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu",
       "at": "2026-11-29T23:31:37.816Z",
       "score": 7.3
+    },
+    {
+      "id": "cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers",
+      "at": "2026-11-30T05:28:37.376Z",
+      "score": 6.8
     }
   ]
 }

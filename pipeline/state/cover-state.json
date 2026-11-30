@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "james-webb-nearly-pristine-galaxy-rests-on-an-absence",
+  "currentCoverId": "cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers",
   "changes": [
-    {
-      "at": "2026-11-16T01:29:02.811Z",
-      "dia": "2026-11-15",
-      "rodada": "2026-11-15T22:23",
-      "id": "slow-radio-clock-points-at-an-unseen-companion",
-      "tipo": "do dia",
-      "era": "alien-invasions-promise-a-fight-and-the-warning-has-none"
-    },
     {
       "at": "2026-11-16T05:34:28.361Z",
       "dia": "2026-11-16",
@@ -640,6 +632,14 @@
       "id": "james-webb-nearly-pristine-galaxy-rests-on-an-absence",
       "tipo": "rotacionada",
       "era": "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu"
+    },
+    {
+      "at": "2026-11-30T05:28:34.572Z",
+      "dia": "2026-11-30",
+      "rodada": "2026-11-30T02:23",
+      "id": "cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers",
+      "tipo": "do dia",
+      "era": "james-webb-nearly-pristine-galaxy-rests-on-an-absence"
     }
   ],
   "capaVistas": [
@@ -715,6 +715,7 @@
     "event-horizon-telescope-pairs-a-jets-shape-with-its-motion",
     "a-smart-telescope-deal-list-reports-how-few-were-tested",
     "james-webb-nearly-pristine-galaxy-rests-on-an-absence",
-    "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu"
+    "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu",
+    "cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers"
   ]
 }

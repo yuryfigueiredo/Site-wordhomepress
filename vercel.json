@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers"
+        }
+      ],
+      "destination": "/a-cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu"
         }
       ],
