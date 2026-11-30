@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "gravitational-wave-detection-reports-mass-planets-arrive-by-model"
+        }
+      ],
+      "destination": "/a-gravitational-wave-detection-reports-mass-planets-arrive-by-model.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "lake-sediment-atomic-calendar-needs-an-independent-anchor"
         }
       ],

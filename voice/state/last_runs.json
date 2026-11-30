@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-11-30T13:30:52.098Z",
+  "updated": "2026-11-30T17:32:53.402Z",
   "runs": {
     "analyst": {
-      "id": "lake-sediment-atomic-calendar-needs-an-independent-anchor",
+      "id": "gravitational-wave-detection-reports-mass-planets-arrive-by-model",
       "date": "2026-11-30",
-      "opening_move": "scene",
-      "ending_move": "flat_statement",
-      "title_pattern": "a hard marker year",
+      "opening_move": "document",
+      "ending_move": "verification",
+      "title_pattern": "a ripple in space-time",
       "humor_lines": 1
     },
     "lab": {
