@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Europa's Ice Shell Decides What a Hidden Ocean Can Eat</title>
+      <link>https://www.homeworldpress.com/article.html?id=europa-ice-shell-controls-ocean-chemical-supply</link>
+      <description>Radiation manufactures oxidants on the surface. Life below would depend on how fast convection drags them down to rock.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=europa-ice-shell-controls-ocean-chemical-supply</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>A Discounted Lamp Still Has to Light a Wall</title>
       <link>https://www.homeworldpress.com/article.html?id=govee-table-lamp-2-cyber-monday-discount-buying-analysis</link>
@@ -78,14 +86,6 @@
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=event-horizon-telescope-pairs-a-jets-shape-with-its-motion</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Moon aerogel answers a cost question before a conductivity one</title>
-      <link>https://www.homeworldpress.com/article.html?id=moon-aerogel-answers-a-cost-question-before-a-conductivity-one</link>
-      <description>Purdue's insulation study dries its samples with supercritical carbon dioxide, a process its own authors say cannot run on the moon, so the published result is a recipe rather than a habitat product.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=moon-aerogel-answers-a-cost-question-before-a-conductivity-one</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

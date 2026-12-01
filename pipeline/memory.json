@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:28:40.937Z",
+  "updated": "2026-12-01T01:28:12.709Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -825,14 +825,16 @@
       "outcome": "publicada",
       "at": "2026-11-30T21:28:40.936Z",
       "id": "govee-table-lamp-2-cyber-monday-discount-buying-analysis"
+    },
+    "https://www.space.com/space-exploration/search-for-life/could-there-be-life-on-icy-moons-in-our-solar-system-like-europa": {
+      "slug": "could-there-be-life-on-icy-moons-in-our-solar-system-like-europa",
+      "topic": "Could there be life on icy moons in our solar system like Europa?",
+      "outcome": "publicada",
+      "at": "2026-12-01T01:28:12.707Z",
+      "id": "europa-ice-shell-controls-ocean-chemical-supply"
     }
   },
   "publishes": [
-    {
-      "id": "cold-water-will-not-explain-where-glacial-carbon-hid",
-      "at": "2026-11-18T13:32:35.065Z",
-      "score": 6.8
-    },
     {
       "id": "reader-letters-arrive-under-a-headline-nobody-signed",
       "at": "2026-11-18T17:31:58.716Z",
@@ -1126,6 +1128,11 @@
     {
       "id": "govee-table-lamp-2-cyber-monday-discount-buying-analysis",
       "at": "2026-11-30T21:28:40.936Z",
+      "score": 6.8
+    },
+    {
+      "id": "europa-ice-shell-controls-ocean-chemical-supply",
+      "at": "2026-12-01T01:28:12.707Z",
       "score": 6.8
     }
   ]

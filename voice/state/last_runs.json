@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-11-30T21:28:40.935Z",
+  "updated": "2026-12-01T01:28:12.704Z",
   "runs": {
     "analyst": {
-      "id": "govee-table-lamp-2-cyber-monday-discount-buying-analysis",
-      "date": "2026-11-30",
-      "opening_move": "object",
-      "ending_move": "admitted_limit",
-      "title_pattern": "a discounted lamp still",
+      "id": "europa-ice-shell-controls-ocean-chemical-supply",
+      "date": "2026-12-01",
+      "opening_move": "dry_contrast",
+      "ending_move": "verification",
+      "title_pattern": "europa's ice shell decides",
       "humor_lines": 1
     },
     "lab": {

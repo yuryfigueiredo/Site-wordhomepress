@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "govee-table-lamp-2-cyber-monday-discount-buying-analysis",
+  "currentCoverId": "europa-ice-shell-controls-ocean-chemical-supply",
   "changes": [
-    {
-      "at": "2026-11-16T21:33:42.317Z",
-      "dia": "2026-11-16",
-      "rodada": "2026-11-16T18:23",
-      "id": "neuromancer-tv-series-story-william-gibson-couldnt-fit-book",
-      "tipo": "do dia",
-      "era": "https-www-theverge-com-tech-1034083-audible-audio-discovery-ai-f"
-    },
     {
       "at": "2026-11-17T01:31:47.145Z",
       "dia": "2026-11-16",
@@ -640,6 +632,14 @@
       "id": "govee-table-lamp-2-cyber-monday-discount-buying-analysis",
       "tipo": "do dia",
       "era": "gravitational-wave-detection-reports-mass-planets-arrive-by-model"
+    },
+    {
+      "at": "2026-12-01T01:28:10.992Z",
+      "dia": "2026-11-30",
+      "rodada": "2026-11-30T22:23",
+      "id": "europa-ice-shell-controls-ocean-chemical-supply",
+      "tipo": "do dia",
+      "era": "govee-table-lamp-2-cyber-monday-discount-buying-analysis"
     }
   ],
   "capaVistas": [
@@ -719,6 +719,7 @@
     "cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers",
     "lake-sediment-atomic-calendar-needs-an-independent-anchor",
     "gravitational-wave-detection-reports-mass-planets-arrive-by-model",
-    "govee-table-lamp-2-cyber-monday-discount-buying-analysis"
+    "govee-table-lamp-2-cyber-monday-discount-buying-analysis",
+    "europa-ice-shell-controls-ocean-chemical-supply"
   ]
 }

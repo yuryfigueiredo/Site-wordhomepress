@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "europa-ice-shell-controls-ocean-chemical-supply"
+        }
+      ],
+      "destination": "/a-europa-ice-shell-controls-ocean-chemical-supply.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "govee-table-lamp-2-cyber-monday-discount-buying-analysis"
         }
       ],
