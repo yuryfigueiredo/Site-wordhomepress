@@ -1,15 +1,16 @@
-# Turno — 2026-12-01 05:30 UTC
+# Turno — 2026-12-01 09:28 UTC
 
-- **coleta** — fila: 38 pautas acumuladas em 2 rodada(s) (11/12 feeds ok nesta) → pipeline/leads/2026-12-01.md · 40 vista(s) fora da janela de 3 filas voltaram a ser coletáveis · 13 novata(s) cortada(s) por fonte/teto, voltam na próxima rodada · feeds fora: Publishing Perspectives: fetch failed (UND_ERR_SOCKET)
+- **coleta** — fila: 38 pautas acumuladas em 3 rodada(s) (11/12 feeds ok nesta) → pipeline/leads/2026-12-01.md · 14 novata(s) cortada(s) por fonte/teto, voltam na próxima rodada · feeds fora: Publishing Perspectives: fetch failed (UND_ERR_SOCKET)
 - **rotação diária** — rotação diária aplicada (capa intacta).
 - **manutenção** — errors 0 | ✗ warnings 19
-- **cadência** — 1/5 publicação(ões) hoje
-- **pauta** — Our best smart telescope for versatility is great for beginners, now at its lowest price since 2024 on Cyber Monday (Space.com, score 3)
-- **brief** — pipeline/drafts/our-best-smart-telescope-for-versatility-is-great-for-beginners-/ criado
-- **texto** — escrito por qoder/Efficient: price-history-cannot-prove-a-versatile-telescope (1102 palavras)
-- **foto** — ✓ foto encontrada: images/posts/our-best-smart-telescope-for-versatility-is-great-for-beginners-.jpg (Photo by Idean Azad on Unsplash)
-- **capa** — our-best-smart-telescope-for-versatility-is-great-for-beginners- usa foto real (images/posts/our-best-smart-telescope-for-versatility-is-great-for-beginners-.jpg) — nenhuma placa gerada
-- **edição** — aprovado na tentativa 1
+- **cadência** — 2/5 publicação(ões) hoje
+- **pauta** — Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting (Space.com, score 3)
+- **brief** — pipeline/drafts/looking-to-explore-our-solar-system-for-less-save-39-on-our-best/ criado
+- **texto** — escrito por qoder/Efficient: discount-copy-moves-the-price-tag-and-skips-the-optics (1055 palavras)
+- **foto** — ✓ foto encontrada: images/posts/looking-to-explore-our-solar-system-for-less-save-39-on-our-best.jpg (Photo by Valerion 4K Projector on Unsplash)
+- **capa** — looking-to-explore-our-solar-system-for-less-save-39-on-our-best usa foto real (images/posts/looking-to-explore-our-solar-system-for-less-save-39-on-our-best.jpg) — nenhuma placa gerada
+- **edição** — tentativa 1 reprovada:   ✗ [sources] analysis_only mas o texto traz números específicos: $39, $39
+- **edição** — aprovado na tentativa 2
 - **nota** — 6.8/10 · 6.8/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)
-- **publicação** — publicado localmente: price-history-cannot-prove-a-versatile-telescope · nota 6.8/10 · cadência hoje: 2/5
+- **publicação** — publicado localmente: discount-copy-moves-the-price-tag-and-skips-the-optics · nota 6.8/10 · cadência hoje: 3/5
 - **fim** — rodada completa. O commit `turno:` e o push são do runner (Actions ou hwp-turno.sh); o deploy é da Vercel.
