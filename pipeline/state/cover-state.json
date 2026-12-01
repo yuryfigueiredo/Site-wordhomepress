@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "price-history-cannot-prove-a-versatile-telescope",
+  "currentCoverId": "discount-copy-moves-the-price-tag-and-skips-the-optics",
   "changes": [
     {
       "at": "2026-11-17T19:21:44.256Z",
@@ -640,6 +640,14 @@
       "id": "price-history-cannot-prove-a-versatile-telescope",
       "tipo": "do dia",
       "era": "europa-ice-shell-controls-ocean-chemical-supply"
+    },
+    {
+      "at": "2026-12-01T09:28:28.501Z",
+      "dia": "2026-12-01",
+      "rodada": "2026-12-01T06:23",
+      "id": "discount-copy-moves-the-price-tag-and-skips-the-optics",
+      "tipo": "do dia",
+      "era": "price-history-cannot-prove-a-versatile-telescope"
     }
   ],
   "capaVistas": [
@@ -721,6 +729,7 @@
     "gravitational-wave-detection-reports-mass-planets-arrive-by-model",
     "govee-table-lamp-2-cyber-monday-discount-buying-analysis",
     "europa-ice-shell-controls-ocean-chemical-supply",
-    "price-history-cannot-prove-a-versatile-telescope"
+    "price-history-cannot-prove-a-versatile-telescope",
+    "discount-copy-moves-the-price-tag-and-skips-the-optics"
   ]
 }

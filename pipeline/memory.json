@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:30:01.970Z",
+  "updated": "2026-12-01T09:28:30.200Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -839,14 +839,16 @@
       "outcome": "publicada",
       "at": "2026-12-01T05:30:01.966Z",
       "id": "price-history-cannot-prove-a-versatile-telescope"
+    },
+    "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting": {
+      "slug": "looking-to-explore-our-solar-system-for-less-save-39-on-our-best",
+      "topic": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
+      "outcome": "publicada",
+      "at": "2026-12-01T09:28:30.200Z",
+      "id": "discount-copy-moves-the-price-tag-and-skips-the-optics"
     }
   },
   "publishes": [
-    {
-      "id": "sony-bravia-8-ii-early-price-floor-follows-a-retail-calendar",
-      "at": "2026-11-18T21:29:04.183Z",
-      "score": 6.8
-    },
     {
       "id": "webb-confirms-supergiant-sun-like-merger",
       "at": "2026-11-19T01:29:30.880Z",
@@ -1140,6 +1142,11 @@
     {
       "id": "price-history-cannot-prove-a-versatile-telescope",
       "at": "2026-12-01T05:30:01.966Z",
+      "score": 6.8
+    },
+    {
+      "id": "discount-copy-moves-the-price-tag-and-skips-the-optics",
+      "at": "2026-12-01T09:28:30.200Z",
       "score": 6.8
     }
   ]
