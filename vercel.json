@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "year-end-genre-panels-sort-a-critics-reading-year"
+        }
+      ],
+      "destination": "/a-year-end-genre-panels-sort-a-critics-reading-year.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "discount-copy-moves-the-price-tag-and-skips-the-optics"
         }
       ],

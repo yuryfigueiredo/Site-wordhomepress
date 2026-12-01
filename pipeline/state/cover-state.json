@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "discount-copy-moves-the-price-tag-and-skips-the-optics",
+  "currentCoverId": "year-end-genre-panels-sort-a-critics-reading-year",
   "changes": [
     {
       "at": "2026-11-17T19:21:44.256Z",
@@ -648,6 +648,14 @@
       "id": "discount-copy-moves-the-price-tag-and-skips-the-optics",
       "tipo": "do dia",
       "era": "price-history-cannot-prove-a-versatile-telescope"
+    },
+    {
+      "at": "2026-12-01T13:31:57.587Z",
+      "dia": "2026-12-01",
+      "rodada": "2026-12-01T10:23",
+      "id": "year-end-genre-panels-sort-a-critics-reading-year",
+      "tipo": "do dia",
+      "era": "discount-copy-moves-the-price-tag-and-skips-the-optics"
     }
   ],
   "capaVistas": [
@@ -730,6 +738,7 @@
     "govee-table-lamp-2-cyber-monday-discount-buying-analysis",
     "europa-ice-shell-controls-ocean-chemical-supply",
     "price-history-cannot-prove-a-versatile-telescope",
-    "discount-copy-moves-the-price-tag-and-skips-the-optics"
+    "discount-copy-moves-the-price-tag-and-skips-the-optics",
+    "year-end-genre-panels-sort-a-critics-reading-year"
   ]
 }
