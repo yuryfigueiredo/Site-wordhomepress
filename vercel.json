@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "the-useful-sentence-in-a-controller-deal-headline"
+        }
+      ],
+      "destination": "/a-the-useful-sentence-in-a-controller-deal-headline.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "year-end-genre-panels-sort-a-critics-reading-year"
         }
       ],
