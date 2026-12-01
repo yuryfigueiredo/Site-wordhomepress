@@ -1,22 +1,6 @@
 {
-  "currentCoverId": "the-useful-sentence-in-a-controller-deal-headline",
+  "currentCoverId": "year-end-genre-panels-sort-a-critics-reading-year",
   "changes": [
-    {
-      "at": "2026-11-17T19:21:44.256Z",
-      "dia": "2026-11-17",
-      "rodada": "2026-11-17T14:23",
-      "id": "surveyor-6-lunar-hop-first-surface-launch",
-      "tipo": "do dia",
-      "era": "a-solar-magnetic-pattern-is-a-method-claim-first"
-    },
-    {
-      "at": "2026-11-17T21:23:51.542Z",
-      "dia": "2026-11-17",
-      "rodada": "2026-11-17T18:23",
-      "id": "https-www-theverge-com-tech-1034083-audible-audio-discovery-ai-f",
-      "tipo": "rotacionada",
-      "era": "surveyor-6-lunar-hop-first-surface-launch"
-    },
     {
       "at": "2026-11-18T01:24:01.224Z",
       "dia": "2026-11-17",
@@ -664,6 +648,14 @@
       "id": "the-useful-sentence-in-a-controller-deal-headline",
       "tipo": "do dia",
       "era": "year-end-genre-panels-sort-a-critics-reading-year"
+    },
+    {
+      "at": "2026-12-01T21:23:53.536Z",
+      "dia": "2026-12-01",
+      "rodada": "2026-12-01T18:23",
+      "id": "year-end-genre-panels-sort-a-critics-reading-year",
+      "tipo": "rotacionada",
+      "era": "the-useful-sentence-in-a-controller-deal-headline"
     }
   ],
   "capaVistas": [
