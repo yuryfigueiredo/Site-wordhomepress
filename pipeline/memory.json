@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:28:12.709Z",
+  "updated": "2026-12-01T05:30:01.970Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -832,14 +832,16 @@
       "outcome": "publicada",
       "at": "2026-12-01T01:28:12.707Z",
       "id": "europa-ice-shell-controls-ocean-chemical-supply"
+    },
+    "https://www.space.com/stargazing/skywatching-kit/our-best-smart-telescope-for-versatility-is-great-for-beginners-now-at-its-lowest-price-since-2024-on-cyber-monday": {
+      "slug": "our-best-smart-telescope-for-versatility-is-great-for-beginners-",
+      "topic": "Our best smart telescope for versatility is great for beginners, now at its lowest price since 2024 on Cyber Monday",
+      "outcome": "publicada",
+      "at": "2026-12-01T05:30:01.966Z",
+      "id": "price-history-cannot-prove-a-versatile-telescope"
     }
   },
   "publishes": [
-    {
-      "id": "reader-letters-arrive-under-a-headline-nobody-signed",
-      "at": "2026-11-18T17:31:58.716Z",
-      "score": 7.3
-    },
     {
       "id": "sony-bravia-8-ii-early-price-floor-follows-a-retail-calendar",
       "at": "2026-11-18T21:29:04.183Z",
@@ -1133,6 +1135,11 @@
     {
       "id": "europa-ice-shell-controls-ocean-chemical-supply",
       "at": "2026-12-01T01:28:12.707Z",
+      "score": 6.8
+    },
+    {
+      "id": "price-history-cannot-prove-a-versatile-telescope",
+      "at": "2026-12-01T05:30:01.966Z",
       "score": 6.8
     }
   ]

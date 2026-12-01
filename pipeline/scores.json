@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:28:10.799Z",
+  "updated": "2026-12-01T05:30:00.374Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -3751,6 +3751,44 @@
           "pts": 1,
           "max": 1,
           "why": "Reframes Europa's habitability as an unmeasured exchange rate between surface and seafloor, not the presence of water."
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-01"
+    },
+    "price-history-cannot-prove-a-versatile-telescope": {
+      "score": 6.8,
+      "note": "6.8/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.5,
+          "max": 1.5,
+          "why": "fonte mais recente há 1 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 16% com govee-table-lamp-2-cyber-monday-discount-buying-analysis"
+        },
+        "craft": {
+          "pts": 2,
+          "max": 2,
+          "why": "ritmo e léxico medidos (100%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Separates a checkable price-history claim from an unverifiable editorial verdict and shows the layout fuses them."
         }
       },
       "source": "auto",

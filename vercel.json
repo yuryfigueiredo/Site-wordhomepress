@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "price-history-cannot-prove-a-versatile-telescope"
+        }
+      ],
+      "destination": "/a-price-history-cannot-prove-a-versatile-telescope.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "europa-ice-shell-controls-ocean-chemical-supply"
         }
       ],

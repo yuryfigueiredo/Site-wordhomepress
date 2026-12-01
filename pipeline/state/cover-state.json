@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "europa-ice-shell-controls-ocean-chemical-supply",
+  "currentCoverId": "price-history-cannot-prove-a-versatile-telescope",
   "changes": [
-    {
-      "at": "2026-11-17T01:31:47.145Z",
-      "dia": "2026-11-16",
-      "rodada": "2026-11-16T22:23",
-      "id": "a-solar-magnetic-pattern-is-a-method-claim-first",
-      "tipo": "rotacionada",
-      "era": "neuromancer-tv-series-story-william-gibson-couldnt-fit-book"
-    },
     {
       "at": "2026-11-17T19:21:44.256Z",
       "dia": "2026-11-17",
@@ -640,6 +632,14 @@
       "id": "europa-ice-shell-controls-ocean-chemical-supply",
       "tipo": "do dia",
       "era": "govee-table-lamp-2-cyber-monday-discount-buying-analysis"
+    },
+    {
+      "at": "2026-12-01T05:30:00.544Z",
+      "dia": "2026-12-01",
+      "rodada": "2026-12-01T02:23",
+      "id": "price-history-cannot-prove-a-versatile-telescope",
+      "tipo": "do dia",
+      "era": "europa-ice-shell-controls-ocean-chemical-supply"
     }
   ],
   "capaVistas": [
@@ -720,6 +720,7 @@
     "lake-sediment-atomic-calendar-needs-an-independent-anchor",
     "gravitational-wave-detection-reports-mass-planets-arrive-by-model",
     "govee-table-lamp-2-cyber-monday-discount-buying-analysis",
-    "europa-ice-shell-controls-ocean-chemical-supply"
+    "europa-ice-shell-controls-ocean-chemical-supply",
+    "price-history-cannot-prove-a-versatile-telescope"
   ]
 }
