@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "year-end-genre-panels-sort-a-critics-reading-year",
+  "currentCoverId": "enceladus-plume-headline-arrives-without-its-measurement-table",
   "changes": [
-    {
-      "at": "2026-11-18T01:24:01.224Z",
-      "dia": "2026-11-17",
-      "rodada": "2026-11-17T22:23",
-      "id": "neuromancer-tv-series-story-william-gibson-couldnt-fit-book",
-      "tipo": "rotacionada",
-      "era": "https-www-theverge-com-tech-1034083-audible-audio-discovery-ai-f"
-    },
     {
       "at": "2026-11-18T05:35:14.042Z",
       "dia": "2026-11-18",
@@ -656,6 +648,14 @@
       "id": "year-end-genre-panels-sort-a-critics-reading-year",
       "tipo": "rotacionada",
       "era": "the-useful-sentence-in-a-controller-deal-headline"
+    },
+    {
+      "at": "2026-12-02T01:28:28.148Z",
+      "dia": "2026-12-01",
+      "rodada": "2026-12-01T22:23",
+      "id": "enceladus-plume-headline-arrives-without-its-measurement-table",
+      "tipo": "do dia",
+      "era": "year-end-genre-panels-sort-a-critics-reading-year"
     }
   ],
   "capaVistas": [
@@ -740,6 +740,7 @@
     "price-history-cannot-prove-a-versatile-telescope",
     "discount-copy-moves-the-price-tag-and-skips-the-optics",
     "year-end-genre-panels-sort-a-critics-reading-year",
-    "the-useful-sentence-in-a-controller-deal-headline"
+    "the-useful-sentence-in-a-controller-deal-headline",
+    "enceladus-plume-headline-arrives-without-its-measurement-table"
   ]
 }

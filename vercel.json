@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "enceladus-plume-headline-arrives-without-its-measurement-table"
+        }
+      ],
+      "destination": "/a-enceladus-plume-headline-arrives-without-its-measurement-table.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "the-useful-sentence-in-a-controller-deal-headline"
         }
       ],

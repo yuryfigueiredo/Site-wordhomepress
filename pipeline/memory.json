@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:28:04.343Z",
+  "updated": "2026-12-02T01:28:29.842Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -860,14 +860,16 @@
       "outcome": "publicada",
       "at": "2026-12-01T17:28:04.342Z",
       "id": "the-useful-sentence-in-a-controller-deal-headline"
+    },
+    "https://phys.org/news/2026-12-enceladus-icy-plumes-reveal-secrets.html": {
+      "slug": "enceladus-icy-plumes-reveal-secrets-beneath-its-surface",
+      "topic": "Enceladus' icy plumes reveal secrets beneath its surface",
+      "outcome": "publicada",
+      "at": "2026-12-02T01:28:29.841Z",
+      "id": "enceladus-plume-headline-arrives-without-its-measurement-table"
     }
   },
   "publishes": [
-    {
-      "id": "first-year-penguins-share-water-with-the-krill-fleet",
-      "at": "2026-11-19T09:29:59.027Z",
-      "score": 6.8
-    },
     {
       "id": "mars-rotor-tips-learn-to-run-supersonic",
       "at": "2026-11-19T13:31:42.885Z",
@@ -1161,6 +1163,11 @@
     {
       "id": "the-useful-sentence-in-a-controller-deal-headline",
       "at": "2026-12-01T17:28:04.342Z",
+      "score": 6.8
+    },
+    {
+      "id": "enceladus-plume-headline-arrives-without-its-measurement-table",
+      "at": "2026-12-02T01:28:29.841Z",
       "score": 6.8
     }
   ]

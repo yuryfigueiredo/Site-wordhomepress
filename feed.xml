@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Enceladus' plume headline arrives without its measurement table</title>
+      <link>https://www.homeworldpress.com/article.html?id=enceladus-plume-headline-arrives-without-its-measurement-table</link>
+      <description>Ice grains are the only part of that ocean a flyby can reach, and December's summary reports the find while the accounting stays out of sight.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=enceladus-plume-headline-arrives-without-its-measurement-table</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>The Most Useful Sentence in a Deal Story Names a Floor</title>
       <link>https://www.homeworldpress.com/article.html?id=the-useful-sentence-in-a-controller-deal-headline</link>
@@ -78,14 +86,6 @@
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cyber Monday Laptop Discounts Are Measured Against a Price That Moved</title>
-      <link>https://www.homeworldpress.com/article.html?id=these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu</link>
-      <description>Every RTX 50-series machine on the deals tables is discounted from a 2026 sticker. The useful number is what each GPU tier costs today.</description>
-      <category>tech</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
