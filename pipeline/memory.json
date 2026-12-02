@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T05:29:34.676Z",
+  "updated": "2026-12-02T09:28:15.012Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -874,14 +874,16 @@
       "outcome": "publicada",
       "at": "2026-12-02T05:29:34.675Z",
       "id": "exoplanet-haze-headline-asks-for-a-sink"
+    },
+    "https://phys.org/news/2026-12-simulated-skies-real-telescope-ai.html": {
+      "slug": "simulated-skies-and-real-telescope-data-help-ai-pick-out-distant",
+      "topic": "Simulated skies and real telescope data help AI pick out distant quasars",
+      "outcome": "publicada",
+      "at": "2026-12-02T09:28:15.011Z",
+      "id": "simulated-skies-teach-a-quasar-classifier"
     }
   },
   "publishes": [
-    {
-      "id": "weight-space-playgrounds-put-weights-on-screen",
-      "at": "2026-11-19T17:27:49.510Z",
-      "score": 6.8
-    },
     {
       "id": "voyager-1-launched-second-and-outran-voyager-2",
       "at": "2026-11-20T05:33:07.903Z",
@@ -1175,6 +1177,11 @@
     {
       "id": "exoplanet-haze-headline-asks-for-a-sink",
       "at": "2026-12-02T05:29:34.675Z",
+      "score": 6.8
+    },
+    {
+      "id": "simulated-skies-teach-a-quasar-classifier",
+      "at": "2026-12-02T09:28:15.011Z",
       "score": 6.8
     }
   ]

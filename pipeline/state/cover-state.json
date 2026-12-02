@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "exoplanet-haze-headline-asks-for-a-sink",
+  "currentCoverId": "simulated-skies-teach-a-quasar-classifier",
   "changes": [
-    {
-      "at": "2026-11-18T05:35:14.042Z",
-      "dia": "2026-11-18",
-      "rodada": "2026-11-18T02:23",
-      "id": "a-solar-magnetic-pattern-is-a-method-claim-first",
-      "tipo": "rotacionada",
-      "era": "neuromancer-tv-series-story-william-gibson-couldnt-fit-book"
-    },
     {
       "at": "2026-11-18T09:29:45.743Z",
       "dia": "2026-11-18",
@@ -664,6 +656,14 @@
       "id": "exoplanet-haze-headline-asks-for-a-sink",
       "tipo": "do dia",
       "era": "enceladus-plume-headline-arrives-without-its-measurement-table"
+    },
+    {
+      "at": "2026-12-02T09:28:13.612Z",
+      "dia": "2026-12-02",
+      "rodada": "2026-12-02T06:23",
+      "id": "simulated-skies-teach-a-quasar-classifier",
+      "tipo": "do dia",
+      "era": "exoplanet-haze-headline-asks-for-a-sink"
     }
   ],
   "capaVistas": [
@@ -750,6 +750,7 @@
     "year-end-genre-panels-sort-a-critics-reading-year",
     "the-useful-sentence-in-a-controller-deal-headline",
     "enceladus-plume-headline-arrives-without-its-measurement-table",
-    "exoplanet-haze-headline-asks-for-a-sink"
+    "exoplanet-haze-headline-asks-for-a-sink",
+    "simulated-skies-teach-a-quasar-classifier"
   ]
 }

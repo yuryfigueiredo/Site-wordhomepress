@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "simulated-skies-teach-a-quasar-classifier"
+        }
+      ],
+      "destination": "/a-simulated-skies-teach-a-quasar-classifier.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "exoplanet-haze-headline-asks-for-a-sink"
         }
       ],

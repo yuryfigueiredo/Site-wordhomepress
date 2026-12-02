@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-02T05:29:34.670Z",
+  "updated": "2026-12-02T09:28:15.008Z",
   "runs": {
     "analyst": {
-      "id": "exoplanet-haze-headline-asks-for-a-sink",
+      "id": "simulated-skies-teach-a-quasar-classifier",
       "date": "2026-12-02",
-      "opening_move": "document",
-      "ending_move": "flat_statement",
-      "title_pattern": "murky exoplanet skies run",
+      "opening_move": "dated_fact",
+      "ending_move": "verification",
+      "title_pattern": "simulated skies teach an",
       "humor_lines": 1
     },
     "lab": {
