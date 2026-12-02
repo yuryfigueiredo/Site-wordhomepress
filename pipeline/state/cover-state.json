@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "simulated-skies-teach-a-quasar-classifier",
+  "currentCoverId": "exoplanet-haze-headline-asks-for-a-sink",
   "changes": [
-    {
-      "at": "2026-11-18T09:29:45.743Z",
-      "dia": "2026-11-18",
-      "rodada": "2026-11-18T06:23",
-      "id": "smaller-plankton-more-mouths-before-a-fish",
-      "tipo": "do dia",
-      "era": "a-solar-magnetic-pattern-is-a-method-claim-first"
-    },
     {
       "at": "2026-11-18T13:32:34.144Z",
       "dia": "2026-11-18",
@@ -664,6 +656,14 @@
       "id": "simulated-skies-teach-a-quasar-classifier",
       "tipo": "do dia",
       "era": "exoplanet-haze-headline-asks-for-a-sink"
+    },
+    {
+      "at": "2026-12-02T13:27:19.252Z",
+      "dia": "2026-12-02",
+      "rodada": "2026-12-02T10:23",
+      "id": "exoplanet-haze-headline-asks-for-a-sink",
+      "tipo": "rotacionada",
+      "era": "simulated-skies-teach-a-quasar-classifier"
     }
   ],
   "capaVistas": [

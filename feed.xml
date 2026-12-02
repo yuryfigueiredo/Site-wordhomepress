@@ -8,6 +8,14 @@
     <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>China Launched a Rover and an Argument About Dates on December 1, 2013</title>
+      <link>https://www.homeworldpress.com/article.html?id=change-e3-anniversary-belongs-to-a-launch-not-a-landing</link>
+      <description>The anniversary entry records a liftoff. Everything that made Yutu a risk began after touchdown, which the headline leaves undated.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=change-e3-anniversary-belongs-to-a-launch-not-a-landing</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Simulated Skies Teach an Algorithm to Recognize a Distant Quasar</title>
       <link>https://www.homeworldpress.com/article.html?id=simulated-skies-teach-a-quasar-classifier</link>
       <description>The rarest objects in a survey are too few to label themselves. A synthetic training set fixes that shortage and creates a different one.</description>
@@ -77,14 +85,6 @@
       <description>The Verge's Cyber Monday page puts Govee lamps more than 30 percent off and names the Table Lamp 2. Neither the discount nor the model number says what the light does to a wall.</description>
       <category>tech</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=govee-table-lamp-2-cyber-monday-discount-buying-analysis</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Ripple in Space-Time Reaches Earth as a Mass Estimate</title>
-      <link>https://www.homeworldpress.com/article.html?id=gravitational-wave-detection-reports-mass-planets-arrive-by-model</link>
-      <description>Space-based detectors report mass and motion. Anything about a planet is produced downstream, by modeling the headline never mentions.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=gravitational-wave-detection-reports-mass-planets-arrive-by-model</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

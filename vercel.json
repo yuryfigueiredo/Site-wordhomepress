@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "change-e3-anniversary-belongs-to-a-launch-not-a-landing"
+        }
+      ],
+      "destination": "/a-change-e3-anniversary-belongs-to-a-launch-not-a-landing.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "simulated-skies-teach-a-quasar-classifier"
         }
       ],

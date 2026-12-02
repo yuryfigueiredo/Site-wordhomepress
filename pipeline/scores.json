@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T09:28:13.410Z",
+  "updated": "2026-12-02T13:27:19.033Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -4017,6 +4017,44 @@
           "pts": 1,
           "max": 1,
           "why": "Argues that simulated training skies transfer the modeler's population assumptions into quasar classifiers, making model-simulator agreement"
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-02"
+    },
+    "change-e3-anniversary-belongs-to-a-launch-not-a-landing": {
+      "score": 6.3,
+      "note": "6.3/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.5,
+          "max": 1.5,
+          "why": "fonte mais recente há 2 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 29% com surveyor-6-lunar-hop-first-surface-launch"
+        },
+        "craft": {
+          "pts": 2,
+          "max": 2,
+          "why": "ritmo e léxico medidos (100%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 0.5,
+          "max": 1,
+          "why": "Shows the commemorated launch date is the only lunar milestone certifiable from Earth, which is why rover anniversaries sit before the risk."
         }
       },
       "source": "auto",
