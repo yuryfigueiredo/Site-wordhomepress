@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T01:28:29.842Z",
+  "updated": "2026-12-02T05:29:34.676Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -867,14 +867,16 @@
       "outcome": "publicada",
       "at": "2026-12-02T01:28:29.841Z",
       "id": "enceladus-plume-headline-arrives-without-its-measurement-table"
+    },
+    "https://phys.org/news/2026-12-exoplanet-hazes-fuel-prebiotic-chemistry.html": {
+      "slug": "exoplanet-hazes-may-fuel-prebiotic-chemistry",
+      "topic": "Exoplanet hazes may fuel prebiotic chemistry",
+      "outcome": "publicada",
+      "at": "2026-12-02T05:29:34.675Z",
+      "id": "exoplanet-haze-headline-asks-for-a-sink"
     }
   },
   "publishes": [
-    {
-      "id": "mars-rotor-tips-learn-to-run-supersonic",
-      "at": "2026-11-19T13:31:42.885Z",
-      "score": 6.4
-    },
     {
       "id": "weight-space-playgrounds-put-weights-on-screen",
       "at": "2026-11-19T17:27:49.510Z",
@@ -1168,6 +1170,11 @@
     {
       "id": "enceladus-plume-headline-arrives-without-its-measurement-table",
       "at": "2026-12-02T01:28:29.841Z",
+      "score": 6.8
+    },
+    {
+      "id": "exoplanet-haze-headline-asks-for-a-sink",
+      "at": "2026-12-02T05:29:34.675Z",
       "score": 6.8
     }
   ]

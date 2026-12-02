@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "exoplanet-haze-headline-asks-for-a-sink"
+        }
+      ],
+      "destination": "/a-exoplanet-haze-headline-asks-for-a-sink.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "enceladus-plume-headline-arrives-without-its-measurement-table"
         }
       ],

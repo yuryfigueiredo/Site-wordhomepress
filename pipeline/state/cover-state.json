@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "enceladus-plume-headline-arrives-without-its-measurement-table",
+  "currentCoverId": "exoplanet-haze-headline-asks-for-a-sink",
   "changes": [
     {
       "at": "2026-11-18T05:35:14.042Z",
@@ -656,6 +656,14 @@
       "id": "enceladus-plume-headline-arrives-without-its-measurement-table",
       "tipo": "do dia",
       "era": "year-end-genre-panels-sort-a-critics-reading-year"
+    },
+    {
+      "at": "2026-12-02T05:29:29.506Z",
+      "dia": "2026-12-02",
+      "rodada": "2026-12-02T02:23",
+      "id": "exoplanet-haze-headline-asks-for-a-sink",
+      "tipo": "do dia",
+      "era": "enceladus-plume-headline-arrives-without-its-measurement-table"
     }
   ],
   "capaVistas": [
@@ -741,6 +749,7 @@
     "discount-copy-moves-the-price-tag-and-skips-the-optics",
     "year-end-genre-panels-sort-a-critics-reading-year",
     "the-useful-sentence-in-a-controller-deal-headline",
-    "enceladus-plume-headline-arrives-without-its-measurement-table"
+    "enceladus-plume-headline-arrives-without-its-measurement-table",
+    "exoplanet-haze-headline-asks-for-a-sink"
   ]
 }

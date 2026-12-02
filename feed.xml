@@ -8,6 +8,14 @@
     <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Murky Exoplanet Skies Run Chemistry Nobody Has Detected Yet</title>
+      <link>https://www.homeworldpress.com/article.html?id=exoplanet-haze-headline-asks-for-a-sink</link>
+      <description>Phys.org puts a conditional verb in its headline. The chemistry behind it is real; the planetary part is a borrowed analogy and a target list.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=exoplanet-haze-headline-asks-for-a-sink</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Enceladus' plume headline arrives without its measurement table</title>
       <link>https://www.homeworldpress.com/article.html?id=enceladus-plume-headline-arrives-without-its-measurement-table</link>
       <description>Ice grains are the only part of that ocean a flyby can reach, and December's summary reports the find while the accounting stays out of sight.</description>
@@ -77,14 +85,6 @@
       <description>A report on a South American lake sequence promises clearer timing for environmental change. Whether it delivers depends on whether the new anchor is independent of the mud it dates.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=lake-sediment-atomic-calendar-needs-an-independent-anchor</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cleaner Ice Makes the North Pole a Harder Dataset</title>
-      <link>https://www.homeworldpress.com/article.html?id=cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers</link>
-      <description>A reported drop in impurity content matters less as chemistry than as a change in what researchers must explain, and the release carried none of the quantities needed to say how much anything moves.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
