@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-02T13:27:20.541Z",
+  "updated": "2026-12-02T17:30:33.589Z",
   "runs": {
     "analyst": {
-      "id": "change-e3-anniversary-belongs-to-a-launch-not-a-landing",
+      "id": "buy-two-get-one-prices-the-third-copy-at-zero",
       "date": "2026-12-02",
-      "opening_move": "document",
-      "ending_move": "small_observation",
-      "title_pattern": "china launched a rover",
+      "opening_move": "dated_fact",
+      "ending_move": "verification",
+      "title_pattern": "a buy-two-get-one sale prices",
       "humor_lines": 1
     },
     "lab": {

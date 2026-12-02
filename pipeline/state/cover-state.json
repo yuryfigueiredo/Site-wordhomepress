@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "exoplanet-haze-headline-asks-for-a-sink",
+  "currentCoverId": "buy-two-get-one-prices-the-third-copy-at-zero",
   "changes": [
-    {
-      "at": "2026-11-18T13:32:34.144Z",
-      "dia": "2026-11-18",
-      "rodada": "2026-11-18T10:23",
-      "id": "cold-water-will-not-explain-where-glacial-carbon-hid",
-      "tipo": "do dia",
-      "era": "smaller-plankton-more-mouths-before-a-fish"
-    },
     {
       "at": "2026-11-18T17:31:57.905Z",
       "dia": "2026-11-18",
@@ -664,6 +656,14 @@
       "id": "exoplanet-haze-headline-asks-for-a-sink",
       "tipo": "rotacionada",
       "era": "simulated-skies-teach-a-quasar-classifier"
+    },
+    {
+      "at": "2026-12-02T17:30:32.371Z",
+      "dia": "2026-12-02",
+      "rodada": "2026-12-02T14:23",
+      "id": "buy-two-get-one-prices-the-third-copy-at-zero",
+      "tipo": "do dia",
+      "era": "exoplanet-haze-headline-asks-for-a-sink"
     }
   ],
   "capaVistas": [
@@ -751,6 +751,7 @@
     "the-useful-sentence-in-a-controller-deal-headline",
     "enceladus-plume-headline-arrives-without-its-measurement-table",
     "exoplanet-haze-headline-asks-for-a-sink",
-    "simulated-skies-teach-a-quasar-classifier"
+    "simulated-skies-teach-a-quasar-classifier",
+    "buy-two-get-one-prices-the-third-copy-at-zero"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:27:20.546Z",
+  "updated": "2026-12-02T17:30:33.591Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -888,14 +888,16 @@
       "outcome": "publicada",
       "at": "2026-12-02T13:27:20.545Z",
       "id": "change-e3-anniversary-belongs-to-a-launch-not-a-landing"
+    },
+    "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale": {
+      "slug": "amazon-and-best-buy-are-running-buy-two-get-one-free-video-game-",
+      "topic": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+      "outcome": "publicada",
+      "at": "2026-12-02T17:30:33.591Z",
+      "id": "buy-two-get-one-prices-the-third-copy-at-zero"
     }
   },
   "publishes": [
-    {
-      "id": "euclid-first-comet-survey-pipeline",
-      "at": "2026-11-20T09:32:25.809Z",
-      "score": 6.8
-    },
     {
       "id": "apple-neuromancer-must-invent-the-plot-the-novel-never-carried",
       "at": "2026-11-20T13:29:49.107Z",
@@ -1190,6 +1192,11 @@
       "id": "change-e3-anniversary-belongs-to-a-launch-not-a-landing",
       "at": "2026-12-02T13:27:20.545Z",
       "score": 6.3
+    },
+    {
+      "id": "buy-two-get-one-prices-the-third-copy-at-zero",
+      "at": "2026-12-02T17:30:33.590Z",
+      "score": 6.8
     }
   ]
 }
