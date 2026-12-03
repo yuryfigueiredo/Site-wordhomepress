@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T01:30:46.408Z",
+  "updated": "2026-12-03T05:35:52.777Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -902,6 +902,12 @@
       "outcome": "publicada",
       "at": "2026-12-03T01:30:46.399Z",
       "id": "simulated-moon-soil-potato-tests-the-powder"
+    },
+    "https://www.sciencedaily.com/releases/2026/11/261129061048.htm": {
+      "slug": "nasas-europa-clipper-is-about-to-slingshot-past-earth-on-its-way",
+      "topic": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+      "outcome": "reprovada",
+      "at": "2026-12-03T05:35:52.777Z"
     }
   },
   "publishes": [

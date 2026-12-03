@@ -489,7 +489,12 @@
       "rodada": "2026-12-02T22:23",
       "at": "2026-12-03T01:30:49.631Z",
       "resultado": "rodada completa. O commit `turno:` e o push são do runner (Actions ou hwp-turno.sh); o deploy é da Vercel."
+    },
+    {
+      "rodada": "2026-12-03T02:23",
+      "at": "2026-12-03T05:35:52.966Z",
+      "resultado": "rascunho ficou reprovado depois de 6 tentativas — nada publicado, e a pauta fica 72h fora da fila (pipeline/memory.json)."
     }
   ],
-  "updated": "2026-12-03T01:30:49.631Z"
+  "updated": "2026-12-03T05:35:52.966Z"
 }

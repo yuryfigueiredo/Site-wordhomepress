@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "simulated-moon-soil-potato-tests-the-powder",
+  "currentCoverId": "buy-two-get-one-prices-the-third-copy-at-zero",
   "changes": [
-    {
-      "at": "2026-11-19T05:34:13.599Z",
-      "dia": "2026-11-19",
-      "rodada": "2026-11-19T02:23",
-      "id": "one-tooth-cannot-prove-homo-erectus-coexistence",
-      "tipo": "do dia",
-      "era": "webb-confirms-supergiant-sun-like-merger"
-    },
     {
       "at": "2026-11-19T09:29:58.217Z",
       "dia": "2026-11-19",
@@ -656,6 +648,14 @@
       "id": "simulated-moon-soil-potato-tests-the-powder",
       "tipo": "do dia",
       "era": "simulated-skies-teach-a-quasar-classifier"
+    },
+    {
+      "at": "2026-12-03T05:35:52.909Z",
+      "dia": "2026-12-03",
+      "rodada": "2026-12-03T02:23",
+      "id": "buy-two-get-one-prices-the-third-copy-at-zero",
+      "tipo": "rotacionada",
+      "era": "simulated-moon-soil-potato-tests-the-powder"
     }
   ],
   "capaVistas": [
