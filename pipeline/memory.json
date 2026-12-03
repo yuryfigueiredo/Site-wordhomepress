@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:27:53.428Z",
+  "updated": "2026-12-03T21:33:00.642Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -929,14 +929,16 @@
       "outcome": "publicada",
       "at": "2026-12-03T17:27:53.426Z",
       "id": "luna-26-orbit-and-landing-are-different-problems"
+    },
+    "https://phys.org/news/2026-12-sea-ice-threatens-southern-ocean.html": {
+      "slug": "vanishing-sea-ice-threatens-southern-ocean-isopod-species-divers",
+      "topic": "Vanishing sea ice threatens Southern Ocean isopod species diversity",
+      "outcome": "publicada",
+      "at": "2026-12-03T21:33:00.642Z",
+      "id": "vanishing-sea-ice-endangers-unname-antartic-isopods"
     }
   },
   "publishes": [
-    {
-      "id": "a-lunar-land-office-has-to-open-before-the-claims-do",
-      "at": "2026-11-21T09:28:21.130Z",
-      "score": 6.8
-    },
     {
       "id": "lunar-bricks-have-to-hold-air-not-weight",
       "at": "2026-11-21T13:36:19.265Z",
@@ -1230,6 +1232,11 @@
     {
       "id": "luna-26-orbit-and-landing-are-different-problems",
       "at": "2026-12-03T17:27:53.426Z",
+      "score": 6.8
+    },
+    {
+      "id": "vanishing-sea-ice-endangers-unname-antartic-isopods",
+      "at": "2026-12-03T21:33:00.642Z",
       "score": 6.8
     }
   ]

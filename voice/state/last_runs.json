@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-03T17:27:53.423Z",
+  "updated": "2026-12-03T21:33:00.639Z",
   "runs": {
     "analyst": {
-      "id": "luna-26-orbit-and-landing-are-different-problems",
+      "id": "vanishing-sea-ice-endangers-unname-antartic-isopods",
       "date": "2026-12-03",
-      "opening_move": "correction",
-      "ending_move": "verification",
-      "title_pattern": "a luna-26 orbit proves",
+      "opening_move": "document",
+      "ending_move": "admitted_limit",
+      "title_pattern": "vanishing sea ice endangers",
       "humor_lines": 1
     },
     "lab": {
