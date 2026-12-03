@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "simulated-moon-soil-potato-tests-the-powder"
+        }
+      ],
+      "destination": "/a-simulated-moon-soil-potato-tests-the-powder.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "buy-two-get-one-prices-the-third-copy-at-zero"
         }
       ],

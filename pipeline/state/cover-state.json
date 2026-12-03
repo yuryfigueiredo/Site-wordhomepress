@@ -1,22 +1,6 @@
 {
-  "currentCoverId": "simulated-skies-teach-a-quasar-classifier",
+  "currentCoverId": "simulated-moon-soil-potato-tests-the-powder",
   "changes": [
-    {
-      "at": "2026-11-18T21:29:03.312Z",
-      "dia": "2026-11-18",
-      "rodada": "2026-11-18T18:23",
-      "id": "sony-bravia-8-ii-early-price-floor-follows-a-retail-calendar",
-      "tipo": "do dia",
-      "era": "reader-letters-arrive-under-a-headline-nobody-signed"
-    },
-    {
-      "at": "2026-11-19T01:29:30.063Z",
-      "dia": "2026-11-18",
-      "rodada": "2026-11-18T22:23",
-      "id": "webb-confirms-supergiant-sun-like-merger",
-      "tipo": "do dia",
-      "era": "sony-bravia-8-ii-early-price-floor-follows-a-retail-calendar"
-    },
     {
       "at": "2026-11-19T05:34:13.599Z",
       "dia": "2026-11-19",
@@ -664,6 +648,14 @@
       "id": "simulated-skies-teach-a-quasar-classifier",
       "tipo": "rotacionada",
       "era": "buy-two-get-one-prices-the-third-copy-at-zero"
+    },
+    {
+      "at": "2026-12-03T01:30:42.657Z",
+      "dia": "2026-12-02",
+      "rodada": "2026-12-02T22:23",
+      "id": "simulated-moon-soil-potato-tests-the-powder",
+      "tipo": "do dia",
+      "era": "simulated-skies-teach-a-quasar-classifier"
     }
   ],
   "capaVistas": [
@@ -752,6 +744,7 @@
     "enceladus-plume-headline-arrives-without-its-measurement-table",
     "exoplanet-haze-headline-asks-for-a-sink",
     "simulated-skies-teach-a-quasar-classifier",
-    "buy-two-get-one-prices-the-third-copy-at-zero"
+    "buy-two-get-one-prices-the-third-copy-at-zero",
+    "simulated-moon-soil-potato-tests-the-powder"
   ]
 }

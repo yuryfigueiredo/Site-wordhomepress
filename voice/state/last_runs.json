@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-02T17:30:33.589Z",
+  "updated": "2026-12-03T01:30:46.391Z",
   "runs": {
     "analyst": {
-      "id": "buy-two-get-one-prices-the-third-copy-at-zero",
-      "date": "2026-12-02",
-      "opening_move": "dated_fact",
-      "ending_move": "verification",
-      "title_pattern": "a buy-two-get-one sale prices",
+      "id": "simulated-moon-soil-potato-tests-the-powder",
+      "date": "2026-12-03",
+      "opening_move": "object",
+      "ending_move": "flat_statement",
+      "title_pattern": "a potato grown in",
       "humor_lines": 1
     },
     "lab": {

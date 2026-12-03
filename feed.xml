@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A Potato Grown in Simulated Moon Soil Tests the Powder</title>
+      <link>https://www.homeworldpress.com/article.html?id=simulated-moon-soil-potato-tests-the-powder</link>
+      <description>A sprout in inert rock reports on the medium rather than the Moon, and the spent powder is the sample worth reading.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=simulated-moon-soil-potato-tests-the-powder</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>A Buy-Two-Get-One Sale Prices the Third Copy at Zero</title>
       <link>https://www.homeworldpress.com/article.html?id=buy-two-get-one-prices-the-third-copy-at-zero</link>
@@ -77,14 +85,6 @@
       <description>Space.com's Cyber Monday telescope headline bundles a checkable discount with an unverifiable editorial verdict. Only one of them describes the sky.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=price-history-cannot-prove-a-versatile-telescope</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Europa's Ice Shell Decides What a Hidden Ocean Can Eat</title>
-      <link>https://www.homeworldpress.com/article.html?id=europa-ice-shell-controls-ocean-chemical-supply</link>
-      <description>Radiation manufactures oxidants on the surface. Life below would depend on how fast convection drags them down to rock.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=europa-ice-shell-controls-ocean-chemical-supply</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
