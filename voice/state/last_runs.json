@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-03T13:28:20.625Z",
+  "updated": "2026-12-03T17:27:53.423Z",
   "runs": {
     "analyst": {
-      "id": "almanacs-compress-a-solar-mission-into-one-date",
+      "id": "luna-26-orbit-and-landing-are-different-problems",
       "date": "2026-12-03",
-      "opening_move": "document",
-      "ending_move": "consequence",
-      "title_pattern": "almanacs compress a solar",
+      "opening_move": "correction",
+      "ending_move": "verification",
+      "title_pattern": "a luna-26 orbit proves",
       "humor_lines": 1
     },
     "lab": {

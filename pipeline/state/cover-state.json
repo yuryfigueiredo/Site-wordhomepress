@@ -1,22 +1,6 @@
 {
-  "currentCoverId": "almanacs-compress-a-solar-mission-into-one-date",
+  "currentCoverId": "luna-26-orbit-and-landing-are-different-problems",
   "changes": [
-    {
-      "at": "2026-11-19T13:31:42.016Z",
-      "dia": "2026-11-19",
-      "rodada": "2026-11-19T10:23",
-      "id": "one-tooth-cannot-prove-homo-erectus-coexistence",
-      "tipo": "rotacionada",
-      "era": "first-year-penguins-share-water-with-the-krill-fleet"
-    },
-    {
-      "at": "2026-11-19T17:27:48.604Z",
-      "dia": "2026-11-19",
-      "rodada": "2026-11-19T14:23",
-      "id": "weight-space-playgrounds-put-weights-on-screen",
-      "tipo": "do dia",
-      "era": "one-tooth-cannot-prove-homo-erectus-coexistence"
-    },
     {
       "at": "2026-11-19T21:23:52.617Z",
       "dia": "2026-11-19",
@@ -664,6 +648,14 @@
       "id": "almanacs-compress-a-solar-mission-into-one-date",
       "tipo": "do dia",
       "era": "dark-matter-hides-in-the-reionization-degeneracy"
+    },
+    {
+      "at": "2026-12-03T17:27:51.373Z",
+      "dia": "2026-12-03",
+      "rodada": "2026-12-03T14:23",
+      "id": "luna-26-orbit-and-landing-are-different-problems",
+      "tipo": "do dia",
+      "era": "almanacs-compress-a-solar-mission-into-one-date"
     }
   ],
   "capaVistas": [
@@ -755,6 +747,7 @@
     "buy-two-get-one-prices-the-third-copy-at-zero",
     "simulated-moon-soil-potato-tests-the-powder",
     "dark-matter-hides-in-the-reionization-degeneracy",
-    "almanacs-compress-a-solar-mission-into-one-date"
+    "almanacs-compress-a-solar-mission-into-one-date",
+    "luna-26-orbit-and-landing-are-different-problems"
   ]
 }

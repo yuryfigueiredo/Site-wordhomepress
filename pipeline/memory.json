@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T13:28:20.629Z",
+  "updated": "2026-12-03T17:27:53.428Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -922,14 +922,16 @@
       "outcome": "publicada",
       "at": "2026-12-03T13:28:20.628Z",
       "id": "almanacs-compress-a-solar-mission-into-one-date"
+    },
+    "https://www.space.com/astronomy/moon/can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-luna-26-moon-mission": {
+      "slug": "can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-",
+      "topic": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
+      "outcome": "publicada",
+      "at": "2026-12-03T17:27:53.426Z",
+      "id": "luna-26-orbit-and-landing-are-different-problems"
     }
   },
   "publishes": [
-    {
-      "id": "deep-venture-class-claim-needs-a-test",
-      "at": "2026-11-21T05:34:08.515Z",
-      "score": 6.8
-    },
     {
       "id": "a-lunar-land-office-has-to-open-before-the-claims-do",
       "at": "2026-11-21T09:28:21.130Z",
@@ -1223,6 +1225,11 @@
     {
       "id": "almanacs-compress-a-solar-mission-into-one-date",
       "at": "2026-12-03T13:28:20.628Z",
+      "score": 6.8
+    },
+    {
+      "id": "luna-26-orbit-and-landing-are-different-problems",
+      "at": "2026-12-03T17:27:53.426Z",
       "score": 6.8
     }
   ]

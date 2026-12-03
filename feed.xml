@@ -8,6 +8,14 @@
     <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>A Luna-26 Orbit Proves Navigation, Not Descent</title>
+      <link>https://www.homeworldpress.com/article.html?id=luna-26-orbit-and-landing-are-different-problems</link>
+      <description>The engineering that gets a spacecraft to the Moon is cheap to rehearse. The engineering that sets it down is not, and no polar orbiter tests it.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=luna-26-orbit-and-landing-are-different-problems</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Almanacs Compress a Solar Mission Into One Date</title>
       <link>https://www.homeworldpress.com/article.html?id=almanacs-compress-a-solar-mission-into-one-date</link>
       <description>The entry gives a launch year and a boast about watching. The operational facts that decide whether the solar record still holds are nowhere in it.</description>
@@ -77,14 +85,6 @@
       <description>The Verge’s Ultimate 2 discount copy carries a claim about frequency. That is the rarer editorial act, and the only one a buyer can check alone.</description>
       <category>tech</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=the-useful-sentence-in-a-controller-deal-headline</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Year-End Genre Panels Sort a Critic's Reading Year</title>
-      <link>https://www.homeworldpress.com/article.html?id=year-end-genre-panels-sort-a-critics-reading-year</link>
-      <description>A Guardian survey combining science fiction, fantasy and horror shows what a five-slot December panel can report, and what it was never built to decide.</description>
-      <category>culture</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=year-end-genre-panels-sort-a-critics-reading-year</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
