@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:29:13.628Z",
+  "updated": "2026-12-03T13:28:20.629Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -915,14 +915,16 @@
       "outcome": "publicada",
       "at": "2026-12-03T09:29:13.627Z",
       "id": "dark-matter-hides-in-the-reionization-degeneracy"
+    },
+    "https://www.space.com/space-exploration/on-this-day-in-space-december-2-2026": {
+      "slug": "on-this-day-in-space-dec-2-1995-nasa-launches-soho-satellite-to-",
+      "topic": "On this day in space! Dec. 2, 1995: NASA launches SOHO satellite to watch the sun like never before",
+      "outcome": "publicada",
+      "at": "2026-12-03T13:28:20.628Z",
+      "id": "almanacs-compress-a-solar-mission-into-one-date"
     }
   },
   "publishes": [
-    {
-      "id": "eufy-omni-c28-discount-needs-a-baseline",
-      "at": "2026-11-20T21:34:23.025Z",
-      "score": 6.8
-    },
     {
       "id": "deep-venture-class-claim-needs-a-test",
       "at": "2026-11-21T05:34:08.515Z",
@@ -1216,6 +1218,11 @@
     {
       "id": "dark-matter-hides-in-the-reionization-degeneracy",
       "at": "2026-12-03T09:29:13.627Z",
+      "score": 6.8
+    },
+    {
+      "id": "almanacs-compress-a-solar-mission-into-one-date",
+      "at": "2026-12-03T13:28:20.628Z",
       "score": 6.8
     }
   ]

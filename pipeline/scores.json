@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T09:29:12.144Z",
+  "updated": "2026-12-03T13:28:19.094Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -4169,6 +4169,44 @@
           "pts": 1,
           "max": 1,
           "why": "Argues reionization limits constrain the galaxy model first, and names the joint-fit disagreement as the only real particle opening."
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-03"
+    },
+    "almanacs-compress-a-solar-mission-into-one-date": {
+      "score": 6.8,
+      "note": "6.8/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.5,
+          "max": 1.5,
+          "why": "fonte mais recente há 2 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 29% com surveyor-6-lunar-hop-first-surface-launch"
+        },
+        "craft": {
+          "pts": 2,
+          "max": 2,
+          "why": "ritmo e léxico medidos (100%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Reads the anniversary entry's omissions as the evidence: solar continuity has become invisible infrastructure, and the format cannot report "
         }
       },
       "source": "auto",

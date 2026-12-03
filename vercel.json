@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "almanacs-compress-a-solar-mission-into-one-date"
+        }
+      ],
+      "destination": "/a-almanacs-compress-a-solar-mission-into-one-date.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "dark-matter-hides-in-the-reionization-degeneracy"
         }
       ],

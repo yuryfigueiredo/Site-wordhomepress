@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-03T09:29:13.624Z",
+  "updated": "2026-12-03T13:28:20.625Z",
   "runs": {
     "analyst": {
-      "id": "dark-matter-hides-in-the-reionization-degeneracy",
+      "id": "almanacs-compress-a-solar-mission-into-one-date",
       "date": "2026-12-03",
-      "opening_move": "dry_contrast",
-      "ending_move": "admitted_limit",
-      "title_pattern": "dark matter hides inside",
+      "opening_move": "document",
+      "ending_move": "consequence",
+      "title_pattern": "almanacs compress a solar",
       "humor_lines": 1
     },
     "lab": {

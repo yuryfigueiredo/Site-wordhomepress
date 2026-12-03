@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "dark-matter-hides-in-the-reionization-degeneracy",
+  "currentCoverId": "almanacs-compress-a-solar-mission-into-one-date",
   "changes": [
-    {
-      "at": "2026-11-19T09:29:58.217Z",
-      "dia": "2026-11-19",
-      "rodada": "2026-11-19T06:23",
-      "id": "first-year-penguins-share-water-with-the-krill-fleet",
-      "tipo": "do dia",
-      "era": "one-tooth-cannot-prove-homo-erectus-coexistence"
-    },
     {
       "at": "2026-11-19T13:31:42.016Z",
       "dia": "2026-11-19",
@@ -664,6 +656,14 @@
       "id": "dark-matter-hides-in-the-reionization-degeneracy",
       "tipo": "do dia",
       "era": "buy-two-get-one-prices-the-third-copy-at-zero"
+    },
+    {
+      "at": "2026-12-03T13:28:19.321Z",
+      "dia": "2026-12-03",
+      "rodada": "2026-12-03T10:23",
+      "id": "almanacs-compress-a-solar-mission-into-one-date",
+      "tipo": "do dia",
+      "era": "dark-matter-hides-in-the-reionization-degeneracy"
     }
   ],
   "capaVistas": [
@@ -754,6 +754,7 @@
     "simulated-skies-teach-a-quasar-classifier",
     "buy-two-get-one-prices-the-third-copy-at-zero",
     "simulated-moon-soil-potato-tests-the-powder",
-    "dark-matter-hides-in-the-reionization-degeneracy"
+    "dark-matter-hides-in-the-reionization-degeneracy",
+    "almanacs-compress-a-solar-mission-into-one-date"
   ]
 }
