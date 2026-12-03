@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "dark-matter-hides-in-the-reionization-degeneracy"
+        }
+      ],
+      "destination": "/a-dark-matter-hides-in-the-reionization-degeneracy.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "simulated-moon-soil-potato-tests-the-powder"
         }
       ],

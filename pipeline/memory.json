@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:35:52.777Z",
+  "updated": "2026-12-03T09:29:13.628Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -908,14 +908,16 @@
       "topic": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
       "outcome": "reprovada",
       "at": "2026-12-03T05:35:52.777Z"
+    },
+    "https://phys.org/news/2026-12-dark-cosmic-reionization.html": {
+      "slug": "how-dark-matter-could-hide-in-cosmic-reionization",
+      "topic": "How dark matter could hide in cosmic reionization",
+      "outcome": "publicada",
+      "at": "2026-12-03T09:29:13.627Z",
+      "id": "dark-matter-hides-in-the-reionization-degeneracy"
     }
   },
   "publishes": [
-    {
-      "id": "open-ocean-records-decide-the-navy-weather-model-swap",
-      "at": "2026-11-20T17:29:42.946Z",
-      "score": 6.3
-    },
     {
       "id": "eufy-omni-c28-discount-needs-a-baseline",
       "at": "2026-11-20T21:34:23.025Z",
@@ -1209,6 +1211,11 @@
     {
       "id": "simulated-moon-soil-potato-tests-the-powder",
       "at": "2026-12-03T01:30:46.399Z",
+      "score": 6.8
+    },
+    {
+      "id": "dark-matter-hides-in-the-reionization-degeneracy",
+      "at": "2026-12-03T09:29:13.627Z",
       "score": 6.8
     }
   ]

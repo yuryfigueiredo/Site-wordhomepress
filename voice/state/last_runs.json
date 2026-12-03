@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-03T01:30:46.391Z",
+  "updated": "2026-12-03T09:29:13.624Z",
   "runs": {
     "analyst": {
-      "id": "simulated-moon-soil-potato-tests-the-powder",
+      "id": "dark-matter-hides-in-the-reionization-degeneracy",
       "date": "2026-12-03",
-      "opening_move": "object",
-      "ending_move": "flat_statement",
-      "title_pattern": "a potato grown in",
+      "opening_move": "dry_contrast",
+      "ending_move": "admitted_limit",
+      "title_pattern": "dark matter hides inside",
       "humor_lines": 1
     },
     "lab": {

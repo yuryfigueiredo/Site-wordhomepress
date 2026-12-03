@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "buy-two-get-one-prices-the-third-copy-at-zero",
+  "currentCoverId": "dark-matter-hides-in-the-reionization-degeneracy",
   "changes": [
     {
       "at": "2026-11-19T09:29:58.217Z",
@@ -656,6 +656,14 @@
       "id": "buy-two-get-one-prices-the-third-copy-at-zero",
       "tipo": "rotacionada",
       "era": "simulated-moon-soil-potato-tests-the-powder"
+    },
+    {
+      "at": "2026-12-03T09:29:12.365Z",
+      "dia": "2026-12-03",
+      "rodada": "2026-12-03T06:23",
+      "id": "dark-matter-hides-in-the-reionization-degeneracy",
+      "tipo": "do dia",
+      "era": "buy-two-get-one-prices-the-third-copy-at-zero"
     }
   ],
   "capaVistas": [
@@ -745,6 +753,7 @@
     "exoplanet-haze-headline-asks-for-a-sink",
     "simulated-skies-teach-a-quasar-classifier",
     "buy-two-get-one-prices-the-third-copy-at-zero",
-    "simulated-moon-soil-potato-tests-the-powder"
+    "simulated-moon-soil-potato-tests-the-powder",
+    "dark-matter-hides-in-the-reionization-degeneracy"
   ]
 }
