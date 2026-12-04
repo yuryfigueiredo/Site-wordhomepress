@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:36:04.451Z",
+  "updated": "2026-12-04T09:27:52.321Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -4321,6 +4321,44 @@
           "pts": 1,
           "max": 1,
           "why": "Reframes a deal roundup as a fit problem: exit pupil, tremor and eye relief decide the view, and the countdown decides none of them."
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-04"
+    },
+    "electron-microscopy-hard-limit-moves-to-the-sample": {
+      "score": 6.8,
+      "note": "6.8/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.5,
+          "max": 1.5,
+          "why": "fonte mais recente há 1 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 13% com gravitational-lens-supernova-reappearance-time-delay"
+        },
+        "craft": {
+          "pts": 2,
+          "max": 2,
+          "why": "ritmo e léxico medidos (100%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Reframes a resolution headline as a dose-accounting problem and argues the specimen, not the column, becomes the limit."
         }
       },
       "source": "auto",

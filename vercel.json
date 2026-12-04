@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "electron-microscopy-hard-limit-moves-to-the-sample"
+        }
+      ],
+      "destination": "/a-electron-microscopy-hard-limit-moves-to-the-sample.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "cyber-monday-cuts-prices-not-exit-pupil-width"
         }
       ],

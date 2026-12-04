@@ -8,6 +8,14 @@
     <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Electron Microscopy Moves Its Hard Limit From the Lens to the Sample</title>
+      <link>https://www.homeworldpress.com/article.html?id=electron-microscopy-hard-limit-moves-to-the-sample</link>
+      <description>A December report describes watching processes at high resolution while the beam stops damaging the specimen. Electrons per frame is the number to ask about.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=electron-microscopy-hard-limit-moves-to-the-sample</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Cyber Monday Cuts Prices, Not the Width of Your Exit Pupil</title>
       <link>https://www.homeworldpress.com/article.html?id=cyber-monday-cuts-prices-not-exit-pupil-width</link>
       <description>Space.com's late-November stargazing roundup pairs a familiar brand with a countdown. Exit pupil, hand tremor and eye relief decide what a beginner actually sees.</description>
@@ -77,14 +85,6 @@
       <description>The rarest objects in a survey are too few to label themselves. A synthetic training set fixes that shortage and creates a different one.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=simulated-skies-teach-a-quasar-classifier</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Murky Exoplanet Skies Run Chemistry Nobody Has Detected Yet</title>
-      <link>https://www.homeworldpress.com/article.html?id=exoplanet-haze-headline-asks-for-a-sink</link>
-      <description>Phys.org puts a conditional verb in its headline. The chemistry behind it is real; the planetary part is a borrowed analogy and a target list.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=exoplanet-haze-headline-asks-for-a-sink</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

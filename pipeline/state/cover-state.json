@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "cyber-monday-cuts-prices-not-exit-pupil-width",
+  "currentCoverId": "electron-microscopy-hard-limit-moves-to-the-sample",
   "changes": [
     {
       "at": "2026-11-20T09:32:24.943Z",
@@ -656,6 +656,14 @@
       "id": "cyber-monday-cuts-prices-not-exit-pupil-width",
       "tipo": "do dia",
       "era": "luna-26-orbit-and-landing-are-different-problems"
+    },
+    {
+      "at": "2026-12-04T09:27:52.523Z",
+      "dia": "2026-12-04",
+      "rodada": "2026-12-04T06:23",
+      "id": "electron-microscopy-hard-limit-moves-to-the-sample",
+      "tipo": "do dia",
+      "era": "cyber-monday-cuts-prices-not-exit-pupil-width"
     }
   ],
   "capaVistas": [
@@ -750,6 +758,7 @@
     "almanacs-compress-a-solar-mission-into-one-date",
     "luna-26-orbit-and-landing-are-different-problems",
     "vanishing-sea-ice-endangers-unname-antartic-isopods",
-    "cyber-monday-cuts-prices-not-exit-pupil-width"
+    "cyber-monday-cuts-prices-not-exit-pupil-width",
+    "electron-microscopy-hard-limit-moves-to-the-sample"
   ]
 }
