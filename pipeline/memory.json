@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:28:47.928Z",
+  "updated": "2026-12-04T21:29:38.919Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -970,14 +970,16 @@
       "outcome": "publicada",
       "at": "2026-12-04T17:28:47.926Z",
       "id": "provenance-market-stolen-lunar-rover-wheel-facebook-listing"
+    },
+    "https://reactormag.com/holly-black-returns-to-folk-of-the-air-series-with-liars-rule": {
+      "slug": "holly-black-returns-to-folk-of-the-air-series-with-new-book-liar",
+      "topic": "Holly Black Returns to Folk of the Air Series With New Book Liar’s Rule",
+      "outcome": "publicada",
+      "at": "2026-12-04T21:29:38.918Z",
+      "id": "liars-rule-holly-black-folk-of-the-air-return"
     }
   },
   "publishes": [
-    {
-      "id": "infrared-spectra-decide-what-an-engulfed-star-leaves-behind",
-      "at": "2026-11-22T09:34:43.832Z",
-      "score": 6.8
-    },
     {
       "id": "second-low-energy-fermi-catalog-is-a-target-list",
       "at": "2026-11-22T15:38:20.501Z",
@@ -1272,6 +1274,11 @@
       "id": "provenance-market-stolen-lunar-rover-wheel-facebook-listing",
       "at": "2026-12-04T17:28:47.926Z",
       "score": 6.3
+    },
+    {
+      "id": "liars-rule-holly-black-folk-of-the-air-return",
+      "at": "2026-12-04T21:29:38.918Z",
+      "score": 6.8
     }
   ]
 }

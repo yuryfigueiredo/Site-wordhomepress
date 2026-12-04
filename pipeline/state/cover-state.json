@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "electron-microscopy-hard-limit-moves-to-the-sample",
+  "currentCoverId": "liars-rule-holly-black-folk-of-the-air-return",
   "changes": [
-    {
-      "at": "2026-11-20T17:29:41.972Z",
-      "dia": "2026-11-20",
-      "rodada": "2026-11-20T14:23",
-      "id": "euclid-first-comet-survey-pipeline",
-      "tipo": "rotacionada",
-      "era": "apple-neuromancer-must-invent-the-plot-the-novel-never-carried"
-    },
     {
       "at": "2026-11-20T21:34:22.161Z",
       "dia": "2026-11-20",
@@ -664,6 +656,14 @@
       "id": "electron-microscopy-hard-limit-moves-to-the-sample",
       "tipo": "rotacionada",
       "era": "giant-atom-buys-geometry-not-size"
+    },
+    {
+      "at": "2026-12-04T21:29:37.671Z",
+      "dia": "2026-12-04",
+      "rodada": "2026-12-04T18:23",
+      "id": "liars-rule-holly-black-folk-of-the-air-return",
+      "tipo": "do dia",
+      "era": "electron-microscopy-hard-limit-moves-to-the-sample"
     }
   ],
   "capaVistas": [
@@ -760,6 +760,7 @@
     "vanishing-sea-ice-endangers-unname-antartic-isopods",
     "cyber-monday-cuts-prices-not-exit-pupil-width",
     "electron-microscopy-hard-limit-moves-to-the-sample",
-    "giant-atom-buys-geometry-not-size"
+    "giant-atom-buys-geometry-not-size",
+    "liars-rule-holly-black-folk-of-the-air-return"
   ]
 }
