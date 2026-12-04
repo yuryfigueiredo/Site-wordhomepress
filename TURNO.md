@@ -1,20 +1,16 @@
-# Turno — 2026-12-04 01:40 UTC
+# Turno — 2026-12-04 05:36 UTC
 
-- **coleta** — fila: 15 pautas acumuladas em 1 rodada(s) (11/12 feeds ok nesta) → pipeline/leads/2026-12-04.md · 4 novata(s) cortada(s) por fonte/teto, voltam na próxima rodada · feeds fora: Publishing Perspectives: fetch failed (UND_ERR_SOCKET)
+- **coleta** — fila: 27 pautas acumuladas em 2 rodada(s) (11/12 feeds ok nesta) → pipeline/leads/2026-12-04.md · 43 vista(s) fora da janela de 3 filas voltaram a ser coletáveis · 8 novata(s) cortada(s) por fonte/teto, voltam na próxima rodada · feeds fora: Publishing Perspectives: fetch failed (UND_ERR_SOCKET)
 - **rotação diária** — rotação diária aplicada (capa intacta).
 - **manutenção** — errors 0 | ✗ warnings 23
 - **cadência** — 0/5 publicação(ões) hoje
-- **pauta** — Astronomers discover a triple-star system that should not exist just 28 light-years away (Science Daily Astronomy, score 3)
-- **brief** — pipeline/drafts/astronomers-discover-a-triple-star-system-that-should-not-exist-/ criado
-- **texto** — escrito por qoder/Efficient: nearby-triple-star-tests-the-stability-criterion (1182 palavras)
-- **foto** — ✓ foto encontrada: images/posts/astronomers-discover-a-triple-star-system-that-should-not-exist-.jpg (Photo by Solomon Yu on Unsplash)
-- **capa** — astronomers-discover-a-triple-star-system-that-should-not-exist- usa foto real (images/posts/astronomers-discover-a-triple-star-system-that-should-not-exist-.jpg) — nenhuma placa gerada
-- **edição** — tentativa 1 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075004.htm
-- **edição** — tentativa 2 reprovada: 
-- **edição** — tentativa 3 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075004.htm
-- **edição** — tentativa 4 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075004.htm
-- **edição** — tentativa 5 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075004.htm
-- **edição** — tentativa 6 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075004.htm
-- **fotos** — 1 arquivo(s) descartado(s): foto baixada para uma matéria que não chegou ao ar
-- **capa** — index-hero: +1 (capa rotacionada: luna-26-orbit-and-landing-are-different-problems (6.8, Dec 3, 2026) · piso 6.5 · rodada 2026-12-03T22:23)
-- **fim** — rascunho ficou reprovado depois de 6 tentativas — nada publicado, e a pauta fica 72h fora da fila (pipeline/memory.json).
+- **pauta** — These Celestron binoculars are great for hands-on stargazing — late Cyber Monday discounts are keeping prices low (Space.com, score 4)
+- **brief** — pipeline/drafts/these-celestron-binoculars-are-great-for-hands-on-stargazing-lat/ criado
+- **texto** — escrito por qoder/Efficient: cyber-monday-cuts-prices-not-exit-pupil-width (1792 palavras)
+- **foto** — ✓ foto encontrada: images/posts/these-celestron-binoculars-are-great-for-hands-on-stargazing-lat.jpg (Photo by Nathaniel Shuman on Unsplash)
+- **capa** — these-celestron-binoculars-are-great-for-hands-on-stargazing-lat usa foto real (images/posts/these-celestron-binoculars-are-great-for-hands-on-stargazing-lat.jpg) — nenhuma placa gerada
+- **edição** — tentativa 1 reprovada:   ✗ [rhythm] frase com 34 palavras (máximo 30) — bloco 25/32: "A return window that outlasts a week of cloud and haze matters…" (34 palavras)
+- **edição** — aprovado na tentativa 2
+- **nota** — 6.8/10 · 6.8/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)
+- **publicação** — publicado localmente: cyber-monday-cuts-prices-not-exit-pupil-width · nota 6.8/10 · cadência hoje: 1/5
+- **fim** — rodada completa. O commit `turno:` e o push são do runner (Actions ou hwp-turno.sh); o deploy é da Vercel.
