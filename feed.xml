@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cyber Monday Cuts Prices, Not the Width of Your Exit Pupil</title>
+      <link>https://www.homeworldpress.com/article.html?id=cyber-monday-cuts-prices-not-exit-pupil-width</link>
+      <description>Space.com's late-November stargazing roundup pairs a familiar brand with a countdown. Exit pupil, hand tremor and eye relief decide what a beginner actually sees.</description>
+      <category>tech</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=cyber-monday-cuts-prices-not-exit-pupil-width</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Vanishing Sea Ice Endangers Antarctic Isopods Nobody Has Named Yet</title>
       <link>https://www.homeworldpress.com/article.html?id=vanishing-sea-ice-endangers-unname-antartic-isopods</link>
@@ -77,14 +85,6 @@
       <description>Phys.org puts a conditional verb in its headline. The chemistry behind it is real; the planetary part is a borrowed analogy and a target list.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=exoplanet-haze-headline-asks-for-a-sink</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Enceladus' plume headline arrives without its measurement table</title>
-      <link>https://www.homeworldpress.com/article.html?id=enceladus-plume-headline-arrives-without-its-measurement-table</link>
-      <description>Ice grains are the only part of that ocean a flyby can reach, and December's summary reports the find while the accounting stays out of sight.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=enceladus-plume-headline-arrives-without-its-measurement-table</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "cyber-monday-cuts-prices-not-exit-pupil-width"
+        }
+      ],
+      "destination": "/a-cyber-monday-cuts-prices-not-exit-pupil-width.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "vanishing-sea-ice-endangers-unname-antartic-isopods"
         }
       ],

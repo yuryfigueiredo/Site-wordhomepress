@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T01:40:43.036Z",
+  "updated": "2026-12-04T05:36:05.865Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -942,14 +942,16 @@
       "topic": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
       "outcome": "reprovada",
       "at": "2026-12-04T01:40:43.036Z"
+    },
+    "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals": {
+      "slug": "these-celestron-binoculars-are-great-for-hands-on-stargazing-lat",
+      "topic": "These Celestron binoculars are great for hands-on stargazing — late Cyber Monday discounts are keeping prices low",
+      "outcome": "publicada",
+      "at": "2026-12-04T05:36:05.863Z",
+      "id": "cyber-monday-cuts-prices-not-exit-pupil-width"
     }
   },
   "publishes": [
-    {
-      "id": "lunar-bricks-have-to-hold-air-not-weight",
-      "at": "2026-11-21T13:36:19.265Z",
-      "score": 6.8
-    },
     {
       "id": "instagram-contact-studies-concede-the-dose",
       "at": "2026-11-21T17:26:27.067Z",
@@ -1243,6 +1245,11 @@
     {
       "id": "vanishing-sea-ice-endangers-unname-antartic-isopods",
       "at": "2026-12-03T21:33:00.642Z",
+      "score": 6.8
+    },
+    {
+      "id": "cyber-monday-cuts-prices-not-exit-pupil-width",
+      "at": "2026-12-04T05:36:05.863Z",
       "score": 6.8
     }
   ]
