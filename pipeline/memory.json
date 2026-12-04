@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:30:21.034Z",
+  "updated": "2026-12-04T17:28:47.928Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -963,14 +963,16 @@
       "outcome": "publicada",
       "at": "2026-12-04T13:30:21.033Z",
       "id": "giant-atom-buys-geometry-not-size"
+    },
+    "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs": {
+      "slug": "a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and",
+      "topic": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
+      "outcome": "publicada",
+      "at": "2026-12-04T17:28:47.926Z",
+      "id": "provenance-market-stolen-lunar-rover-wheel-facebook-listing"
     }
   },
   "publishes": [
-    {
-      "id": "moon-rocket-engine-hot-fire-duration",
-      "at": "2026-11-22T05:31:50.251Z",
-      "score": 6.8
-    },
     {
       "id": "infrared-spectra-decide-what-an-engulfed-star-leaves-behind",
       "at": "2026-11-22T09:34:43.832Z",
@@ -1265,6 +1267,11 @@
       "id": "giant-atom-buys-geometry-not-size",
       "at": "2026-12-04T13:30:21.033Z",
       "score": 6.8
+    },
+    {
+      "id": "provenance-market-stolen-lunar-rover-wheel-facebook-listing",
+      "at": "2026-12-04T17:28:47.926Z",
+      "score": 6.3
     }
   ]
 }

@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "provenance-market-stolen-lunar-rover-wheel-facebook-listing"
+        }
+      ],
+      "destination": "/a-provenance-market-stolen-lunar-rover-wheel-facebook-listing.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "giant-atom-buys-geometry-not-size"
         }
       ],

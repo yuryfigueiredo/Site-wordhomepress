@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-04T13:30:21.031Z",
+  "updated": "2026-12-04T17:28:47.921Z",
   "runs": {
     "analyst": {
-      "id": "giant-atom-buys-geometry-not-size",
+      "id": "provenance-market-stolen-lunar-rover-wheel-facebook-listing",
       "date": "2026-12-04",
-      "opening_move": "object",
-      "ending_move": "verification",
-      "title_pattern": "engineered giant atom puts",
+      "opening_move": "document",
+      "ending_move": "consequence",
+      "title_pattern": "a facebook listing turned",
       "humor_lines": 1
     },
     "lab": {

@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "giant-atom-buys-geometry-not-size",
+  "currentCoverId": "electron-microscopy-hard-limit-moves-to-the-sample",
   "changes": [
     {
       "at": "2026-11-20T17:29:41.972Z",
@@ -656,6 +656,14 @@
       "id": "giant-atom-buys-geometry-not-size",
       "tipo": "do dia",
       "era": "electron-microscopy-hard-limit-moves-to-the-sample"
+    },
+    {
+      "at": "2026-12-04T17:28:46.828Z",
+      "dia": "2026-12-04",
+      "rodada": "2026-12-04T14:23",
+      "id": "electron-microscopy-hard-limit-moves-to-the-sample",
+      "tipo": "rotacionada",
+      "era": "giant-atom-buys-geometry-not-size"
     }
   ],
   "capaVistas": [
