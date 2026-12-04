@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:33:00.642Z",
+  "updated": "2026-12-04T01:40:43.036Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -936,6 +936,12 @@
       "outcome": "publicada",
       "at": "2026-12-03T21:33:00.642Z",
       "id": "vanishing-sea-ice-endangers-unname-antartic-isopods"
+    },
+    "https://www.sciencedaily.com/releases/2026/11/261130075004.htm": {
+      "slug": "astronomers-discover-a-triple-star-system-that-should-not-exist-",
+      "topic": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "outcome": "reprovada",
+      "at": "2026-12-04T01:40:43.036Z"
     }
   },
   "publishes": [

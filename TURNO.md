@@ -1,16 +1,20 @@
-# Turno — 2026-12-03 21:33 UTC
+# Turno — 2026-12-04 01:40 UTC
 
-- **coleta** — fila: 39 pautas acumuladas em 7 rodada(s) (11/12 feeds ok nesta) → pipeline/leads/2026-12-03.md · 17 novata(s) cortada(s) por fonte/teto, voltam na próxima rodada · feeds fora: Publishing Perspectives: fetch failed (UND_ERR_SOCKET)
+- **coleta** — fila: 15 pautas acumuladas em 1 rodada(s) (11/12 feeds ok nesta) → pipeline/leads/2026-12-04.md · 4 novata(s) cortada(s) por fonte/teto, voltam na próxima rodada · feeds fora: Publishing Perspectives: fetch failed (UND_ERR_SOCKET)
 - **rotação diária** — rotação diária aplicada (capa intacta).
 - **manutenção** — errors 0 | ✗ warnings 23
-- **cadência** — 4/5 publicação(ões) hoje
-- **pauta** — Vanishing sea ice threatens Southern Ocean isopod species diversity (Phys.org, score 4)
-- **brief** — pipeline/drafts/vanishing-sea-ice-threatens-southern-ocean-isopod-species-divers/ criado
-- **texto** — escrito por qoder/Efficient: vanishing-sea-ice-endangers-unname-antartic-isopods (1157 palavras)
-- **foto** — ✓ foto encontrada: images/posts/vanishing-sea-ice-threatens-southern-ocean-isopod-species-divers.jpg (Photo by Paul Einerhand on Unsplash)
-- **capa** — vanishing-sea-ice-threatens-southern-ocean-isopod-species-divers usa foto real (images/posts/vanishing-sea-ice-threatens-southern-ocean-isopod-species-divers.jpg) — nenhuma placa gerada
-- **edição** — tentativa 1 reprovada:   ✗ [photo-query] photoQuery 7 palavras (máximo 6): "Southern Ocean research vessel deck ice net" — quero 3 a 6 palavras concretas da CENA que a foto deveria mostrar (ex.: "ion trap laser laboratory vacuum")
-- **edição** — aprovado na tentativa 2
-- **nota** — 6.8/10 · 6.8/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)
-- **publicação** — publicado localmente: vanishing-sea-ice-endangers-unname-antartic-isopods · nota 6.8/10 · cadência hoje: 5/5
-- **fim** — rodada completa. O commit `turno:` e o push são do runner (Actions ou hwp-turno.sh); o deploy é da Vercel.
+- **cadência** — 0/5 publicação(ões) hoje
+- **pauta** — Astronomers discover a triple-star system that should not exist just 28 light-years away (Science Daily Astronomy, score 3)
+- **brief** — pipeline/drafts/astronomers-discover-a-triple-star-system-that-should-not-exist-/ criado
+- **texto** — escrito por qoder/Efficient: nearby-triple-star-tests-the-stability-criterion (1182 palavras)
+- **foto** — ✓ foto encontrada: images/posts/astronomers-discover-a-triple-star-system-that-should-not-exist-.jpg (Photo by Solomon Yu on Unsplash)
+- **capa** — astronomers-discover-a-triple-star-system-that-should-not-exist- usa foto real (images/posts/astronomers-discover-a-triple-star-system-that-should-not-exist-.jpg) — nenhuma placa gerada
+- **edição** — tentativa 1 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075004.htm
+- **edição** — tentativa 2 reprovada: 
+- **edição** — tentativa 3 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075004.htm
+- **edição** — tentativa 4 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075004.htm
+- **edição** — tentativa 5 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075004.htm
+- **edição** — tentativa 6 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075004.htm
+- **fotos** — 1 arquivo(s) descartado(s): foto baixada para uma matéria que não chegou ao ar
+- **capa** — index-hero: +1 (capa rotacionada: luna-26-orbit-and-landing-are-different-problems (6.8, Dec 3, 2026) · piso 6.5 · rodada 2026-12-03T22:23)
+- **fim** — rascunho ficou reprovado depois de 6 tentativas — nada publicado, e a pauta fica 72h fora da fila (pipeline/memory.json).
