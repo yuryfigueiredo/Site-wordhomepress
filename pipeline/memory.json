@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:27:53.697Z",
+  "updated": "2026-12-04T13:30:21.034Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -956,14 +956,16 @@
       "outcome": "publicada",
       "at": "2026-12-04T09:27:53.695Z",
       "id": "electron-microscopy-hard-limit-moves-to-the-sample"
+    },
+    "https://phys.org/news/2026-12-giant-atom-reshapes-interact.html": {
+      "slug": "researchers-engineer-giant-atom-that-reshapes-how-light-and-matt",
+      "topic": "Researchers engineer giant atom that reshapes how light and matter interact",
+      "outcome": "publicada",
+      "at": "2026-12-04T13:30:21.033Z",
+      "id": "giant-atom-buys-geometry-not-size"
     }
   },
   "publishes": [
-    {
-      "id": "three-helicopters-underwrite-a-reactor-demo",
-      "at": "2026-11-21T23:30:05.983Z",
-      "score": 7.3
-    },
     {
       "id": "moon-rocket-engine-hot-fire-duration",
       "at": "2026-11-22T05:31:50.251Z",
@@ -1257,6 +1259,11 @@
     {
       "id": "electron-microscopy-hard-limit-moves-to-the-sample",
       "at": "2026-12-04T09:27:53.695Z",
+      "score": 6.8
+    },
+    {
+      "id": "giant-atom-buys-geometry-not-size",
+      "at": "2026-12-04T13:30:21.033Z",
       "score": 6.8
     }
   ]

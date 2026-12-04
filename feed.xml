@@ -8,6 +8,14 @@
     <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Engineered Giant Atom Puts Its Coupling Spread Along the Wire</title>
+      <link>https://www.homeworldpress.com/article.html?id=giant-atom-buys-geometry-not-size</link>
+      <description>The reshaping claim rests on where an emitter touches the field, and that geography is where both the payoff and the cost sit.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=giant-atom-buys-geometry-not-size</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Electron Microscopy Moves Its Hard Limit From the Lens to the Sample</title>
       <link>https://www.homeworldpress.com/article.html?id=electron-microscopy-hard-limit-moves-to-the-sample</link>
       <description>A December report describes watching processes at high resolution while the beam stops damaging the specimen. Electrons per frame is the number to ask about.</description>
@@ -77,14 +85,6 @@
       <description>The anniversary entry records a liftoff. Everything that made Yutu a risk began after touchdown, which the headline leaves undated.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=change-e3-anniversary-belongs-to-a-launch-not-a-landing</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Simulated Skies Teach an Algorithm to Recognize a Distant Quasar</title>
-      <link>https://www.homeworldpress.com/article.html?id=simulated-skies-teach-a-quasar-classifier</link>
-      <description>The rarest objects in a survey are too few to label themselves. A synthetic training set fixes that shortage and creates a different one.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=simulated-skies-teach-a-quasar-classifier</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

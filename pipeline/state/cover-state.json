@@ -1,22 +1,6 @@
 {
-  "currentCoverId": "electron-microscopy-hard-limit-moves-to-the-sample",
+  "currentCoverId": "giant-atom-buys-geometry-not-size",
   "changes": [
-    {
-      "at": "2026-11-20T09:32:24.943Z",
-      "dia": "2026-11-20",
-      "rodada": "2026-11-20T06:23",
-      "id": "euclid-first-comet-survey-pipeline",
-      "tipo": "do dia",
-      "era": "voyager-1-launched-second-and-outran-voyager-2"
-    },
-    {
-      "at": "2026-11-20T13:29:48.243Z",
-      "dia": "2026-11-20",
-      "rodada": "2026-11-20T10:23",
-      "id": "apple-neuromancer-must-invent-the-plot-the-novel-never-carried",
-      "tipo": "do dia",
-      "era": "euclid-first-comet-survey-pipeline"
-    },
     {
       "at": "2026-11-20T17:29:41.972Z",
       "dia": "2026-11-20",
@@ -664,6 +648,14 @@
       "id": "electron-microscopy-hard-limit-moves-to-the-sample",
       "tipo": "do dia",
       "era": "cyber-monday-cuts-prices-not-exit-pupil-width"
+    },
+    {
+      "at": "2026-12-04T13:30:19.671Z",
+      "dia": "2026-12-04",
+      "rodada": "2026-12-04T10:23",
+      "id": "giant-atom-buys-geometry-not-size",
+      "tipo": "do dia",
+      "era": "electron-microscopy-hard-limit-moves-to-the-sample"
     }
   ],
   "capaVistas": [
@@ -759,6 +751,7 @@
     "luna-26-orbit-and-landing-are-different-problems",
     "vanishing-sea-ice-endangers-unname-antartic-isopods",
     "cyber-monday-cuts-prices-not-exit-pupil-width",
-    "electron-microscopy-hard-limit-moves-to-the-sample"
+    "electron-microscopy-hard-limit-moves-to-the-sample",
+    "giant-atom-buys-geometry-not-size"
   ]
 }

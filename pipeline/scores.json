@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:27:52.321Z",
+  "updated": "2026-12-04T13:30:19.471Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -4359,6 +4359,44 @@
           "pts": 1,
           "max": 1,
           "why": "Reframes a resolution headline as a dose-accounting problem and argues the specimen, not the column, becomes the limit."
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-04"
+    },
+    "giant-atom-buys-geometry-not-size": {
+      "score": 6.8,
+      "note": "6.8/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.5,
+          "max": 1.5,
+          "why": "fonte mais recente há 2 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 11% com lunar-farside-radio-telescopes-cosmic-dark-ages"
+        },
+        "craft": {
+          "pts": 2,
+          "max": 2,
+          "why": "ritmo e léxico medidos (100%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Reframes the result as a fabrication and integration claim, arguing prior art already delivers the physics at stake."
         }
       },
       "source": "auto",

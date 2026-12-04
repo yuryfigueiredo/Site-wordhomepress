@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "giant-atom-buys-geometry-not-size"
+        }
+      ],
+      "destination": "/a-giant-atom-buys-geometry-not-size.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "electron-microscopy-hard-limit-moves-to-the-sample"
         }
       ],
