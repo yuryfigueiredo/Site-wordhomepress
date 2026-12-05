@@ -1,22 +1,6 @@
 {
-  "currentCoverId": "martian-crater-ice-walls-set-the-loss-rate",
+  "currentCoverId": "organic-haze-exoplanet-skies-slow-reactors",
   "changes": [
-    {
-      "at": "2026-11-21T13:36:18.384Z",
-      "dia": "2026-11-21",
-      "rodada": "2026-11-21T10:23",
-      "id": "lunar-bricks-have-to-hold-air-not-weight",
-      "tipo": "do dia",
-      "era": "a-lunar-land-office-has-to-open-before-the-claims-do"
-    },
-    {
-      "at": "2026-11-21T17:26:26.181Z",
-      "dia": "2026-11-21",
-      "rodada": "2026-11-21T14:23",
-      "id": "instagram-contact-studies-concede-the-dose",
-      "tipo": "do dia",
-      "era": "lunar-bricks-have-to-hold-air-not-weight"
-    },
     {
       "at": "2026-11-21T21:37:54.348Z",
       "dia": "2026-11-21",
@@ -656,6 +640,14 @@
       "id": "martian-crater-ice-walls-set-the-loss-rate",
       "tipo": "do dia",
       "era": "liars-rule-holly-black-folk-of-the-air-return"
+    },
+    {
+      "at": "2026-12-05T17:34:07.736Z",
+      "dia": "2026-12-05",
+      "rodada": "2026-12-05T14:23",
+      "id": "organic-haze-exoplanet-skies-slow-reactors",
+      "tipo": "do dia",
+      "era": "martian-crater-ice-walls-set-the-loss-rate"
     }
   ],
   "capaVistas": [
@@ -755,6 +747,7 @@
     "giant-atom-buys-geometry-not-size",
     "liars-rule-holly-black-folk-of-the-air-return",
     "gemini-7-endurance-flight-outweighs-rendezvous-first",
-    "martian-crater-ice-walls-set-the-loss-rate"
+    "martian-crater-ice-walls-set-the-loss-rate",
+    "organic-haze-exoplanet-skies-slow-reactors"
   ]
 }

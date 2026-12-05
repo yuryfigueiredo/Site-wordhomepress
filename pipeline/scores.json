@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:31:24.894Z",
+  "updated": "2026-12-05T17:34:07.430Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -4549,6 +4549,44 @@
           "pts": 1,
           "max": 1,
           "why": "Reframes a buried-ice story as a boundary problem: margin geometry, not ice presence, sets how long crater reservoirs last."
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-05"
+    },
+    "organic-haze-exoplanet-skies-slow-reactors": {
+      "score": 6.8,
+      "note": "6.8/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.5,
+          "max": 1.5,
+          "why": "fonte mais recente há 1 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 11% com exoplanet-haze-headline-asks-for-a-sink"
+        },
+        "craft": {
+          "pts": 2,
+          "max": 2,
+          "why": "ritmo e léxico medidos (100%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Reframes a hazy world from a ruined spectrum into a scheduling priority defined by two measurable quantities."
         }
       },
       "source": "auto",

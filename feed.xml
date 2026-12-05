@@ -8,6 +8,14 @@
     <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Organic Haze Turns Exoplanet Skies Into Slow Reactors</title>
+      <link>https://www.homeworldpress.com/article.html?id=organic-haze-exoplanet-skies-slow-reactors</link>
+      <description>A smoggy atmosphere can make heavy organics and then block the light that destroys them. That double job is why observers are revisiting targets they used to skip.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=organic-haze-exoplanet-skies-slow-reactors</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Martian Crater Ice Ends in Walls, and Walls Set the Loss Rate</title>
       <link>https://www.homeworldpress.com/article.html?id=martian-crater-ice-walls-set-the-loss-rate</link>
       <description>The new crater-glacier claim is about shape: a cliff at the margin is where a buried body of ice can escape, and that geometry carries more consequence than the presence of the ice itself.</description>
@@ -77,14 +85,6 @@
       <description>The engineering that gets a spacecraft to the Moon is cheap to rehearse. The engineering that sets it down is not, and no polar orbiter tests it.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=luna-26-orbit-and-landing-are-different-problems</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Almanacs Compress a Solar Mission Into One Date</title>
-      <link>https://www.homeworldpress.com/article.html?id=almanacs-compress-a-solar-mission-into-one-date</link>
-      <description>The entry gives a launch year and a boast about watching. The operational facts that decide whether the solar record still holds are nowhere in it.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=almanacs-compress-a-solar-mission-into-one-date</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
