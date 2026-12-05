@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:29:09.310Z",
+  "updated": "2026-12-05T13:31:24.894Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -4511,6 +4511,44 @@
           "pts": 1,
           "max": 1,
           "why": "Argues the anniversary headline's duration claim outranks its first-ever claim, a sequence claim nobody in the coverage tests."
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-05"
+    },
+    "martian-crater-ice-walls-set-the-loss-rate": {
+      "score": 6.8,
+      "note": "6.8/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.5,
+          "max": 1.5,
+          "why": "fonte mais recente há 1 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 13% com liars-rule-holly-black-folk-of-the-air-return"
+        },
+        "craft": {
+          "pts": 2,
+          "max": 2,
+          "why": "ritmo e léxico medidos (100%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Reframes a buried-ice story as a boundary problem: margin geometry, not ice presence, sets how long crater reservoirs last."
         }
       },
       "source": "auto",

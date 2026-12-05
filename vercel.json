@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "martian-crater-ice-walls-set-the-loss-rate"
+        }
+      ],
+      "destination": "/a-martian-crater-ice-walls-set-the-loss-rate.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "gemini-7-endurance-flight-outweighs-rendezvous-first"
         }
       ],

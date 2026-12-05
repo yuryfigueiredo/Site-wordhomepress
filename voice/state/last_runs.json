@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-05T05:29:10.745Z",
+  "updated": "2026-12-05T13:31:26.582Z",
   "runs": {
     "analyst": {
-      "id": "gemini-7-endurance-flight-outweighs-rendezvous-first",
+      "id": "martian-crater-ice-walls-set-the-loss-rate",
       "date": "2026-12-05",
-      "opening_move": "dated_fact",
-      "ending_move": "verification",
-      "title_pattern": "gemini 7's rendezvous headline",
+      "opening_move": "object",
+      "ending_move": "small_observation",
+      "title_pattern": "martian crater ice ends",
       "humor_lines": 1
     },
     "lab": {

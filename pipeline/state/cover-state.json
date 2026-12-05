@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "liars-rule-holly-black-folk-of-the-air-return",
+  "currentCoverId": "martian-crater-ice-walls-set-the-loss-rate",
   "changes": [
-    {
-      "at": "2026-11-21T09:28:20.230Z",
-      "dia": "2026-11-21",
-      "rodada": "2026-11-21T06:23",
-      "id": "a-lunar-land-office-has-to-open-before-the-claims-do",
-      "tipo": "do dia",
-      "era": "deep-venture-class-claim-needs-a-test"
-    },
     {
       "at": "2026-11-21T13:36:18.384Z",
       "dia": "2026-11-21",
@@ -656,6 +648,14 @@
       "id": "liars-rule-holly-black-folk-of-the-air-return",
       "tipo": "rotacionada",
       "era": "gemini-7-endurance-flight-outweighs-rendezvous-first"
+    },
+    {
+      "at": "2026-12-05T13:31:25.119Z",
+      "dia": "2026-12-05",
+      "rodada": "2026-12-05T10:23",
+      "id": "martian-crater-ice-walls-set-the-loss-rate",
+      "tipo": "do dia",
+      "era": "liars-rule-holly-black-folk-of-the-air-return"
     }
   ],
   "capaVistas": [
@@ -754,6 +754,7 @@
     "electron-microscopy-hard-limit-moves-to-the-sample",
     "giant-atom-buys-geometry-not-size",
     "liars-rule-holly-black-folk-of-the-air-return",
-    "gemini-7-endurance-flight-outweighs-rendezvous-first"
+    "gemini-7-endurance-flight-outweighs-rendezvous-first",
+    "martian-crater-ice-walls-set-the-loss-rate"
   ]
 }
