@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "gemini-7-endurance-flight-outweighs-rendezvous-first",
+  "currentCoverId": "liars-rule-holly-black-folk-of-the-air-return",
   "changes": [
-    {
-      "at": "2026-11-21T05:34:06.951Z",
-      "dia": "2026-11-21",
-      "rodada": "2026-11-21T02:23",
-      "id": "deep-venture-class-claim-needs-a-test",
-      "tipo": "do dia",
-      "era": "apple-neuromancer-must-invent-the-plot-the-novel-never-carried"
-    },
     {
       "at": "2026-11-21T09:28:20.230Z",
       "dia": "2026-11-21",
@@ -656,6 +648,14 @@
       "id": "gemini-7-endurance-flight-outweighs-rendezvous-first",
       "tipo": "do dia",
       "era": "liars-rule-holly-black-folk-of-the-air-return"
+    },
+    {
+      "at": "2026-12-05T09:28:08.824Z",
+      "dia": "2026-12-05",
+      "rodada": "2026-12-05T06:23",
+      "id": "liars-rule-holly-black-folk-of-the-air-return",
+      "tipo": "rotacionada",
+      "era": "gemini-7-endurance-flight-outweighs-rendezvous-first"
     }
   ],
   "capaVistas": [

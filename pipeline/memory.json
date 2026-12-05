@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:29:10.749Z",
+  "updated": "2026-12-05T09:28:08.695Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -984,6 +984,12 @@
       "outcome": "publicada",
       "at": "2026-12-05T05:29:10.748Z",
       "id": "gemini-7-endurance-flight-outweighs-rendezvous-first"
+    },
+    "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole": {
+      "slug": "private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2",
+      "topic": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
+      "outcome": "falha_texto",
+      "at": "2026-12-05T09:28:08.695Z"
     }
   },
   "publishes": [
