@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "gemini-7-endurance-flight-outweighs-rendezvous-first"
+        }
+      ],
+      "destination": "/a-gemini-7-endurance-flight-outweighs-rendezvous-first.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "liars-rule-holly-black-folk-of-the-air-return"
         }
       ],

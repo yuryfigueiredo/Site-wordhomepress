@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Gemini 7's Rendezvous Headline Hides the Harder Two-Week Problem</title>
+      <link>https://www.homeworldpress.com/article.html?id=gemini-7-endurance-flight-outweighs-rendezvous-first</link>
+      <description>The 2026 anniversary copy leads with a first. The duration behind it is the fact that decided what later crewed missions could be asked to do.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=gemini-7-endurance-flight-outweighs-rendezvous-first</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Liar's Rule Brings Holly Black Back to Elfhame</title>
       <link>https://www.homeworldpress.com/article.html?id=liars-rule-holly-black-folk-of-the-air-return</link>
@@ -77,14 +85,6 @@
       <description>Energy injection from annihilating or decaying particles warms the same gas that early galaxies are already credited with heating, and the fit does not care who did it.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=dark-matter-hides-in-the-reionization-degeneracy</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Potato Grown in Simulated Moon Soil Tests the Powder</title>
-      <link>https://www.homeworldpress.com/article.html?id=simulated-moon-soil-potato-tests-the-powder</link>
-      <description>A sprout in inert rock reports on the medium rather than the Moon, and the spent powder is the sample worth reading.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=simulated-moon-soil-potato-tests-the-powder</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

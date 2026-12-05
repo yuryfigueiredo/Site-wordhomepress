@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:29:38.919Z",
+  "updated": "2026-12-05T05:29:10.749Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -977,14 +977,16 @@
       "outcome": "publicada",
       "at": "2026-12-04T21:29:38.918Z",
       "id": "liars-rule-holly-black-folk-of-the-air-return"
+    },
+    "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026": {
+      "slug": "on-this-day-in-space-dec-4-1965-nasa-launches-gemini-7-astronaut",
+      "topic": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
+      "outcome": "publicada",
+      "at": "2026-12-05T05:29:10.748Z",
+      "id": "gemini-7-endurance-flight-outweighs-rendezvous-first"
     }
   },
   "publishes": [
-    {
-      "id": "second-low-energy-fermi-catalog-is-a-target-list",
-      "at": "2026-11-22T15:38:20.501Z",
-      "score": 7.8
-    },
     {
       "id": "voyagers-24-hour-light-time-costs-two-days-per-repair",
       "at": "2026-11-22T21:28:53.584Z",
@@ -1278,6 +1280,11 @@
     {
       "id": "liars-rule-holly-black-folk-of-the-air-return",
       "at": "2026-12-04T21:29:38.918Z",
+      "score": 6.8
+    },
+    {
+      "id": "gemini-7-endurance-flight-outweighs-rendezvous-first",
+      "at": "2026-12-05T05:29:10.748Z",
       "score": 6.8
     }
   ]

@@ -1,22 +1,6 @@
 {
-  "currentCoverId": "liars-rule-holly-black-folk-of-the-air-return",
+  "currentCoverId": "gemini-7-endurance-flight-outweighs-rendezvous-first",
   "changes": [
-    {
-      "at": "2026-11-20T21:34:22.161Z",
-      "dia": "2026-11-20",
-      "rodada": "2026-11-20T18:23",
-      "id": "eufy-omni-c28-discount-needs-a-baseline",
-      "tipo": "do dia",
-      "era": "euclid-first-comet-survey-pipeline"
-    },
-    {
-      "at": "2026-11-21T01:38:02.921Z",
-      "dia": "2026-11-20",
-      "rodada": "2026-11-20T22:23",
-      "id": "apple-neuromancer-must-invent-the-plot-the-novel-never-carried",
-      "tipo": "rotacionada",
-      "era": "eufy-omni-c28-discount-needs-a-baseline"
-    },
     {
       "at": "2026-11-21T05:34:06.951Z",
       "dia": "2026-11-21",
@@ -664,6 +648,14 @@
       "id": "liars-rule-holly-black-folk-of-the-air-return",
       "tipo": "do dia",
       "era": "electron-microscopy-hard-limit-moves-to-the-sample"
+    },
+    {
+      "at": "2026-12-05T05:29:09.500Z",
+      "dia": "2026-12-05",
+      "rodada": "2026-12-05T02:23",
+      "id": "gemini-7-endurance-flight-outweighs-rendezvous-first",
+      "tipo": "do dia",
+      "era": "liars-rule-holly-black-folk-of-the-air-return"
     }
   ],
   "capaVistas": [
@@ -761,6 +753,7 @@
     "cyber-monday-cuts-prices-not-exit-pupil-width",
     "electron-microscopy-hard-limit-moves-to-the-sample",
     "giant-atom-buys-geometry-not-size",
-    "liars-rule-holly-black-folk-of-the-air-return"
+    "liars-rule-holly-black-folk-of-the-air-return",
+    "gemini-7-endurance-flight-outweighs-rendezvous-first"
   ]
 }
