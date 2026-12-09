@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:34:10.022Z",
+  "updated": "2026-12-09T01:34:46.573Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1004,6 +1004,12 @@
       "outcome": "publicada",
       "at": "2026-12-05T17:34:10.021Z",
       "id": "organic-haze-exoplanet-skies-slow-reactors"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261207182459.htm": {
+      "slug": "saturns-icy-moon-may-be-making-alien-life-easier-to-find",
+      "topic": "Saturn’s icy moon may be making alien life easier to find",
+      "outcome": "reprovada",
+      "at": "2026-12-09T01:34:46.573Z"
     }
   },
   "publishes": [

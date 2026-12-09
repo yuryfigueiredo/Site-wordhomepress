@@ -1,166 +1,6 @@
 {
-  "currentCoverId": "organic-haze-exoplanet-skies-slow-reactors",
+  "currentCoverId": "martian-crater-ice-walls-set-the-loss-rate",
   "changes": [
-    {
-      "at": "2026-11-21T21:37:54.348Z",
-      "dia": "2026-11-21",
-      "rodada": "2026-11-21T18:23",
-      "id": "lunar-bricks-have-to-hold-air-not-weight",
-      "tipo": "rotacionada",
-      "era": "instagram-contact-studies-concede-the-dose"
-    },
-    {
-      "at": "2026-11-22T01:23:55.571Z",
-      "dia": "2026-11-21",
-      "rodada": "2026-11-21T22:23",
-      "id": "three-helicopters-underwrite-a-reactor-demo",
-      "tipo": "do dia",
-      "era": "lunar-bricks-have-to-hold-air-not-weight"
-    },
-    {
-      "at": "2026-11-22T05:31:49.395Z",
-      "dia": "2026-11-22",
-      "rodada": "2026-11-22T02:23",
-      "id": "moon-rocket-engine-hot-fire-duration",
-      "tipo": "do dia",
-      "era": "three-helicopters-underwrite-a-reactor-demo"
-    },
-    {
-      "at": "2026-11-22T09:34:42.971Z",
-      "dia": "2026-11-22",
-      "rodada": "2026-11-22T06:23",
-      "id": "infrared-spectra-decide-what-an-engulfed-star-leaves-behind",
-      "tipo": "do dia",
-      "era": "moon-rocket-engine-hot-fire-duration"
-    },
-    {
-      "at": "2026-11-22T13:54:27.564Z",
-      "dia": "2026-11-22",
-      "rodada": "2026-11-22T10:23",
-      "id": "moon-rocket-engine-hot-fire-duration",
-      "tipo": "rotacionada",
-      "era": "infrared-spectra-decide-what-an-engulfed-star-leaves-behind"
-    },
-    {
-      "at": "2026-11-22T17:23:51.920Z",
-      "dia": "2026-11-22",
-      "rodada": "2026-11-22T14:23",
-      "id": "second-low-energy-fermi-catalog-is-a-target-list",
-      "tipo": "do dia",
-      "era": "moon-rocket-engine-hot-fire-duration"
-    },
-    {
-      "at": "2026-11-22T21:28:50.064Z",
-      "dia": "2026-11-22",
-      "rodada": "2026-11-22T18:23",
-      "id": "voyagers-24-hour-light-time-costs-two-days-per-repair",
-      "tipo": "do dia",
-      "era": "second-low-energy-fermi-catalog-is-a-target-list"
-    },
-    {
-      "at": "2026-11-23T01:30:36.765Z",
-      "dia": "2026-11-22",
-      "rodada": "2026-11-22T22:23",
-      "id": "local-ai-onboarding-moved-from-model-choice-to-installation",
-      "tipo": "do dia",
-      "era": "voyagers-24-hour-light-time-costs-two-days-per-repair"
-    },
-    {
-      "at": "2026-11-23T05:31:49.551Z",
-      "dia": "2026-11-23",
-      "rodada": "2026-11-23T02:23",
-      "id": "launch-access-now-decides-constellation-coverage",
-      "tipo": "do dia",
-      "era": "local-ai-onboarding-moved-from-model-choice-to-installation"
-    },
-    {
-      "at": "2026-11-23T09:31:54.046Z",
-      "dia": "2026-11-23",
-      "rodada": "2026-11-23T06:23",
-      "id": "local-ai-onboarding-moved-from-model-choice-to-installation",
-      "tipo": "rotacionada",
-      "era": "launch-access-now-decides-constellation-coverage"
-    },
-    {
-      "at": "2026-11-23T13:33:06.174Z",
-      "dia": "2026-11-23",
-      "rodada": "2026-11-23T10:23",
-      "id": "last-soviet-mars-probe-archive-nobody-can-open",
-      "tipo": "do dia",
-      "era": "local-ai-onboarding-moved-from-model-choice-to-installation"
-    },
-    {
-      "at": "2026-11-23T17:23:59.179Z",
-      "dia": "2026-11-23",
-      "rodada": "2026-11-23T14:23",
-      "id": "blade-runner-2099-swaps-who-holds-the-clipboard",
-      "tipo": "do dia",
-      "era": "last-soviet-mars-probe-archive-nobody-can-open"
-    },
-    {
-      "at": "2026-11-23T21:23:52.110Z",
-      "dia": "2026-11-23",
-      "rodada": "2026-11-23T18:23",
-      "id": "last-soviet-mars-probe-archive-nobody-can-open",
-      "tipo": "rotacionada",
-      "era": "blade-runner-2099-swaps-who-holds-the-clipboard"
-    },
-    {
-      "at": "2026-11-24T01:30:19.538Z",
-      "dia": "2026-11-23",
-      "rodada": "2026-11-23T22:23",
-      "id": "fourteen-years-of-motion-at-the-edge-of-the-solar-wind",
-      "tipo": "do dia",
-      "era": "last-soviet-mars-probe-archive-nobody-can-open"
-    },
-    {
-      "at": "2026-11-24T05:31:11.641Z",
-      "dia": "2026-11-24",
-      "rodada": "2026-11-24T02:23",
-      "id": "physics-prior-outvotes-particle-measurement",
-      "tipo": "do dia",
-      "era": "fourteen-years-of-motion-at-the-edge-of-the-solar-wind"
-    },
-    {
-      "at": "2026-11-24T09:33:05.331Z",
-      "dia": "2026-11-24",
-      "rodada": "2026-11-24T06:23",
-      "id": "fourteen-years-of-motion-at-the-edge-of-the-solar-wind",
-      "tipo": "rotacionada",
-      "era": "physics-prior-outvotes-particle-measurement"
-    },
-    {
-      "at": "2026-11-24T13:28:15.981Z",
-      "dia": "2026-11-24",
-      "rodada": "2026-11-24T10:23",
-      "id": "mars-bacterial-habitats-reactor-schedule-constraint",
-      "tipo": "do dia",
-      "era": "fourteen-years-of-motion-at-the-edge-of-the-solar-wind"
-    },
-    {
-      "at": "2026-11-24T17:26:43.193Z",
-      "dia": "2026-11-24",
-      "rodada": "2026-11-24T14:23",
-      "id": "calibration-star-pulses-expose-hidden-companion",
-      "tipo": "do dia",
-      "era": "mars-bacterial-habitats-reactor-schedule-constraint"
-    },
-    {
-      "at": "2026-11-24T21:27:23.787Z",
-      "dia": "2026-11-24",
-      "rodada": "2026-11-24T18:23",
-      "id": "playing-a-violin-changes-the-player-before-the-wood",
-      "tipo": "do dia",
-      "era": "calibration-star-pulses-expose-hidden-companion"
-    },
-    {
-      "at": "2026-11-25T01:29:54.206Z",
-      "dia": "2026-11-24",
-      "rodada": "2026-11-24T22:23",
-      "id": "far-side-moon-rocks-test-where-the-lunar-timeline-was-drawn",
-      "tipo": "do dia",
-      "era": "playing-a-violin-changes-the-player-before-the-wood"
-    },
     {
       "at": "2026-11-25T05:30:28.894Z",
       "dia": "2026-11-25",
@@ -648,6 +488,14 @@
       "id": "organic-haze-exoplanet-skies-slow-reactors",
       "tipo": "do dia",
       "era": "martian-crater-ice-walls-set-the-loss-rate"
+    },
+    {
+      "at": "2026-12-09T01:34:46.706Z",
+      "dia": "2026-12-08",
+      "rodada": "2026-12-08T22:23",
+      "id": "martian-crater-ice-walls-set-the-loss-rate",
+      "tipo": "rotacionada",
+      "era": "organic-haze-exoplanet-skies-slow-reactors"
     }
   ],
   "capaVistas": [
