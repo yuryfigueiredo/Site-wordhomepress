@@ -579,7 +579,12 @@
       "rodada": "2026-12-09T14:23",
       "at": "2026-12-09T17:23:22.378Z",
       "resultado": "cadência: a última matéria está no ar há 1.9h (mínimo 3h) — esta rodada só coleta e checa."
+    },
+    {
+      "rodada": "2026-12-09T18:23",
+      "at": "2026-12-09T21:29:44.278Z",
+      "resultado": "rodada completa. O commit `turno:` e o push são do runner (Actions ou hwp-turno.sh); o deploy é da Vercel."
     }
   ],
-  "updated": "2026-12-09T17:23:22.378Z"
+  "updated": "2026-12-09T21:29:44.278Z"
 }
