@@ -1,20 +1,15 @@
-# Turno — 2026-12-09 05:33 UTC
+# Turno — 2026-12-09 09:26 UTC
 
-- **coleta** — fila: 39 pautas acumuladas em 2 rodada(s) (11/12 feeds ok nesta) → pipeline/leads/2026-12-09.md · 41 vista(s) fora da janela de 3 filas voltaram a ser coletáveis · 18 novata(s) cortada(s) por fonte/teto, voltam na próxima rodada · feeds fora: Publishing Perspectives: fetch failed (UND_ERR_SOCKET)
+- **coleta** — fila: 39 pautas acumuladas em 3 rodada(s) (11/12 feeds ok nesta) → pipeline/leads/2026-12-09.md · 17 novata(s) cortada(s) por fonte/teto, voltam na próxima rodada · feeds fora: Publishing Perspectives: fetch failed (UND_ERR_SOCKET)
 - **rotação diária** — rotação diária aplicada (capa intacta).
 - **manutenção** — errors 0 | ✗ warnings 24
-- **cadência** — 0/5 publicação(ões) hoje
-- **pauta** — Astronomers are running out of time to study a bizarre giant planet (Science Daily Astronomy, score 4)
-- **brief** — pipeline/drafts/astronomers-are-running-out-of-time-to-study-a-bizarre-giant-pla/ criado
-- **texto** — escrito por qoder/Efficient: telescope-queues-decide-bizarre-giant-planet (1044 palavras)
-- **foto** — ✓ foto encontrada: images/posts/astronomers-are-running-out-of-time-to-study-a-bizarre-giant-pla.jpg (Photo by lee ya on Unsplash)
-- **capa** — astronomers-are-running-out-of-time-to-study-a-bizarre-giant-pla usa foto real (images/posts/astronomers-are-running-out-of-time-to-study-a-bizarre-giant-pla.jpg) — nenhuma placa gerada
-- **edição** — tentativa 1 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075021.htm
-- **edição** — tentativa 2 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075021.htm
-- **edição** — tentativa 3 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075021.htm
-- **edição** — tentativa 4 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075021.htm
-- **edição** — tentativa 5 reprovada:   ✗ [network] fonte não existe mais (HTTP 404): https://www.sciencedaily.com/releases/2026-11-261130075021.htm
-- **edição** — aprovado na tentativa 6
+- **cadência** — 1/5 publicação(ões) hoje
+- **pauta** — On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century (Space.com, score 4)
+- **brief** — pipeline/drafts/on-this-day-in-space-dec-7-1972-nasa-launches-apollo-17-astronau/ criado
+- **texto** — escrito por qoder/Efficient: apollo-17-closed-a-century-of-moon-flight (1069 palavras)
+- **foto** — ✓ foto encontrada: images/posts/on-this-day-in-space-dec-7-1972-nasa-launches-apollo-17-astronau.jpg (Photo by Annie Spratt on Unsplash)
+- **capa** — on-this-day-in-space-dec-7-1972-nasa-launches-apollo-17-astronau usa foto real (images/posts/on-this-day-in-space-dec-7-1972-nasa-launches-apollo-17-astronau.jpg) — nenhuma placa gerada
+- **edição** — aprovado na tentativa 1
 - **nota** — 6.8/10 · 6.8/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)
-- **publicação** — publicado localmente: telescope-queues-decide-bizarre-giant-planet · nota 6.8/10 · cadência hoje: 1/5
+- **publicação** — publicado localmente: apollo-17-closed-a-century-of-moon-flight · nota 6.8/10 · cadência hoje: 2/5
 - **fim** — rodada completa. O commit `turno:` e o push são do runner (Actions ou hwp-turno.sh); o deploy é da Vercel.
