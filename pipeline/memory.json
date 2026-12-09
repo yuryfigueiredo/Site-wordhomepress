@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T05:33:07.826Z",
+  "updated": "2026-12-09T09:26:31.068Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1017,14 +1017,16 @@
       "outcome": "publicada",
       "at": "2026-12-09T05:33:07.825Z",
       "id": "telescope-queues-decide-bizarre-giant-planet"
+    },
+    "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026": {
+      "slug": "on-this-day-in-space-dec-7-1972-nasa-launches-apollo-17-astronau",
+      "topic": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
+      "outcome": "publicada",
+      "at": "2026-12-09T09:26:31.067Z",
+      "id": "apollo-17-closed-a-century-of-moon-flight"
     }
   },
   "publishes": [
-    {
-      "id": "casting-headline-asks-readers-to-treat-paperwork-as-plot",
-      "at": "2026-11-23T09:31:54.959Z",
-      "score": 6.3
-    },
     {
       "id": "last-soviet-mars-probe-archive-nobody-can-open",
       "at": "2026-11-23T13:33:07.161Z",
@@ -1318,6 +1320,11 @@
     {
       "id": "telescope-queues-decide-bizarre-giant-planet",
       "at": "2026-12-09T05:33:07.825Z",
+      "score": 6.8
+    },
+    {
+      "id": "apollo-17-closed-a-century-of-moon-flight",
+      "at": "2026-12-09T09:26:31.067Z",
       "score": 6.8
     }
   ]

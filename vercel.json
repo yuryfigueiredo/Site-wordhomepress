@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "apollo-17-closed-a-century-of-moon-flight"
+        }
+      ],
+      "destination": "/a-apollo-17-closed-a-century-of-moon-flight.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "telescope-queues-decide-bizarre-giant-planet"
         }
       ],

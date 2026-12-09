@@ -8,6 +8,14 @@
     <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Apollo 17 Closed a Century of Crewed Moon Flight</title>
+      <link>https://www.homeworldpress.com/article.html?id=apollo-17-closed-a-century-of-moon-flight</link>
+      <description>The anniversary label says last crewed flight to the Moon of the twentieth century. That narrower sentence is the one worth keeping, and it changes what a return would have to prove.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=apollo-17-closed-a-century-of-moon-flight</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Telescope Queues Decide the Life of a Bizarre Giant Planet</title>
       <link>https://www.homeworldpress.com/article.html?id=telescope-queues-decide-bizarre-giant-planet</link>
       <description>A syndicated release announces a deadline without naming a planet, a clock or a mechanism. Which of the two clocks is running determines whether the object is a target or a rumor.</description>
@@ -78,14 +86,6 @@
       <category>tech</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=cyber-monday-cuts-prices-not-exit-pupil-width</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vanishing Sea Ice Endangers Antarctic Isopods Nobody Has Named Yet</title>
-      <link>https://www.homeworldpress.com/article.html?id=vanishing-sea-ice-endangers-unname-antartic-isopods</link>
-      <description>The sharp word in the new Southern Ocean story is diversity, not ice, and the species most exposed are the ones surveys have never described.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=vanishing-sea-ice-endangers-unname-antartic-isopods</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

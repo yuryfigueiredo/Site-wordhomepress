@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "telescope-queues-decide-bizarre-giant-planet",
+  "currentCoverId": "apollo-17-closed-a-century-of-moon-flight",
   "changes": [
     {
       "at": "2026-11-25T09:29:08.559Z",
@@ -496,6 +496,14 @@
       "id": "telescope-queues-decide-bizarre-giant-planet",
       "tipo": "do dia",
       "era": "martian-crater-ice-walls-set-the-loss-rate"
+    },
+    {
+      "at": "2026-12-09T09:26:29.592Z",
+      "dia": "2026-12-09",
+      "rodada": "2026-12-09T06:23",
+      "id": "apollo-17-closed-a-century-of-moon-flight",
+      "tipo": "do dia",
+      "era": "telescope-queues-decide-bizarre-giant-planet"
     }
   ],
   "capaVistas": [
@@ -597,6 +605,7 @@
     "gemini-7-endurance-flight-outweighs-rendezvous-first",
     "martian-crater-ice-walls-set-the-loss-rate",
     "organic-haze-exoplanet-skies-slow-reactors",
-    "telescope-queues-decide-bizarre-giant-planet"
+    "telescope-queues-decide-bizarre-giant-planet",
+    "apollo-17-closed-a-century-of-moon-flight"
   ]
 }
