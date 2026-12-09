@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "telescope-queues-decide-bizarre-giant-planet",
+  "currentCoverId": "serene-borrows-the-artemis-reactor-for-enceladus",
   "changes": [
-    {
-      "at": "2026-11-25T13:30:25.430Z",
-      "dia": "2026-11-25",
-      "rodada": "2026-11-25T10:23",
-      "id": "chromosome-editing-workflow-moves-the-bottleneck-into-tissue-culture",
-      "tipo": "do dia",
-      "era": "deep-water-salp-forces-old-nets-to-account-for-absences"
-    },
     {
       "at": "2026-11-25T17:29:11.779Z",
       "dia": "2026-11-25",
@@ -504,6 +496,14 @@
       "id": "telescope-queues-decide-bizarre-giant-planet",
       "tipo": "rotacionada",
       "era": "apollo-17-closed-a-century-of-moon-flight"
+    },
+    {
+      "at": "2026-12-09T17:23:22.313Z",
+      "dia": "2026-12-09",
+      "rodada": "2026-12-09T14:23",
+      "id": "serene-borrows-the-artemis-reactor-for-enceladus",
+      "tipo": "do dia",
+      "era": "telescope-queues-decide-bizarre-giant-planet"
     }
   ],
   "capaVistas": [
@@ -606,6 +606,7 @@
     "martian-crater-ice-walls-set-the-loss-rate",
     "organic-haze-exoplanet-skies-slow-reactors",
     "telescope-queues-decide-bizarre-giant-planet",
-    "apollo-17-closed-a-century-of-moon-flight"
+    "apollo-17-closed-a-century-of-moon-flight",
+    "serene-borrows-the-artemis-reactor-for-enceladus"
   ]
 }
