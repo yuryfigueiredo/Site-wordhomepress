@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:34:46.573Z",
+  "updated": "2026-12-09T05:33:07.826Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1010,14 +1010,16 @@
       "topic": "Saturn’s icy moon may be making alien life easier to find",
       "outcome": "reprovada",
       "at": "2026-12-09T01:34:46.573Z"
+    },
+    "https://www.sciencedaily.com/releases/2026/11/261130075021.htm": {
+      "slug": "astronomers-are-running-out-of-time-to-study-a-bizarre-giant-pla",
+      "topic": "Astronomers are running out of time to study a bizarre giant planet",
+      "outcome": "publicada",
+      "at": "2026-12-09T05:33:07.825Z",
+      "id": "telescope-queues-decide-bizarre-giant-planet"
     }
   },
   "publishes": [
-    {
-      "id": "launch-access-now-decides-constellation-coverage",
-      "at": "2026-11-23T05:31:50.440Z",
-      "score": 6.8
-    },
     {
       "id": "casting-headline-asks-readers-to-treat-paperwork-as-plot",
       "at": "2026-11-23T09:31:54.959Z",
@@ -1311,6 +1313,11 @@
     {
       "id": "organic-haze-exoplanet-skies-slow-reactors",
       "at": "2026-12-05T17:34:10.021Z",
+      "score": 6.8
+    },
+    {
+      "id": "telescope-queues-decide-bizarre-giant-planet",
+      "at": "2026-12-09T05:33:07.825Z",
       "score": 6.8
     }
   ]

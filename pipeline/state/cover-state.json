@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "martian-crater-ice-walls-set-the-loss-rate",
+  "currentCoverId": "telescope-queues-decide-bizarre-giant-planet",
   "changes": [
-    {
-      "at": "2026-11-25T05:30:28.894Z",
-      "dia": "2026-11-25",
-      "rodada": "2026-11-25T02:23",
-      "id": "playing-a-violin-changes-the-player-before-the-wood",
-      "tipo": "rotacionada",
-      "era": "far-side-moon-rocks-test-where-the-lunar-timeline-was-drawn"
-    },
     {
       "at": "2026-11-25T09:29:08.559Z",
       "dia": "2026-11-25",
@@ -496,6 +488,14 @@
       "id": "martian-crater-ice-walls-set-the-loss-rate",
       "tipo": "rotacionada",
       "era": "organic-haze-exoplanet-skies-slow-reactors"
+    },
+    {
+      "at": "2026-12-09T05:33:06.618Z",
+      "dia": "2026-12-09",
+      "rodada": "2026-12-09T02:23",
+      "id": "telescope-queues-decide-bizarre-giant-planet",
+      "tipo": "do dia",
+      "era": "martian-crater-ice-walls-set-the-loss-rate"
     }
   ],
   "capaVistas": [
@@ -596,6 +596,7 @@
     "liars-rule-holly-black-folk-of-the-air-return",
     "gemini-7-endurance-flight-outweighs-rendezvous-first",
     "martian-crater-ice-walls-set-the-loss-rate",
-    "organic-haze-exoplanet-skies-slow-reactors"
+    "organic-haze-exoplanet-skies-slow-reactors",
+    "telescope-queues-decide-bizarre-giant-planet"
   ]
 }

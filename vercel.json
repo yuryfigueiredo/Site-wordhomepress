@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "telescope-queues-decide-bizarre-giant-planet"
+        }
+      ],
+      "destination": "/a-telescope-queues-decide-bizarre-giant-planet.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "organic-haze-exoplanet-skies-slow-reactors"
         }
       ],
