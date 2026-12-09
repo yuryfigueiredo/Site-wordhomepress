@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "hidden-quantum-state-2d-materials-information-storage"
+        }
+      ],
+      "destination": "/a-hidden-quantum-state-2d-materials-information-storage.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "serene-borrows-the-artemis-reactor-for-enceladus"
         }
       ],

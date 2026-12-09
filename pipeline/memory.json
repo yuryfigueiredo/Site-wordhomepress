@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:31:06.197Z",
+  "updated": "2026-12-09T21:29:43.614Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1035,14 +1035,16 @@
       "outcome": "publicada",
       "at": "2026-12-09T15:31:06.195Z",
       "id": "serene-borrows-the-artemis-reactor-for-enceladus"
+    },
+    "https://phys.org/news/2026-12-hidden-quantum-state-2d-materials.html": {
+      "slug": "hidden-quantum-state-identified-in-2d-materials-could-offer-anot",
+      "topic": "Hidden quantum state identified in 2D materials could offer another way to store information",
+      "outcome": "publicada",
+      "at": "2026-12-09T21:29:43.613Z",
+      "id": "hidden-quantum-state-2d-materials-information-storage"
     }
   },
   "publishes": [
-    {
-      "id": "blade-runner-2099-swaps-who-holds-the-clipboard",
-      "at": "2026-11-23T16:35:32.431Z",
-      "score": 7.3
-    },
     {
       "id": "fourteen-years-of-motion-at-the-edge-of-the-solar-wind",
       "at": "2026-11-24T01:30:20.479Z",
@@ -1337,6 +1339,11 @@
       "id": "serene-borrows-the-artemis-reactor-for-enceladus",
       "at": "2026-12-09T15:31:06.195Z",
       "score": 6.9
+    },
+    {
+      "id": "hidden-quantum-state-2d-materials-information-storage",
+      "at": "2026-12-09T21:29:43.613Z",
+      "score": 6.8
     }
   ]
 }

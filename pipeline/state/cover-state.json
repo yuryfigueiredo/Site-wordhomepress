@@ -1,22 +1,6 @@
 {
-  "currentCoverId": "serene-borrows-the-artemis-reactor-for-enceladus",
+  "currentCoverId": "hidden-quantum-state-2d-materials-information-storage",
   "changes": [
-    {
-      "at": "2026-11-25T17:29:11.779Z",
-      "dia": "2026-11-25",
-      "rodada": "2026-11-25T14:23",
-      "id": "a-fifty-dollar-pocket-reader-moves-the-risk-onto-support",
-      "tipo": "do dia",
-      "era": "chromosome-editing-workflow-moves-the-bottleneck-into-tissue-culture"
-    },
-    {
-      "at": "2026-11-25T21:23:30.838Z",
-      "dia": "2026-11-25",
-      "rodada": "2026-11-25T18:23",
-      "id": "chromosome-editing-workflow-moves-the-bottleneck-into-tissue-culture",
-      "tipo": "rotacionada",
-      "era": "a-fifty-dollar-pocket-reader-moves-the-risk-onto-support"
-    },
     {
       "at": "2026-11-26T01:30:41.378Z",
       "dia": "2026-11-25",
@@ -504,6 +488,14 @@
       "id": "serene-borrows-the-artemis-reactor-for-enceladus",
       "tipo": "do dia",
       "era": "telescope-queues-decide-bizarre-giant-planet"
+    },
+    {
+      "at": "2026-12-09T21:29:42.308Z",
+      "dia": "2026-12-09",
+      "rodada": "2026-12-09T18:23",
+      "id": "hidden-quantum-state-2d-materials-information-storage",
+      "tipo": "do dia",
+      "era": "serene-borrows-the-artemis-reactor-for-enceladus"
     }
   ],
   "capaVistas": [
@@ -607,6 +599,7 @@
     "organic-haze-exoplanet-skies-slow-reactors",
     "telescope-queues-decide-bizarre-giant-planet",
     "apollo-17-closed-a-century-of-moon-flight",
-    "serene-borrows-the-artemis-reactor-for-enceladus"
+    "serene-borrows-the-artemis-reactor-for-enceladus",
+    "hidden-quantum-state-2d-materials-information-storage"
   ]
 }

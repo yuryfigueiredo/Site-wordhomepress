@@ -8,6 +8,14 @@
     <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>A Hidden Quantum State Still Has to Hold a Bit</title>
+      <link>https://www.homeworldpress.com/article.html?id=hidden-quantum-state-2d-materials-information-storage</link>
+      <description>The December report names a mechanism and leaves out the energy needed to write one bit, which is the number that decides anything.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=hidden-quantum-state-2d-materials-information-storage</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>A Reactor Borrowed for Artemis Could Return Enceladus Samples</title>
       <link>https://www.homeworldpress.com/article.html?id=serene-borrows-the-artemis-reactor-for-enceladus</link>
       <description>The SERENE concept reaches the Saturn system in 5.5 years on tanker refueling and ion thrusters. The harder number is 250 degrees for six hours, the bake every returned sample must survive.</description>
@@ -77,14 +85,6 @@
       <description>The reshaping claim rests on where an emitter touches the field, and that geography is where both the payoff and the cost sit.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=giant-atom-buys-geometry-not-size</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Electron Microscopy Moves Its Hard Limit From the Lens to the Sample</title>
-      <link>https://www.homeworldpress.com/article.html?id=electron-microscopy-hard-limit-moves-to-the-sample</link>
-      <description>A December report describes watching processes at high resolution while the beam stops damaging the specimen. Electrons per frame is the number to ask about.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=electron-microscopy-hard-limit-moves-to-the-sample</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
