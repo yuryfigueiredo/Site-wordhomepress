@@ -8,6 +8,14 @@
     <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>A Reactor Borrowed for Artemis Could Return Enceladus Samples</title>
+      <link>https://www.homeworldpress.com/article.html?id=serene-borrows-the-artemis-reactor-for-enceladus</link>
+      <description>The SERENE concept reaches the Saturn system in 5.5 years on tanker refueling and ion thrusters. The harder number is 250 degrees for six hours, the bake every returned sample must survive.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=serene-borrows-the-artemis-reactor-for-enceladus</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Apollo 17 Closed a Century of Crewed Moon Flight</title>
       <link>https://www.homeworldpress.com/article.html?id=apollo-17-closed-a-century-of-moon-flight</link>
       <description>The anniversary label says last crewed flight to the Moon of the twentieth century. That narrower sentence is the one worth keeping, and it changes what a return would have to prove.</description>
@@ -77,14 +85,6 @@
       <description>A December report describes watching processes at high resolution while the beam stops damaging the specimen. Electrons per frame is the number to ask about.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=electron-microscopy-hard-limit-moves-to-the-sample</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cyber Monday Cuts Prices, Not the Width of Your Exit Pupil</title>
-      <link>https://www.homeworldpress.com/article.html?id=cyber-monday-cuts-prices-not-exit-pupil-width</link>
-      <description>Space.com's late-November stargazing roundup pairs a familiar brand with a countdown. Exit pupil, hand tremor and eye relief decide what a beginner actually sees.</description>
-      <category>tech</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=cyber-monday-cuts-prices-not-exit-pupil-width</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:26:31.068Z",
+  "updated": "2026-12-09T15:31:06.197Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1024,14 +1024,20 @@
       "outcome": "publicada",
       "at": "2026-12-09T09:26:31.067Z",
       "id": "apollo-17-closed-a-century-of-moon-flight"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261201200725.htm": {
+      "slug": "uranus-and-neptune-look-like-twins-but-their-origins-may-be-worl",
+      "topic": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+      "outcome": "falha_texto",
+      "at": "2026-12-09T13:24:26.257Z"
+    },
+    "https://phys.org/news/2026-12-nuclear-powered-starship-mission-pieces.html": {
+      "outcome": "publicada",
+      "at": "2026-12-09T15:31:06.195Z",
+      "id": "serene-borrows-the-artemis-reactor-for-enceladus"
     }
   },
   "publishes": [
-    {
-      "id": "last-soviet-mars-probe-archive-nobody-can-open",
-      "at": "2026-11-23T13:33:07.161Z",
-      "score": 6.8
-    },
     {
       "id": "blade-runner-2099-swaps-who-holds-the-clipboard",
       "at": "2026-11-23T16:35:32.431Z",
@@ -1326,6 +1332,11 @@
       "id": "apollo-17-closed-a-century-of-moon-flight",
       "at": "2026-12-09T09:26:31.067Z",
       "score": 6.8
+    },
+    {
+      "id": "serene-borrows-the-artemis-reactor-for-enceladus",
+      "at": "2026-12-09T15:31:06.195Z",
+      "score": 6.9
     }
   ]
 }

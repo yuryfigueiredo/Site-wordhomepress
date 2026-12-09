@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-09T09:26:31.064Z",
+  "updated": "2026-12-09T15:31:06.192Z",
   "runs": {
     "analyst": {
-      "id": "apollo-17-closed-a-century-of-moon-flight",
+      "id": "serene-borrows-the-artemis-reactor-for-enceladus",
       "date": "2026-12-09",
-      "opening_move": "dated_fact",
-      "ending_move": "admitted_limit",
-      "title_pattern": "apollo 17 closed a",
+      "opening_move": "document",
+      "ending_move": "consequence",
+      "title_pattern": "a reactor borrowed for",
       "humor_lines": 1
     },
     "lab": {

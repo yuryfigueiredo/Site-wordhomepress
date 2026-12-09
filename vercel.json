@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "serene-borrows-the-artemis-reactor-for-enceladus"
+        }
+      ],
+      "destination": "/a-serene-borrows-the-artemis-reactor-for-enceladus.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "apollo-17-closed-a-century-of-moon-flight"
         }
       ],
