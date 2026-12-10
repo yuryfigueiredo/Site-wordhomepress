@@ -8,6 +8,14 @@
     <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Webb's Exomoon Claim Hides Its Real Test in the Fine Print</title>
+      <link>https://www.homeworldpress.com/article.html?id=webb-exomoon-claim-transit-timing-test</link>
+      <description>The hedged wording of the announcement is the accurate part, and the deciding evidence is a schedule of transit times rather than a sharper picture.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=webb-exomoon-claim-transit-timing-test</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Europa Clipper's Camera Turns Back to a Known Answer</title>
       <link>https://www.homeworldpress.com/article.html?id=europa-clipper-earth-images-cruise-calibration</link>
       <description>The frames are worth what a known-answer test is worth, which is more than the item implies and less than the thumbnail suggests.</description>
@@ -77,14 +85,6 @@
       <description>The new crater-glacier claim is about shape: a cliff at the margin is where a buried body of ice can escape, and that geometry carries more consequence than the presence of the ice itself.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=martian-crater-ice-walls-set-the-loss-rate</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gemini 7's Rendezvous Headline Hides the Harder Two-Week Problem</title>
-      <link>https://www.homeworldpress.com/article.html?id=gemini-7-endurance-flight-outweighs-rendezvous-first</link>
-      <description>The 2026 anniversary copy leads with a first. The duration behind it is the fact that decided what later crewed missions could be asked to do.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=gemini-7-endurance-flight-outweighs-rendezvous-first</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

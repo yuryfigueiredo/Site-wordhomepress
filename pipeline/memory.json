@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:29:18.638Z",
+  "updated": "2026-12-10T13:30:46.833Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1063,14 +1063,16 @@
       "outcome": "publicada",
       "at": "2026-12-10T09:29:18.637Z",
       "id": "europa-clipper-earth-images-cruise-calibration"
+    },
+    "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system": {
+      "slug": "the-james-webb-space-telescope-may-have-just-discovered-the-1st-",
+      "topic": "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system",
+      "outcome": "publicada",
+      "at": "2026-12-10T13:30:46.832Z",
+      "id": "webb-exomoon-claim-transit-timing-test"
     }
   },
   "publishes": [
-    {
-      "id": "calibration-star-pulses-expose-hidden-companion",
-      "at": "2026-11-24T17:26:44.070Z",
-      "score": 6.8
-    },
     {
       "id": "playing-a-violin-changes-the-player-before-the-wood",
       "at": "2026-11-24T21:27:24.763Z",
@@ -1364,6 +1366,11 @@
     {
       "id": "europa-clipper-earth-images-cruise-calibration",
       "at": "2026-12-10T09:29:18.637Z",
+      "score": 6.8
+    },
+    {
+      "id": "webb-exomoon-claim-transit-timing-test",
+      "at": "2026-12-10T13:30:46.832Z",
       "score": 6.8
     }
   ]

@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "europa-clipper-earth-images-cruise-calibration",
+  "currentCoverId": "webb-exomoon-claim-transit-timing-test",
   "changes": [
-    {
-      "at": "2026-11-26T13:28:01.832Z",
-      "dia": "2026-11-26",
-      "rodada": "2026-11-26T10:23",
-      "id": "carbon-nanotubes-give-rival-electron-models-a-common-test",
-      "tipo": "do dia",
-      "era": "dark-matter-telescope-anomaly-arrives-before-its-number"
-    },
     {
       "at": "2026-11-26T23:32:45.505Z",
       "dia": "2026-11-26",
@@ -496,6 +488,14 @@
       "id": "europa-clipper-earth-images-cruise-calibration",
       "tipo": "do dia",
       "era": "chandra-black-hole-pair-x-ray-evidence"
+    },
+    {
+      "at": "2026-12-10T13:30:39.141Z",
+      "dia": "2026-12-10",
+      "rodada": "2026-12-10T10:23",
+      "id": "webb-exomoon-claim-transit-timing-test",
+      "tipo": "do dia",
+      "era": "europa-clipper-earth-images-cruise-calibration"
     }
   ],
   "capaVistas": [
@@ -602,6 +602,7 @@
     "serene-borrows-the-artemis-reactor-for-enceladus",
     "hidden-quantum-state-2d-materials-information-storage",
     "chandra-black-hole-pair-x-ray-evidence",
-    "europa-clipper-earth-images-cruise-calibration"
+    "europa-clipper-earth-images-cruise-calibration",
+    "webb-exomoon-claim-transit-timing-test"
   ]
 }

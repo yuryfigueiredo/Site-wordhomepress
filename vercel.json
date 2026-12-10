@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "webb-exomoon-claim-transit-timing-test"
+        }
+      ],
+      "destination": "/a-webb-exomoon-claim-transit-timing-test.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "europa-clipper-earth-images-cruise-calibration"
         }
       ],
