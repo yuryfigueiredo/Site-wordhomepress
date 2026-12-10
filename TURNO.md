@@ -1,15 +1,15 @@
-# Turno — 2026-12-10 13:30 UTC
+# Turno — 2026-12-10 17:26 UTC
 
-- **coleta** — fila: 29 pautas acumuladas em 4 rodada(s) (10/12 feeds ok nesta) → pipeline/leads/2026-12-10.md · 14 novata(s) cortada(s) por fonte/teto, voltam na próxima rodada · feeds fora: Publishing Perspectives: fetch failed (UND_ERR_SOCKET); Hacker News: fetch failed (UND_ERR_CONNECT_TIMEOUT)
+- **coleta** — fila: 32 pautas acumuladas em 6 rodada(s) (11/12 feeds ok nesta) → pipeline/leads/2026-12-10.md · 21 novata(s) cortada(s) por fonte/teto, voltam na próxima rodada · feeds fora: Publishing Perspectives: fetch failed (UND_ERR_SOCKET)
 - **rotação diária** — rotação diária aplicada (capa intacta).
 - **manutenção** — errors 0 | ✗ warnings 25
-- **cadência** — 3/5 publicação(ões) hoje
-- **pauta** — The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system (Space.com, score 4)
-- **brief** — pipeline/drafts/the-james-webb-space-telescope-may-have-just-discovered-the-1st-/ criado
-- **texto** — escrito por qoder/Efficient: webb-exomoon-claim-transit-timing-test (1246 palavras)
-- **foto** — ✓ foto encontrada: images/posts/the-james-webb-space-telescope-may-have-just-discovered-the-1st-.jpg (Photo by Randy Laybourne on Unsplash)
-- **capa** — the-james-webb-space-telescope-may-have-just-discovered-the-1st- usa foto real (images/posts/the-james-webb-space-telescope-may-have-just-discovered-the-1st-.jpg) — nenhuma placa gerada
+- **cadência** — 4/5 publicação(ões) hoje
+- **pauta** — NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet (Space.com, score 4)
+- **brief** — pipeline/drafts/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-missi/ criado
+- **texto** — escrito por qoder/Efficient: mars-odyssey-relay-margin-retirement (1117 palavras)
+- **foto** — ✓ foto encontrada: images/posts/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-missi.jpg (Photo by Stephan Widua on Unsplash)
+- **capa** — nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-missi usa foto real (images/posts/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-missi.jpg) — nenhuma placa gerada
 - **edição** — aprovado na tentativa 1
 - **nota** — 6.8/10 · 6.8/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)
-- **publicação** — publicado localmente: webb-exomoon-claim-transit-timing-test · nota 6.8/10 · cadência hoje: 4/5
+- **publicação** — publicado localmente: mars-odyssey-relay-margin-retirement · nota 6.8/10 · cadência hoje: 5/5
 - **fim** — rodada completa. O commit `turno:` e o push são do runner (Actions ou hwp-turno.sh); o deploy é da Vercel.
