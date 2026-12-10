@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "mars-odyssey-relay-margin-retirement",
+  "currentCoverId": "webb-exomoon-claim-transit-timing-test",
   "changes": [
     {
       "at": "2026-11-26T23:32:45.505Z",
@@ -504,6 +504,14 @@
       "id": "mars-odyssey-relay-margin-retirement",
       "tipo": "do dia",
       "era": "webb-exomoon-claim-transit-timing-test"
+    },
+    {
+      "at": "2026-12-10T21:23:25.289Z",
+      "dia": "2026-12-10",
+      "rodada": "2026-12-10T18:23",
+      "id": "webb-exomoon-claim-transit-timing-test",
+      "tipo": "rotacionada",
+      "era": "mars-odyssey-relay-margin-retirement"
     }
   ],
   "capaVistas": [
