@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:24:54.737Z",
+  "updated": "2026-12-10T05:27:35.739Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1049,14 +1049,16 @@
       "outcome": "publicada",
       "at": "2026-12-10T01:24:54.736Z",
       "id": "webb-survey-young-world-flares-moon-candidates"
+    },
+    "https://phys.org/news/2026-12-chandra-black-hole-pair.html": {
+      "slug": "chandra-confirms-record-breaking-black-hole-pair",
+      "topic": "Chandra confirms record-breaking black hole pair",
+      "outcome": "publicada",
+      "at": "2026-12-10T05:27:35.739Z",
+      "id": "chandra-black-hole-pair-x-ray-evidence"
     }
   },
   "publishes": [
-    {
-      "id": "physics-prior-outvotes-particle-measurement",
-      "at": "2026-11-24T05:31:12.668Z",
-      "score": 6.8
-    },
     {
       "id": "mars-bacterial-habitats-reactor-schedule-constraint",
       "at": "2026-11-24T13:28:16.934Z",
@@ -1351,6 +1353,11 @@
       "id": "webb-survey-young-world-flares-moon-candidates",
       "at": "2026-12-10T01:24:54.736Z",
       "score": 6.4
+    },
+    {
+      "id": "chandra-black-hole-pair-x-ray-evidence",
+      "at": "2026-12-10T05:27:35.739Z",
+      "score": 6.8
     }
   ]
 }

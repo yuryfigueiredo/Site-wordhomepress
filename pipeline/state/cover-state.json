@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "apollo-17-closed-a-century-of-moon-flight",
+  "currentCoverId": "chandra-black-hole-pair-x-ray-evidence",
   "changes": [
-    {
-      "at": "2026-11-26T01:30:41.378Z",
-      "dia": "2026-11-25",
-      "rodada": "2026-11-25T22:23",
-      "id": "clipper-picks-up-speed-from-earth-and-pays-for-instruments",
-      "tipo": "do dia",
-      "era": "chromosome-editing-workflow-moves-the-bottleneck-into-tissue-culture"
-    },
     {
       "at": "2026-11-26T05:27:45.236Z",
       "dia": "2026-11-26",
@@ -504,6 +496,14 @@
       "id": "apollo-17-closed-a-century-of-moon-flight",
       "tipo": "rotacionada",
       "era": "hidden-quantum-state-2d-materials-information-storage"
+    },
+    {
+      "at": "2026-12-10T05:27:32.477Z",
+      "dia": "2026-12-10",
+      "rodada": "2026-12-10T02:23",
+      "id": "chandra-black-hole-pair-x-ray-evidence",
+      "tipo": "do dia",
+      "era": "apollo-17-closed-a-century-of-moon-flight"
     }
   ],
   "capaVistas": [
@@ -608,6 +608,7 @@
     "telescope-queues-decide-bizarre-giant-planet",
     "apollo-17-closed-a-century-of-moon-flight",
     "serene-borrows-the-artemis-reactor-for-enceladus",
-    "hidden-quantum-state-2d-materials-information-storage"
+    "hidden-quantum-state-2d-materials-information-storage",
+    "chandra-black-hole-pair-x-ray-evidence"
   ]
 }

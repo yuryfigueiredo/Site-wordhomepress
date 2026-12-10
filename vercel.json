@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "chandra-black-hole-pair-x-ray-evidence"
+        }
+      ],
+      "destination": "/a-chandra-black-hole-pair-x-ray-evidence.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "webb-survey-young-world-flares-moon-candidates"
         }
       ],
