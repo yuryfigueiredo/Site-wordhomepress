@@ -1,22 +1,6 @@
 {
-  "currentCoverId": "chandra-black-hole-pair-x-ray-evidence",
+  "currentCoverId": "europa-clipper-earth-images-cruise-calibration",
   "changes": [
-    {
-      "at": "2026-11-26T05:27:45.236Z",
-      "dia": "2026-11-26",
-      "rodada": "2026-11-26T02:23",
-      "id": "simulated-moon-dust-grows-a-potato-root-fine",
-      "tipo": "do dia",
-      "era": "clipper-picks-up-speed-from-earth-and-pays-for-instruments"
-    },
-    {
-      "at": "2026-11-26T09:28:39.173Z",
-      "dia": "2026-11-26",
-      "rodada": "2026-11-26T06:23",
-      "id": "dark-matter-telescope-anomaly-arrives-before-its-number",
-      "tipo": "do dia",
-      "era": "simulated-moon-dust-grows-a-potato-root-fine"
-    },
     {
       "at": "2026-11-26T13:28:01.832Z",
       "dia": "2026-11-26",
@@ -504,6 +488,14 @@
       "id": "chandra-black-hole-pair-x-ray-evidence",
       "tipo": "do dia",
       "era": "apollo-17-closed-a-century-of-moon-flight"
+    },
+    {
+      "at": "2026-12-10T09:29:13.154Z",
+      "dia": "2026-12-10",
+      "rodada": "2026-12-10T06:23",
+      "id": "europa-clipper-earth-images-cruise-calibration",
+      "tipo": "do dia",
+      "era": "chandra-black-hole-pair-x-ray-evidence"
     }
   ],
   "capaVistas": [
@@ -609,6 +601,7 @@
     "apollo-17-closed-a-century-of-moon-flight",
     "serene-borrows-the-artemis-reactor-for-enceladus",
     "hidden-quantum-state-2d-materials-information-storage",
-    "chandra-black-hole-pair-x-ray-evidence"
+    "chandra-black-hole-pair-x-ray-evidence",
+    "europa-clipper-earth-images-cruise-calibration"
   ]
 }

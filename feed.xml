@@ -8,6 +8,14 @@
     <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Europa Clipper's Camera Turns Back to a Known Answer</title>
+      <link>https://www.homeworldpress.com/article.html?id=europa-clipper-earth-images-cruise-calibration</link>
+      <description>The frames are worth what a known-answer test is worth, which is more than the item implies and less than the thumbnail suggests.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=europa-clipper-earth-images-cruise-calibration</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Chandra Confirms a Black Hole Pair by Reading Its Hot Gas</title>
       <link>https://www.homeworldpress.com/article.html?id=chandra-black-hole-pair-x-ray-evidence</link>
       <description>The confirmation is a spectroscopic argument about obscured nuclei, and the record it claims belongs to an unstated quantity.</description>
@@ -78,14 +86,6 @@
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=gemini-7-endurance-flight-outweighs-rendezvous-first</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Liar's Rule Brings Holly Black Back to Elfhame</title>
-      <link>https://www.homeworldpress.com/article.html?id=liars-rule-holly-black-folk-of-the-air-return</link>
-      <description>The announcement names a rule instead of a plot, and in this body of work that is a claim about what the return depends on.</description>
-      <category>culture</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=liars-rule-holly-black-folk-of-the-air-return</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

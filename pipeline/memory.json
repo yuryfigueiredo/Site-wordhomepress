@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:27:35.739Z",
+  "updated": "2026-12-10T09:29:18.638Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1056,14 +1056,16 @@
       "outcome": "publicada",
       "at": "2026-12-10T05:27:35.739Z",
       "id": "chandra-black-hole-pair-x-ray-evidence"
+    },
+    "https://phys.org/news/2026-12-europa-clipper-snaps-earth-images.html": {
+      "slug": "europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon",
+      "topic": "Europa Clipper snaps Earth images on way to Jupiter's icy moon",
+      "outcome": "publicada",
+      "at": "2026-12-10T09:29:18.637Z",
+      "id": "europa-clipper-earth-images-cruise-calibration"
     }
   },
   "publishes": [
-    {
-      "id": "mars-bacterial-habitats-reactor-schedule-constraint",
-      "at": "2026-11-24T13:28:16.934Z",
-      "score": 6.8
-    },
     {
       "id": "calibration-star-pulses-expose-hidden-companion",
       "at": "2026-11-24T17:26:44.070Z",
@@ -1357,6 +1359,11 @@
     {
       "id": "chandra-black-hole-pair-x-ray-evidence",
       "at": "2026-12-10T05:27:35.739Z",
+      "score": 6.8
+    },
+    {
+      "id": "europa-clipper-earth-images-cruise-calibration",
+      "at": "2026-12-10T09:29:18.637Z",
       "score": 6.8
     }
   ]

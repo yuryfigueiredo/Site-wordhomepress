@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "europa-clipper-earth-images-cruise-calibration"
+        }
+      ],
+      "destination": "/a-europa-clipper-earth-images-cruise-calibration.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "chandra-black-hole-pair-x-ray-evidence"
         }
       ],
