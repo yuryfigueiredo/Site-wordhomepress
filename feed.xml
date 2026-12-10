@@ -8,6 +8,14 @@
     <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Mars Odyssey's Retirement Exposes the Relay Fleet Beneath It</title>
+      <link>https://www.homeworldpress.com/article.html?id=mars-odyssey-relay-margin-retirement</link>
+      <description>A record-setting orbiter stops servicing the surface, and every rover schedule quietly inherits the missing relay margin.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=mars-odyssey-relay-margin-retirement</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Webb's Exomoon Claim Hides Its Real Test in the Fine Print</title>
       <link>https://www.homeworldpress.com/article.html?id=webb-exomoon-claim-transit-timing-test</link>
       <description>The hedged wording of the announcement is the accurate part, and the deciding evidence is a schedule of transit times rather than a sharper picture.</description>
@@ -77,14 +85,6 @@
       <description>A smoggy atmosphere can make heavy organics and then block the light that destroys them. That double job is why observers are revisiting targets they used to skip.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=organic-haze-exoplanet-skies-slow-reactors</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Martian Crater Ice Ends in Walls, and Walls Set the Loss Rate</title>
-      <link>https://www.homeworldpress.com/article.html?id=martian-crater-ice-walls-set-the-loss-rate</link>
-      <description>The new crater-glacier claim is about shape: a cliff at the margin is where a buried body of ice can escape, and that geometry carries more consequence than the presence of the ice itself.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=martian-crater-ice-walls-set-the-loss-rate</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

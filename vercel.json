@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "mars-odyssey-relay-margin-retirement"
+        }
+      ],
+      "destination": "/a-mars-odyssey-relay-margin-retirement.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "webb-exomoon-claim-transit-timing-test"
         }
       ],

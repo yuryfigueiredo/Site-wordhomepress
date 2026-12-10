@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "webb-exomoon-claim-transit-timing-test",
+  "currentCoverId": "mars-odyssey-relay-margin-retirement",
   "changes": [
     {
       "at": "2026-11-26T23:32:45.505Z",
@@ -496,6 +496,14 @@
       "id": "webb-exomoon-claim-transit-timing-test",
       "tipo": "do dia",
       "era": "europa-clipper-earth-images-cruise-calibration"
+    },
+    {
+      "at": "2026-12-10T17:26:10.461Z",
+      "dia": "2026-12-10",
+      "rodada": "2026-12-10T14:23",
+      "id": "mars-odyssey-relay-margin-retirement",
+      "tipo": "do dia",
+      "era": "webb-exomoon-claim-transit-timing-test"
     }
   ],
   "capaVistas": [
@@ -603,6 +611,7 @@
     "hidden-quantum-state-2d-materials-information-storage",
     "chandra-black-hole-pair-x-ray-evidence",
     "europa-clipper-earth-images-cruise-calibration",
-    "webb-exomoon-claim-transit-timing-test"
+    "webb-exomoon-claim-transit-timing-test",
+    "mars-odyssey-relay-margin-retirement"
   ]
 }

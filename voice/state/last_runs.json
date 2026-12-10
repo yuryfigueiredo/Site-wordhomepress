@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-10T13:30:46.809Z",
+  "updated": "2026-12-10T17:26:11.689Z",
   "runs": {
     "analyst": {
-      "id": "webb-exomoon-claim-transit-timing-test",
+      "id": "mars-odyssey-relay-margin-retirement",
       "date": "2026-12-10",
-      "opening_move": "document",
-      "ending_move": "verification",
-      "title_pattern": "webb's exomoon claim hides",
+      "opening_move": "dated_fact",
+      "ending_move": "consequence",
+      "title_pattern": "mars odyssey's retirement exposes",
       "humor_lines": 1
     },
     "lab": {
