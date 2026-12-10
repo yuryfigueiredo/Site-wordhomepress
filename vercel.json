@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "webb-survey-young-world-flares-moon-candidates"
+        }
+      ],
+      "destination": "/a-webb-survey-young-world-flares-moon-candidates.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "hidden-quantum-state-2d-materials-information-storage"
         }
       ],

@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "hidden-quantum-state-2d-materials-information-storage",
+  "currentCoverId": "apollo-17-closed-a-century-of-moon-flight",
   "changes": [
     {
       "at": "2026-11-26T01:30:41.378Z",
@@ -496,6 +496,14 @@
       "id": "hidden-quantum-state-2d-materials-information-storage",
       "tipo": "do dia",
       "era": "serene-borrows-the-artemis-reactor-for-enceladus"
+    },
+    {
+      "at": "2026-12-10T01:24:53.340Z",
+      "dia": "2026-12-09",
+      "rodada": "2026-12-09T22:23",
+      "id": "apollo-17-closed-a-century-of-moon-flight",
+      "tipo": "rotacionada",
+      "era": "hidden-quantum-state-2d-materials-information-storage"
     }
   ],
   "capaVistas": [

@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Webb Survey Turns Up Flares and Three Possible Moons</title>
+      <link>https://www.homeworldpress.com/article.html?id=webb-survey-young-world-flares-moon-candidates</link>
+      <description>A wide look at young planetary systems produced candidates faster than follow-up can confirm them, and the backlog is the part a headline cannot carry.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=webb-survey-young-world-flares-moon-candidates</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>A Hidden Quantum State Still Has to Hold a Bit</title>
       <link>https://www.homeworldpress.com/article.html?id=hidden-quantum-state-2d-materials-information-storage</link>
@@ -77,14 +85,6 @@
       <description>Flight hardware has no practical use to a stranger. Its price is a claim about history, and publishing that claim is the risky half of the sale.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=provenance-market-stolen-lunar-rover-wheel-facebook-listing</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Engineered Giant Atom Puts Its Coupling Spread Along the Wire</title>
-      <link>https://www.homeworldpress.com/article.html?id=giant-atom-buys-geometry-not-size</link>
-      <description>The reshaping claim rests on where an emitter touches the field, and that geography is where both the payoff and the cost sit.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=giant-atom-buys-geometry-not-size</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

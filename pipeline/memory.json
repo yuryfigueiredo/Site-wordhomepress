@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:29:43.614Z",
+  "updated": "2026-12-10T01:24:54.737Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1042,14 +1042,16 @@
       "outcome": "publicada",
       "at": "2026-12-09T21:29:43.613Z",
       "id": "hidden-quantum-state-2d-materials-information-storage"
+    },
+    "https://phys.org/news/2026-12-webb-survey-unexpected-flares-young.html": {
+      "slug": "webb-survey-spots-unexpected-flares-on-young-worlds-and-three-po",
+      "topic": "Webb survey spots unexpected flares on young worlds and three possible moons",
+      "outcome": "publicada",
+      "at": "2026-12-10T01:24:54.736Z",
+      "id": "webb-survey-young-world-flares-moon-candidates"
     }
   },
   "publishes": [
-    {
-      "id": "fourteen-years-of-motion-at-the-edge-of-the-solar-wind",
-      "at": "2026-11-24T01:30:20.479Z",
-      "score": 6.8
-    },
     {
       "id": "physics-prior-outvotes-particle-measurement",
       "at": "2026-11-24T05:31:12.668Z",
@@ -1344,6 +1346,11 @@
       "id": "hidden-quantum-state-2d-materials-information-storage",
       "at": "2026-12-09T21:29:43.613Z",
       "score": 6.8
+    },
+    {
+      "id": "webb-survey-young-world-flares-moon-candidates",
+      "at": "2026-12-10T01:24:54.736Z",
+      "score": 6.4
     }
   ]
 }
