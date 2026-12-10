@@ -584,7 +584,12 @@
       "rodada": "2026-12-09T18:23",
       "at": "2026-12-09T21:29:44.278Z",
       "resultado": "rodada completa. O commit `turno:` e o push são do runner (Actions ou hwp-turno.sh); o deploy é da Vercel."
+    },
+    {
+      "rodada": "2026-12-09T22:23",
+      "at": "2026-12-10T01:24:55.200Z",
+      "resultado": "rodada completa. O commit `turno:` e o push são do runner (Actions ou hwp-turno.sh); o deploy é da Vercel."
     }
   ],
-  "updated": "2026-12-09T21:29:44.278Z"
+  "updated": "2026-12-10T01:24:55.200Z"
 }
