@@ -3,7 +3,7 @@
    doctor, atualiza a memória anti-repetição e faz commit local.
    Nunca faz push, nunca faz deploy.
 
-   Uso: node tools/publish.js <slug> [--offline] [--force-cadence]           */
+   Uso: node tools/publish.js <slug> [--offline] [--force-cadence] [--no-commit] */
 const fs = require("fs");
 const path = require("path");
 const { execFileSync } = require("child_process");
@@ -11,6 +11,7 @@ const { execFileSync } = require("child_process");
 const ROOT = path.resolve(__dirname, "..");
 const SLUG = process.argv[2];
 const OFFLINE = process.argv.includes("--offline") ? ["--offline"] : [];
+const NO_COMMIT = process.argv.includes("--no-commit") || process.env.HWP_NO_COMMIT === "1";
 if (!SLUG || !/^[a-z0-9-]+$/.test(SLUG)) {
   console.error("uso: node tools/publish.js <slug>");
   process.exit(2);
@@ -368,20 +369,24 @@ function gitTenta(args, tentativas = 4) {
 }
 
 let commitNote = "sem repositório git: commit pulado (rode git init quando quiser histórico)";
-try {
-  gitTenta(["rev-parse", "--is-inside-work-tree"]);
-  /* As duas réguas da capa entram aqui porque build.js as reescreveu nesta
-     rodada: sem commit local, quem roda o robô na máquina e no Actions passa a
-     ver estados diferentes da mesma meta. */
-  const files = ["js/articles-db.js", "sitemap.xml", "feed.xml", "voice/state/last_runs.json", "pipeline/scores.json", "pipeline/memory.json", "index.html", "culture.html", "tech.html", "science.html", "images", "vercel.json", "pipeline/state/cover-state.json", "pipeline/state/hero-fallback.html"];
-  for (const f of files) gitTenta(["add", f]);
-  /* glob como pathspec: o git expande e o commit cobre também órfão removido */
-  gitTenta(["add", "--", "a-*.html", "r-*.html"]);
-  gitTenta(["commit", "-m", `publish: ${draft.title} (nota ${score.score})`]);
-  const sujeito = gitTenta(["log", "-1", "--pretty=%s"]).trim();
-  commitNote = sujeito.startsWith("publish:") ? "commit local criado (push não foi feito)" : `AVISO: HEAD é "${sujeito}" — o commit "publish:" não aconteceu`;
-} catch (err) {
-  commitNote = `AVISO: commit local falhou: ${String(err.message).split("\n")[0]}`;
+if (NO_COMMIT) {
+  commitNote = "commit adiado (--no-commit: será consolidado pelo runner)";
+} else {
+  try {
+    gitTenta(["rev-parse", "--is-inside-work-tree"]);
+    /* As duas réguas da capa entram aqui porque build.js as reescreveu nesta
+       rodada: sem commit local, quem roda o robô na máquina e no Actions passa a
+       ver estados diferentes da mesma meta. */
+    const files = ["js/articles-db.js", "sitemap.xml", "feed.xml", "voice/state/last_runs.json", "pipeline/scores.json", "pipeline/memory.json", "index.html", "culture.html", "tech.html", "science.html", "images", "vercel.json", "pipeline/state/cover-state.json", "pipeline/state/hero-fallback.html"];
+    for (const f of files) gitTenta(["add", f]);
+    /* glob como pathspec: o git expande e o commit cobre também órfão removido */
+    gitTenta(["add", "--", "a-*.html", "r-*.html"]);
+    gitTenta(["commit", "-m", `publish: ${draft.title} (nota ${score.score})`]);
+    const sujeito = gitTenta(["log", "-1", "--pretty=%s"]).trim();
+    commitNote = sujeito.startsWith("publish:") ? "commit local criado (push não foi feito)" : `AVISO: HEAD é "${sujeito}" — o commit "publish:" não aconteceu`;
+  } catch (err) {
+    commitNote = `AVISO: commit local falhou: ${String(err.message).split("\n")[0]}`;
+  }
 }
 
 console.log(`publicado localmente: ${draft.id} · nota ${score.score}/10`);

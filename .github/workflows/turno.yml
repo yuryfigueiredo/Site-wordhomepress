@@ -2,24 +2,34 @@ name: turno editorial
 
 on:
   schedule:
-    # O cron do GitHub é SEMPRE UTC, não aceita fuso. Estas 6 horas viram
-    # 02:23, 06:23, 10:23, 14:23, 18:23 e 22:23 no horário de Brasília. Minuto
-    # 23, não 0: medido em 41 rodadas (out-nov/2026), o cron de 6 horários
-    # entregava 2 e deixava 4 caírem em silêncio — quem entrega a rodada hoje é
-    # o timer desta máquina, e o número aqui só precisa bater com o
-    # cron_expression de pipeline/cadence.json para o par continuar conferível.
-    # DESDE 2026-11-13 este workflow está DESABILITADO na aba Actions e o job
-    # está inerte por construção ('if: false' abaixo). O cron continua aqui e
-    # igual ao cron_expression porque é o ARQUIVO que o doctor confere
-    # (tools/lib/schedule.js): sem par conferível, o portão [cadence] fecha
-    # vermelho e nenhuma rodada publica — desabilitar no site não muda isso.
-    - cron: "23 1,5,9,13,17,21 * * *"
+    # Cron em UTC (15:23 e 23:23 UTC = 12:23 e 20:23 BRT).
+    # Deve bater exatamente com cron_expression em pipeline/cadence.json.
+    - cron: "23 15,23 * * *"
   workflow_dispatch:
+    inputs:
+      delivery_mode:
+        description: "Modo de entrega (vazio = vars.HWP_DELIVERY_MODE ou 'pr')"
+        required: false
+        type: choice
+        options:
+          - ""
+          - pr
+          - direct
+        default: ""
+      check_providers_only:
+        description: "Apenas testar saúde dos provedores de IA/foto sem publicar"
+        required: false
+        type: boolean
+        default: false
+      force_slot:
+        description: "Ignorar trava de horário (round-lock) nesta rodada manual"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
-  # notify-foto.js abre issue quando a busca de foto falha; sem isso o
-  # GITHUB_TOKEN recebe 403 e o alerta se cala.
+  pull-requests: write
   issues: write
 
 concurrency:
@@ -28,24 +38,9 @@ concurrency:
 
 jobs:
   turno:
-    # hwp:nuvem-inerte — o relógio do robô é esta máquina (hwp-turno.timer, com
-    # a mão de reserva da automação do app). O clique em "Disable workflow" não
-    # deixa rastro no repositório, e um push que toca neste arquivo devolve o
-    # estado a active sozinho (medido em 13/11: o commit 1381047 reabilitou o
-    # relógio da nuvem por cima da prova posta às 19:56Z). Inerte por construção
-    # é a versão da decisão que sobrevive ao push: o job não roda, então a nuvem
-    # não escreve em pipeline/memory.json nem quando a API diz active. Quem
-    # quiser a nuvem de volta tira esta linha, tira a marca do cinto em
-    # ~/.local/bin/hwp-turno.sh e religa na aba Actions.
-    if: false # hwp:nuvem-inerte
     runs-on: ubuntu-latest
-    # A rodada pode chamar o escritor 4x (1 rascunho + 3 reescritas), 6 min cada
-    # no pior caso. 25 min matava o processo antes do commit do relatório.
     timeout-minutes: 45
     env:
-      # Só o que existir em Secrets vira chave; segredo ausente fica vazio e o
-      # provedor correspondente é pulado. A ordem de tentativa mora em
-      # pipeline/providers.json — aqui só se entrega o que já foi guardado.
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
       NVIDIA_API_KEY_2: ${{ secrets.NVIDIA_API_KEY_2 }}
@@ -53,47 +48,159 @@ jobs:
       CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
       MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-      # A busca de foto real lê estas duas; chave ausente = candidato pulado,
-      # e sem nenhuma o portão do publish trava a rodada inteira.
       UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
     steps:
-      # O clone raso esconde os commits do dia: o teto de cadência e a memória
-      # anti-repetição leem o histórico, então ele precisa vir inteiro.
+      - name: Resolver modo de entrega
+        id: cfg
+        run: |
+          MODE="${{ github.event.inputs.delivery_mode || vars.HWP_DELIVERY_MODE || 'pr' }}"
+          if [ "$MODE" != "pr" ] && [ "$MODE" != "direct" ]; then
+            echo "Modo inválido: $MODE (esperado 'pr' ou 'direct')"
+            exit 1
+          fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          echo "Modo de entrega ativo: $MODE"
+
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
           node-version: 22
 
-      # A identidade vem antes da rodada: publish.js faz o próprio commit e,
-      # sem user.name/email, ele falhava calado e o teto nunca contava a peça.
+      - name: Diagnóstico de provedores (somente checagem)
+        if: ${{ inputs.check_providers_only == true }}
+        run: |
+          echo "=== Provedores de texto ==="
+          OUT=$(node tools/write.js --check)
+          echo "$OUT"
+          echo ""
+          echo "=== Provedores de foto ==="
+          [ -n "${UNSPLASH_ACCESS_KEY:-}" ] && echo "UNSPLASH_ACCESS_KEY: configurada" || echo "UNSPLASH_ACCESS_KEY: ausente"
+          [ -n "${PEXELS_API_KEY:-}" ] && echo "PEXELS_API_KEY: configurada" || echo "PEXELS_API_KEY: ausente"
+          if echo "$OUT" | grep -q "^armados (chave no ambiente): nenhum$"; then
+            echo "ERRO: nenhum provedor de texto armado nos Secrets."
+            exit 1
+          fi
+
+      - name: Instalar cwebp (otimização WebP de capas)
+        if: ${{ inputs.check_providers_only != true }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq webp
+          cwebp -version
+
       - name: Identidade do robô
+        if: ${{ inputs.check_providers_only != true }}
         run: |
           git config user.name "homeworld-press-bot"
           git config user.email "bot@homeworldpress.com"
 
+      - name: Preparar branch bot/turno-editorial (modo PR)
+        id: pr_branch
+        if: ${{ inputs.check_providers_only != true && steps.cfg.outputs.mode == 'pr' }}
+        run: |
+          OPEN_PR=$(gh pr list --head bot/turno-editorial --state open --json number --jq '.[0].number // empty')
+          echo "open_pr=$OPEN_PR" >> "$GITHUB_OUTPUT"
+          if [ -n "$OPEN_PR" ]; then
+            echo "PR aberto encontrado: #$OPEN_PR — reaproveitando branch e fazendo rebase sobre origin/main"
+            git fetch origin bot/turno-editorial
+            git checkout -B bot/turno-editorial origin/bot/turno-editorial
+            if ! git rebase origin/main; then
+              git rebase --abort || true
+              {
+                echo "# Turno — $(date -u +%Y-%m-%d\ %H:%M) UTC"
+                echo ""
+                echo "- **pr-branch** — VERMELHO: conflito ao fazer rebase de \`bot/turno-editorial\` sobre \`origin/main\` (PR #$OPEN_PR). Resolva ou feche o PR manualmente."
+              } > TURNO.md
+              exit 1
+            fi
+          else
+            echo "Nenhum PR aberto para bot/turno-editorial — criando branch limpa a partir de origin/main"
+            git checkout -B bot/turno-editorial origin/main
+          fi
+
       - name: Rodada do robô
         id: rodada
-        run: node tools/turno.js
-
-      - name: Commit do que a rodada mudou
-        if: always()
+        if: ${{ inputs.check_providers_only != true }}
         run: |
-          # Rodada vermelha não publica nada. O publish.js já desfaz a inserção
-          # quando ele mesmo falha, mas um estouro fora daquele caminho (ou um
-          # crash do node) deixaria resíduo no diretório — e o `git add -A`
-          # abaixo empurraria a matéria ao ar com o rótulo "turno:", sem commit
-          # "publish:" e sem contabilidade para o teto.
-          # Recuo GERAL, não lista de caminhos: uma saída nova de qualquer
-          # ferramenta não pode escapar do portão por esquecimento. O registro
-          # (TURNO.md e pipeline/memory.json) volta ao lugar porque é o que diz
-          # o que a rodada tentou e impede a mesma fonte de ser reofertada.
-          # O publish: legítimo já é HEAD, então a peça publicada de verdade
-          # sobrevive ao recuo.
-          if [ "${{ steps.rodada.outcome }}" != "success" ]; then
+          ARGS="--no-commit"
+          if [ "${{ steps.cfg.outputs.mode }}" = "pr" ]; then
+            ARGS="$ARGS --pr-mode"
+          fi
+          if [ "${{ inputs.force_slot }}" = "true" ]; then
+            ARGS="$ARGS --force-slot"
+          fi
+          node tools/turno.js $ARGS
+
+      - name: Gate obrigatório de build (dist/)
+        id: build_dist
+        if: ${{ inputs.check_providers_only != true && steps.rodada.outcome == 'success' && (steps.cfg.outputs.mode == 'direct' || steps.rodada.outputs.published == 'true') }}
+        run: node tools/build-dist.js
+
+      - name: Commit único e PR contínuo (modo PR com artigo novo)
+        if: ${{ inputs.check_providers_only != true && steps.cfg.outputs.mode == 'pr' && steps.rodada.outcome == 'success' && steps.build_dist.outcome == 'success' && steps.rodada.outputs.published == 'true' }}
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nada para commitar"
+            exit 0
+          fi
+          TITLE="${{ steps.rodada.outputs.article_title }}"
+          SCORE="${{ steps.rodada.outputs.article_score }}"
+          STAMP="$(date -u +%Y-%m-%dT%H:%M)Z"
+          git commit -m "publish: ${TITLE:-novo artigo} (nota ${SCORE:-n/a}) [turno ${STAMP}]"
+
+          if git ls-remote --exit-code --heads origin bot/turno-editorial >/dev/null 2>&1; then
+            git push --force-with-lease origin bot/turno-editorial
+          else
+            git push -u origin bot/turno-editorial
+          fi
+
+          PENDING=$(git log origin/main..HEAD --grep="^publish:" --pretty="- %s" || true)
+          {
+            echo "## Turno Editorial — Preview para Aprovação"
+            echo ""
+            echo "Revise o **Preview da Vercel** abaixo e faça o merge com 1 clique quando estiver satisfeito."
+            echo ""
+            echo "### Artigos acumulados neste PR"
+            if [ -n "$PENDING" ]; then
+              echo "$PENDING"
+            else
+              echo "- ${TITLE}"
+            fi
+            echo ""
+            echo "### Último diário (\`TURNO.md\`)"
+            echo '```markdown'
+            cat TURNO.md
+            echo '```'
+          } > /tmp/pr-body.md
+
+          OPEN_PR="${{ steps.pr_branch.outputs.open_pr }}"
+          PR_TITLE="[Editorial] Publicação automática — ${TITLE:-atualização}"
+          if [ -z "$OPEN_PR" ]; then
+            gh pr create --base main --head bot/turno-editorial --title "$PR_TITLE" --body-file /tmp/pr-body.md
+          else
+            gh pr edit "$OPEN_PR" --title "$PR_TITLE" --body-file /tmp/pr-body.md
+            gh pr comment "$OPEN_PR" --body "Novo artigo adicionado ao PR: **${TITLE}** (nota ${SCORE:-n/a}) em ${STAMP}."
+          fi
+
+      - name: Modo PR sem artigo novo (nenhum commit/PR)
+        if: ${{ inputs.check_providers_only != true && steps.cfg.outputs.mode == 'pr' && steps.rodada.outcome == 'success' && steps.rodada.outputs.published != 'true' }}
+        run: |
+          echo "Nenhum artigo novo publicado nesta rodada — modo PR encerra sem commit, sem push e sem gastar build na Vercel."
+          cat TURNO.md
+
+      - name: Commit e push direto na main (modo direct)
+        if: ${{ inputs.check_providers_only != true && steps.cfg.outputs.mode == 'direct' && always() }}
+        run: |
+          if [ "${{ steps.rodada.outcome }}" != "success" ] || { [ "${{ steps.rodada.outputs.published }}" = "true" ] && [ "${{ steps.build_dist.outcome }}" != "success" ]; }; then
             mkdir -p /tmp/registro
             cp -f TURNO.md /tmp/registro/ 2>/dev/null || true
             cp -f pipeline/memory.json /tmp/registro/memory.json 2>/dev/null || true
@@ -108,20 +215,14 @@ jobs:
             echo "nada para commitar"
             exit 0
           fi
-          git commit -m "turno: $(date -u +%Y-%m-%dT%H:%M)Z"
-          # Se você empurrou algo durante a rodada, o push direto seria recusado
-          # e a matéria publicada se perderia no runner. Rebase resolve a corrida.
-          # Conflito de verdade só existe onde duas mãos escreveram o mesmo trecho:
-          # aqui, os arquivos que a rodada REGENERA (estado da capa, fallback do
-          # hero, HTML de índice/artigo, sitemap, as rewrites do vercel.json,
-          # TURNO.md) e que o próximo build refaz do zero. Nesses, favorece-se o
-          # commit da rodada.
-          # `-X theirs` global foi o jeito fácil e era um risco maior que o
-          # problema: o mesmo flag que conserta cover-state.json jogaria fora o
-          # hunk do outro lado em js/articles-db.js ou pipeline/memory.json — ou
-          # seja, apagaria uma matéria já publicada ou o registro que o teto lê.
-          # Catálogo, notas e memória continuam bloqueando: vermelho e resolvido
-          # à mão vale mais que publicação silenciosamente perdida.
+          STAMP="$(date -u +%Y-%m-%dT%H:%M)Z"
+          if [ "${{ steps.rodada.outputs.published }}" = "true" ] && [ "${{ steps.build_dist.outcome }}" = "success" ]; then
+            TITLE="${{ steps.rodada.outputs.article_title }}"
+            SCORE="${{ steps.rodada.outputs.article_score }}"
+            git commit -m "publish: ${TITLE:-novo artigo} (nota ${SCORE:-n/a}) [turno ${STAMP}]"
+          else
+            git commit -m "turno: ${STAMP}"
+          fi
           for i in 1 2 3; do
             if git pull --rebase --autostash origin main && git push; then
               exit 0
@@ -129,7 +230,7 @@ jobs:
             echo "rebase parou por conflito (tentativa $i): resolvendo só o que a rodada regenera"
             for f in $(git diff --name-only --diff-filter=U); do
               case "$f" in
-                TURNO.md|pipeline/state/*|index.html|culture.html|tech.html|science.html|sitemap.xml|vercel.json|a-*.html|r-*.html)
+                TURNO.md|pipeline/state/*|index.html|culture.html|tech.html|science.html|sitemap.xml|feed.xml|vercel.json|a-*.html|r-*.html)
                   git checkout --theirs -- "$f" && git add -- "$f" || true
                   echo "  conflito resolvido a favor da rodada: $f" ;;
                 *)
@@ -144,7 +245,15 @@ jobs:
             echo "push recusado (tentativa $i), repetindo em 10s"
             sleep 10
           done
-          # Nada saiu e o histórico local pode estar no meio de um rebase: o
-          # runner morre assim mesmo, mas o log diz exatamente onde parou.
           git status --porcelain
           exit 1
+
+      - name: Fechar alerta de falha se a rodada fechou verde
+        if: ${{ success() && inputs.check_providers_only != true }}
+        run: |
+          node tools/notify-falha.js --resolve --summary "Modo: ${{ steps.cfg.outputs.mode }} | Publicou: ${{ steps.rodada.outputs.published }} | ${{ steps.rodada.outputs.article_title }}"
+
+      - name: Abrir ou atualizar Issue única de falha
+        if: ${{ failure() }}
+        run: |
+          node tools/notify-falha.js --fail --stage "turno.yml (${{ steps.cfg.outputs.mode || 'init' }})" --reason "rodada=${{ steps.rodada.outcome }}, build_dist=${{ steps.build_dist.outcome }}, pr_branch=${{ steps.pr_branch.outcome }}"

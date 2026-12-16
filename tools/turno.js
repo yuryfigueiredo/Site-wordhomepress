@@ -6,14 +6,41 @@
    substitui o painel quando o seu PC está desligado.
 
    Uso: node tools/turno.js          (exit 0 mesmo quando a rodada para cedo)
-        node tools/turno.js --force-slot  (ignora o portão de idempotência)    */
+        node tools/turno.js --force-slot  (ignora o portão de idempotência)
+        node tools/turno.js --pr-mode     (pausa rotações sem artigo novo)
+        node tools/turno.js --no-commit   (delega commit único ao workflow)   */
 const fs = require("fs");
 const path = require("path");
 const { execFileSync } = require("child_process");
 
 const ROOT = path.resolve(__dirname, "..");
+const PR_MODE = process.argv.includes("--pr-mode") || process.env.HWP_DELIVERY_MODE === "pr";
+const NO_COMMIT = process.argv.includes("--no-commit") || process.env.HWP_NO_COMMIT === "1";
 const log = [];
 const say = (stage, msg) => { log.push(`- **${stage}** — ${msg}`); console.log(`[${stage}] ${msg}`); };
+
+function writeRunnerOutputs({ published, meta, exitCode }) {
+  const clean = (v) => String(v == null ? "" : v).replace(/[\r\n]+/g, " ").trim();
+  const id = published && meta ? clean(meta.id) : "";
+  const title = published && meta ? clean(meta.title) : "";
+  const score = published && meta ? clean(meta.score) : "";
+  console.log(`HWP_RESULT: published=${Boolean(published)} id=${id}`);
+  const outFile = process.env.GITHUB_OUTPUT;
+  if (outFile) {
+    try {
+      const lines = [
+        `published=${Boolean(published)}`,
+        `article_id=${id}`,
+        `article_title=${title}`,
+        `article_score=${score}`,
+        `exit_code=${Number(exitCode) || 0}`,
+      ].join("\n") + "\n";
+      fs.appendFileSync(outFile, lines);
+    } catch (err) {
+      console.error(`aviso: não foi possível gravar GITHUB_OUTPUT: ${err.message}`);
+    }
+  }
+}
 
 /* Relógio da rodada, aberto aqui porque o que ele tem de medir é o caminho
    inteiro — coleta, manutenção, brief, texto — e não só o laço de correção que o
@@ -28,6 +55,7 @@ const saidaCurta = (why, codigo = 0) => {
   if (why) say("fim", why);
   const head = `# Turno — ${new Date().toISOString().replace("T", " ").slice(0, 16)} UTC\n\n`;
   fs.writeFileSync(path.join(ROOT, "TURNO.md"), head + log.join("\n") + "\n");
+  writeRunnerOutputs({ published: false, meta: null, exitCode: codigo });
   process.exit(codigo);
 };
 /* A troca de CAPA só é cobrada depois da manutenção verde: rodar o build
@@ -35,6 +63,7 @@ const saidaCurta = (why, codigo = 0) => {
    do passo 2 não é capa — é o bloco que o doctor exige pronto para hoje. */
 let posManutencao = false;
 let publicou = false;
+let publishedMeta = null;
 
 /* Retrato dos diretórios de imagem no INÍCIO da rodada. É aqui, e não no
    publish.js, que a foto precisa ser desfeita: quem baixa o jpg é o
@@ -100,16 +129,21 @@ const finish = (why, codigo = 0) => {
      vermelho, porque capa parada é a mesma falha de três semanas atrás. */
   let causaVermelha = codigo !== 0 ? why : "";
   if (posManutencao && !publicou) {
-    const rc = girarCapa();
-    if (rc !== 0) causaVermelha = causaVermelha || `o build da capa falhou (exit ${rc})`;
-    codigo = Math.max(codigo, rc === 0 ? 0 : 1);
+    if (PR_MODE) {
+      say("capa", "rotação de capa pausada em modo PR (nenhum artigo novo nesta rodada)");
+    } else {
+      const rc = girarCapa();
+      if (rc !== 0) causaVermelha = causaVermelha || `o build da capa falhou (exit ${rc})`;
+      codigo = Math.max(codigo, rc === 0 ? 0 : 1);
+    }
   }
   /* A prova final não é o exit do build, é o histórico: a capa TROCOU nesta
      rodada? `registrarCapa` só grava quando o hero foi ao ar com outra matéria,
      então rodada verde com a capa no mesmo lugar é vermelha a partir daqui — foi
      exatamente assim que a meta viveu três semanas como promessa. Vale também
-     para a rodada que publicou: lá quem gira é o build chamado pelo publish.js. */
-  if (posManutencao && !capaServiuRodada()) {
+     para a rodada que publicou: lá quem gira é o build chamado pelo publish.js.
+     Em modo PR, rotações sem artigo novo ficam pausadas por desenho. */
+  if (posManutencao && !PR_MODE && !capaServiuRodada()) {
     causaVermelha = causaVermelha || "a rodada fechou sem troca de capa no hero";
     codigo = Math.max(codigo, 1);
   }
@@ -136,6 +170,7 @@ const finish = (why, codigo = 0) => {
      nada publicado também conta como servido — teto atingido, intervalo mínimo
      e falta de pauta são o horário cumprido, não um horário perdido.         */
   if (codigo === 0) roundLock.marcarServida({ resultado: why || "rodada verde" }, new Date(), ROOT);
+  writeRunnerOutputs({ published: publicou, meta: publishedMeta, exitCode: codigo });
   process.exit(codigo);
 };
 
@@ -470,7 +505,8 @@ if (/DUPLICATA/.test(sc.out)) {
 }
 
 /* 10. publicação */
-const pub = run("publish.js", [lead.slug]);
+const pubArgs = [lead.slug, ...(NO_COMMIT ? ["--no-commit"] : [])];
+const pub = run("publish.js", pubArgs);
 if (pub.code !== 0) {
   /* barrado pela cadência não é falha da pauta: sem este teste a janela de
      re-tentativa de 24h punia a pauta certa por causa do relógio. */
@@ -485,6 +521,19 @@ if (pub.code !== 0) {
 /* Daqui para frente a rodada publicou: o build do publish.js já colocou a
    matéria no hero e registrou a troca, então a capa não é mais devida. */
 publicou = true;
+{
+  const pubMatch = pub.out.match(/publicado localmente:\s*([a-z0-9-]+)\s*·\s*nota\s*([\d.]+)\/10/i);
+  let pubTitle = lead.topic || "";
+  try {
+    const d = JSON.parse(fs.readFileSync(path.join(ROOT, "pipeline", "drafts", lead.slug, "draft.json"), "utf8"));
+    if (d.title) pubTitle = d.title;
+  } catch {}
+  publishedMeta = {
+    id: (pubMatch && pubMatch[1]) || lead.slug,
+    title: pubTitle,
+    score: (pubMatch && pubMatch[2]) || nota || "",
+  };
+}
 say("publicação", pub.out.split("\n").filter((l) => /publicado localmente|cadência hoje|^AVISO:/.test(l)).join(" · ") || pub.out.trim().split("\n").slice(0, 2).join(" · "));
 /* Um "AVISO:" aqui é contabilidade quebrada: a matéria está no ar, mas algo que
    o teto ou o histórico dependem não foi gravado. Rodada vermelha de propósito

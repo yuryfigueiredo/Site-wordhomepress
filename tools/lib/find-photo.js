@@ -7,6 +7,7 @@
 const fs = require("fs");
 const path = require("path");
 const https = require("https");
+const { execFileSync } = require("child_process");
 
 const ROOT = path.resolve(__dirname, "../..");
 const OUT_DIR = path.join(ROOT, "images", "posts");
@@ -213,19 +214,62 @@ async function searchPexels(query) {
    que o banco devolveu e ninguém conseguiu conferir a legenda". */
 const veredito = (p) => (p.match === null ? "ok (sem legenda para conferir)" : `ok (${p.match} palavra(s) da query na legenda)`);
 
+let _hasCwebp = null;
+function hasCwebp() {
+  if (_hasCwebp !== null) return _hasCwebp;
+  try {
+    execFileSync("cwebp", ["-version"], { stdio: "pipe", timeout: 5000 });
+    _hasCwebp = true;
+  } catch {
+    _hasCwebp = false;
+  }
+  return _hasCwebp;
+}
+
+function isValidWebp(filePath) {
+  try {
+    const stat = fs.statSync(filePath);
+    if (stat.size <= 12) return false;
+    const head = Buffer.alloc(12);
+    const fd = fs.openSync(filePath, "r");
+    fs.readSync(fd, head, 0, 12, 0);
+    fs.closeSync(fd);
+    return head.slice(0, 4).toString("ascii") === "RIFF" && head.slice(8, 12).toString("ascii") === "WEBP";
+  } catch {
+    return false;
+  }
+}
+
+function maybeConvertToWebp(jpgPath) {
+  if (!hasCwebp()) return jpgPath;
+  const webpPath = jpgPath.replace(/\.jpe?g$/i, ".webp");
+  if (webpPath === jpgPath) return jpgPath;
+  try {
+    execFileSync("cwebp", ["-q", "82", "-resize", "1200", "0", jpgPath, "-o", webpPath], { stdio: "pipe", timeout: 30000 });
+    if (isValidWebp(webpPath)) {
+      fs.rmSync(jpgPath, { force: true });
+      return webpPath;
+    }
+  } catch {}
+  try { fs.rmSync(webpPath, { force: true }); } catch {}
+  return jpgPath;
+}
+
 async function tryQuery(query, outPath) {
   const attempts = [];
   const u = await searchUnsplash(query);
   attempts.push(`unsplash: ${u.photo ? veredito(u.photo) : u.reason}`);
   if (u.photo) {
     await download(u.photo.download, outPath);
-    return { foto: { local: `images/posts/${path.basename(outPath)}`, ...u.photo }, attempts };
+    const finalPath = maybeConvertToWebp(outPath);
+    return { foto: { local: `images/posts/${path.basename(finalPath)}`, ...u.photo }, attempts };
   }
   const p = await searchPexels(query);
   attempts.push(`pexels: ${p.photo ? veredito(p.photo) : p.reason}`);
   if (p.photo) {
     await download(p.photo.download, outPath);
-    return { foto: { local: `images/posts/${path.basename(outPath)}`, ...p.photo }, attempts };
+    const finalPath = maybeConvertToWebp(outPath);
+    return { foto: { local: `images/posts/${path.basename(finalPath)}`, ...p.photo }, attempts };
   }
   return { foto: null, attempts };
 }
@@ -251,4 +295,4 @@ async function findPhoto(slug, query, category) {
   return foto;
 }
 
-module.exports = { findPhoto, findPhotoSmart, photoQueries, keywords, palavrasConcretas, validaPhotoQuery, sobreposicao, escolheMelhor, searchUnsplash, searchPexels };
+module.exports = { findPhoto, findPhotoSmart, photoQueries, keywords, palavrasConcretas, validaPhotoQuery, sobreposicao, escolheMelhor, searchUnsplash, searchPexels, hasCwebp, maybeConvertToWebp };
