@@ -171,9 +171,13 @@ output contract (schema exato do JSON). Escreva o arquivo
 - Não declare `ranking.score`. O julgamento vai em `ranking.thesis_strength`
   com a justificativa curta, como o contrato pede.
 
-### Passo 8 — júri mecânico (laço de correção)
+### Passo 8 — foto real, depois júri mecânico (laço de correção)
+
+A foto vem ANTES do júri: o `check-post.js` reprova draft sem `image` (gate
+`[image]`), e no turno automático o `garantirFoto` roda antes do check.
 
 ```bash
+node tools/find-cover.js <slug>   # busca Unsplash → Pexels pela photoQuery; sem foto, aborta
 node tools/check-post.js <slug>
 ```
 
