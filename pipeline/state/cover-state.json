@@ -1,126 +1,6 @@
 {
-  "currentCoverId": "europa-clipper-earth-images-cruise-calibration",
+  "currentCoverId": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
   "changes": [
-    {
-      "at": "2026-12-02T05:29:29.506Z",
-      "dia": "2026-12-02",
-      "rodada": "2026-12-02T02:23",
-      "id": "exoplanet-haze-headline-asks-for-a-sink",
-      "tipo": "do dia",
-      "era": "enceladus-plume-headline-arrives-without-its-measurement-table"
-    },
-    {
-      "at": "2026-12-02T09:28:13.612Z",
-      "dia": "2026-12-02",
-      "rodada": "2026-12-02T06:23",
-      "id": "simulated-skies-teach-a-quasar-classifier",
-      "tipo": "do dia",
-      "era": "exoplanet-haze-headline-asks-for-a-sink"
-    },
-    {
-      "at": "2026-12-02T13:27:19.252Z",
-      "dia": "2026-12-02",
-      "rodada": "2026-12-02T10:23",
-      "id": "exoplanet-haze-headline-asks-for-a-sink",
-      "tipo": "rotacionada",
-      "era": "simulated-skies-teach-a-quasar-classifier"
-    },
-    {
-      "at": "2026-12-02T17:30:32.371Z",
-      "dia": "2026-12-02",
-      "rodada": "2026-12-02T14:23",
-      "id": "buy-two-get-one-prices-the-third-copy-at-zero",
-      "tipo": "do dia",
-      "era": "exoplanet-haze-headline-asks-for-a-sink"
-    },
-    {
-      "at": "2026-12-02T21:23:59.177Z",
-      "dia": "2026-12-02",
-      "rodada": "2026-12-02T18:23",
-      "id": "simulated-skies-teach-a-quasar-classifier",
-      "tipo": "rotacionada",
-      "era": "buy-two-get-one-prices-the-third-copy-at-zero"
-    },
-    {
-      "at": "2026-12-03T01:30:42.657Z",
-      "dia": "2026-12-02",
-      "rodada": "2026-12-02T22:23",
-      "id": "simulated-moon-soil-potato-tests-the-powder",
-      "tipo": "do dia",
-      "era": "simulated-skies-teach-a-quasar-classifier"
-    },
-    {
-      "at": "2026-12-03T05:35:52.909Z",
-      "dia": "2026-12-03",
-      "rodada": "2026-12-03T02:23",
-      "id": "buy-two-get-one-prices-the-third-copy-at-zero",
-      "tipo": "rotacionada",
-      "era": "simulated-moon-soil-potato-tests-the-powder"
-    },
-    {
-      "at": "2026-12-03T09:29:12.365Z",
-      "dia": "2026-12-03",
-      "rodada": "2026-12-03T06:23",
-      "id": "dark-matter-hides-in-the-reionization-degeneracy",
-      "tipo": "do dia",
-      "era": "buy-two-get-one-prices-the-third-copy-at-zero"
-    },
-    {
-      "at": "2026-12-03T13:28:19.321Z",
-      "dia": "2026-12-03",
-      "rodada": "2026-12-03T10:23",
-      "id": "almanacs-compress-a-solar-mission-into-one-date",
-      "tipo": "do dia",
-      "era": "dark-matter-hides-in-the-reionization-degeneracy"
-    },
-    {
-      "at": "2026-12-03T17:27:51.373Z",
-      "dia": "2026-12-03",
-      "rodada": "2026-12-03T14:23",
-      "id": "luna-26-orbit-and-landing-are-different-problems",
-      "tipo": "do dia",
-      "era": "almanacs-compress-a-solar-mission-into-one-date"
-    },
-    {
-      "at": "2026-12-03T21:32:59.349Z",
-      "dia": "2026-12-03",
-      "rodada": "2026-12-03T18:23",
-      "id": "vanishing-sea-ice-endangers-unname-antartic-isopods",
-      "tipo": "do dia",
-      "era": "luna-26-orbit-and-landing-are-different-problems"
-    },
-    {
-      "at": "2026-12-04T01:40:43.165Z",
-      "dia": "2026-12-03",
-      "rodada": "2026-12-03T22:23",
-      "id": "luna-26-orbit-and-landing-are-different-problems",
-      "tipo": "rotacionada",
-      "era": "vanishing-sea-ice-endangers-unname-antartic-isopods"
-    },
-    {
-      "at": "2026-12-04T05:36:04.668Z",
-      "dia": "2026-12-04",
-      "rodada": "2026-12-04T02:23",
-      "id": "cyber-monday-cuts-prices-not-exit-pupil-width",
-      "tipo": "do dia",
-      "era": "luna-26-orbit-and-landing-are-different-problems"
-    },
-    {
-      "at": "2026-12-04T09:27:52.523Z",
-      "dia": "2026-12-04",
-      "rodada": "2026-12-04T06:23",
-      "id": "electron-microscopy-hard-limit-moves-to-the-sample",
-      "tipo": "do dia",
-      "era": "cyber-monday-cuts-prices-not-exit-pupil-width"
-    },
-    {
-      "at": "2026-12-04T13:30:19.671Z",
-      "dia": "2026-12-04",
-      "rodada": "2026-12-04T10:23",
-      "id": "giant-atom-buys-geometry-not-size",
-      "tipo": "do dia",
-      "era": "electron-microscopy-hard-limit-moves-to-the-sample"
-    },
     {
       "at": "2026-12-04T17:28:46.828Z",
       "dia": "2026-12-04",
@@ -272,6 +152,14 @@
       "id": "europa-clipper-earth-images-cruise-calibration",
       "tipo": "rotacionada",
       "era": "webb-exomoon-claim-transit-timing-test"
+    },
+    {
+      "at": "2026-12-18T15:54:02.989Z",
+      "dia": "2026-12-18",
+      "rodada": "2026-12-18T12:23",
+      "id": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
+      "tipo": "do dia",
+      "era": "europa-clipper-earth-images-cruise-calibration"
     }
   ],
   "capaVistas": [
@@ -380,6 +268,7 @@
     "chandra-black-hole-pair-x-ray-evidence",
     "europa-clipper-earth-images-cruise-calibration",
     "webb-exomoon-claim-transit-timing-test",
-    "mars-odyssey-relay-margin-retirement"
+    "mars-odyssey-relay-margin-retirement",
+    "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst"
   ]
 }

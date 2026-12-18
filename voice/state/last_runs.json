@@ -1,7 +1,7 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-10T17:26:11.689Z",
+  "updated": "2026-12-18T15:54:04.420Z",
   "runs": {
     "analyst": {
       "id": "mars-odyssey-relay-margin-retirement",
@@ -12,12 +12,12 @@
       "humor_lines": 1
     },
     "lab": {
-      "id": "earths-gravity-may-have-kept-the-early-moons-volcanic-heart-beat",
-      "date": "2026-11-07",
-      "opening_move": "object",
-      "ending_move": "consequence",
-      "title_pattern": "two percent of the",
-      "humor_lines": 0
+      "id": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
+      "date": "2026-12-18",
+      "opening_move": "dated_fact",
+      "ending_move": "verification",
+      "title_pattern": "roman's wide census tests",
+      "humor_lines": 1
     },
     "curator": null
   }

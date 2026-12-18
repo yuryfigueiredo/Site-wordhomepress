@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst"
+        }
+      ],
+      "destination": "/a-nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "mars-odyssey-relay-margin-retirement"
         }
       ],

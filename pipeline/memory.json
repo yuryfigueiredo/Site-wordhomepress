@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:26:11.697Z",
+  "updated": "2026-12-18T15:54:04.423Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1077,14 +1077,16 @@
       "outcome": "publicada",
       "at": "2026-12-10T17:26:11.696Z",
       "id": "mars-odyssey-relay-margin-retirement"
+    },
+    "https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots": {
+      "slug": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-",
+      "topic": "NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots",
+      "outcome": "publicada",
+      "at": "2026-12-18T15:54:04.422Z",
+      "id": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst"
     }
   },
   "publishes": [
-    {
-      "id": "far-side-moon-rocks-test-where-the-lunar-timeline-was-drawn",
-      "at": "2026-11-25T01:29:55.206Z",
-      "score": 6.8
-    },
     {
       "id": "hubble-new-view-ngc-4394-depth-is-a-budget-claim",
       "at": "2026-11-25T05:30:29.851Z",
@@ -1379,6 +1381,11 @@
       "id": "mars-odyssey-relay-margin-retirement",
       "at": "2026-12-10T17:26:11.695Z",
       "score": 6.8
+    },
+    {
+      "id": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
+      "at": "2026-12-18T15:54:04.422Z",
+      "score": 7.3
     }
   ]
 }

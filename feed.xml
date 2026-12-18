@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Roman's Wide Census Tests Why Little Red Dots Vanish</title>
+      <link>https://www.homeworldpress.com/article.html?id=nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst</link>
+      <description>JWST's narrow deep fields miss the rare survivors. Roman's area can count the population at cosmic noon and catch the quasar transition.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Mars Odyssey's Retirement Exposes the Relay Fleet Beneath It</title>
       <link>https://www.homeworldpress.com/article.html?id=mars-odyssey-relay-margin-retirement</link>
@@ -78,14 +86,6 @@
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=telescope-queues-decide-bizarre-giant-planet</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Organic Haze Turns Exoplanet Skies Into Slow Reactors</title>
-      <link>https://www.homeworldpress.com/article.html?id=organic-haze-exoplanet-skies-slow-reactors</link>
-      <description>A smoggy atmosphere can make heavy organics and then block the light that destroys them. That double job is why observers are revisiting targets they used to skip.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=organic-haze-exoplanet-skies-slow-reactors</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
