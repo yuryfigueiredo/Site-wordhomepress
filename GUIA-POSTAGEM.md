@@ -78,6 +78,18 @@ terminou como esperado.
 
 ### Passo 0 — árvore limpa e sincronizada
 
+**Identidade git desta máquina:** não há `user.name`/`user.email` configurados, e
+configurar está proibido. Todo commit manual usa a identidade do histórico do
+repo, em um shot só (não persiste nada):
+
+```bash
+git -c user.name="Yury Figueiredo" -c user.email="yuryfigueiredo@hotmail.com" commit -m "..."
+```
+
+O commit interno do `publish.js` vai falhar por isso (`AVISO: commit local
+falhou: Author identity unknown`) — os arquivos ficam staged; o passo 10 diz
+como fechar o commit `publish:` à mão.
+
 ```bash
 git status --short          # tem de sair vazio (ou só TURNO.md de rodada anterior)
 git pull --ff-only          # se divergir, PARE e relate; nunca rebase de commit alheio
@@ -221,6 +233,16 @@ doctor, atualiza a memória e cria o **commit local `publish:`**.
   dono pedir explicitamente.
 - Se qualquer etapa falhar, o script restaura o catálogo sozinho. Confira
   `git status` antes de tentar de novo.
+- **Commit interno falho por identidade (esperado nesta máquina):** o publish
+  deixa tudo staged e imprime `AVISO: commit local falhou`. Feche o commit à mão,
+  com a identidade de um shot só do passo 0 e a mensagem no padrão do histórico:
+
+```bash
+git -c user.name="Yury Figueiredo" -c user.email="yuryfigueiredo@hotmail.com" commit -m "publish: <título da matéria> (nota X.X)"
+```
+
+  Publicação sem commit é pior que rodada sem publicar: o teto do dia seguinte
+  lê a memória, mas o histórico precisa do carimbo `publish:`.
 
 ### Passo 11 — diário da rodada
 

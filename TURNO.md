@@ -6,3 +6,13 @@
 - **cadência** — 5/5 publicação(ões) hoje
 - **capa** — index-hero: +1 (capa rotacionada: webb-exomoon-claim-transit-timing-test (6.8, Dec 10, 2026) · piso 6.5 · rodada 2026-12-10T18:23)
 - **fim** — teto diário atingido — as próximas rodadas só coletam e checam.
+
+# Turno manual — 2026-12-18 12:55 BRT
+
+- **coleta** — fila: 41 pautas acumuladas (11/12 feeds ok nesta)
+- **rotação diária** — index-picks: +3 (capa intacta)
+- **manutenção** — errors 0 | warnings 26
+- **cadência** — 0/2 hoje no início; última peça há 190.4h
+- **peça** — nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst · nota 7.3 · check verde na 2ª tentativa (1ª: [image], resolvida com find-cover) · commit publish: 5899fd9
+- **capa** — index-hero: +1 (Roman's Wide Census Tests Why Little Red Dots Vanish, 7.3 ≥ 6.5 · rodada 2026-12-18T12:23)
+- **fim** — 1/2 hoje; commits locais aguardando push aprovado pelo dono. Primeira rodada da mão manual (GUIA-POSTAGEM.md); Actions desabilitado (disabled_manually).
