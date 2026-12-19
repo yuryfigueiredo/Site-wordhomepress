@@ -22,3 +22,9 @@
 - **coleta** — fila: 29 pautas acumuladas (11/12 feeds ok)
 - **manutenção** — errors 0 | warnings 26
 - **peça** — small-near-earth-asteroids-fast-spin-limit · nota 6.8 · check verde na tentativa 2 · commit publish: f817fca
+
+# Turno manual — 2026-12-19 15:24 BRT
+
+- **coleta** — fila: 31 pautas acumuladas (11/12 feeds ok)
+- **manutenção** — errors 0 | warnings 26
+- **peça** — nasa-terra-climate-record-continuity-risk · nota 6.8 · check verde na tentativa 1 · commit publish: ee20887
