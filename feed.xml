@@ -8,6 +8,14 @@
     <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Optical Cavities Use Vacuum Fluctuations to Test Materials Without Lasers</title>
+      <link>https://www.homeworldpress.com/article.html?id=fluctuation-engineering-dark-cavity-limits</link>
+      <description>A Phys.org explainer headline highlights the promise of reshaping matter in the dark alongside the steep gap between lab cavities and usable devices.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=fluctuation-engineering-dark-cavity-limits</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Binary Supermassive Black Holes Test How Closely Galaxies Actually Merge</title>
       <link>https://www.homeworldpress.com/article.html?id=supermassive-black-hole-pair-record-check</link>
       <description>A ScienceDaily report on a record-breaking pair sharpens the distinction between nearby galactic nuclei and gravitationally bound binaries.</description>
@@ -77,14 +85,6 @@
       <description>The confirmation is a spectroscopic argument about obscured nuclei, and the record it claims belongs to an unstated quantity.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=chandra-black-hole-pair-x-ray-evidence</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Webb Survey Turns Up Flares and Three Possible Moons</title>
-      <link>https://www.homeworldpress.com/article.html?id=webb-survey-young-world-flares-moon-candidates</link>
-      <description>A wide look at young planetary systems produced candidates faster than follow-up can confirm them, and the backlog is the part a headline cannot carry.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=webb-survey-young-world-flares-moon-candidates</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

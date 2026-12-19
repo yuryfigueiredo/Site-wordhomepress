@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:35:36.995Z",
+  "updated": "2026-12-19T19:37:17.293Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -5119,6 +5119,44 @@
           "pts": 1,
           "max": 1,
           "why": "Argues that record-breaking black hole pair headlines must be checked for physical binding and line-of-sight chance alignments."
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-19"
+    },
+    "fluctuation-engineering-dark-cavity-limits": {
+      "score": 6.4,
+      "note": "6.4/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.5,
+          "max": 1.5,
+          "why": "fonte mais recente há 2 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 14% com theory-predicting-an-older-universe-without-dark-matter-or-dark"
+        },
+        "craft": {
+          "pts": 1.6,
+          "max": 2,
+          "why": "ritmo e léxico medidos (80%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Argues that dark cavity fluctuation engineering is a sharp lab probe limited by thermal noise and microscopic sample volume."
         }
       },
       "source": "auto",

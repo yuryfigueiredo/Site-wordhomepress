@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:35:38.630Z",
+  "updated": "2026-12-19T19:37:19.037Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1112,14 +1112,16 @@
       "outcome": "publicada",
       "at": "2026-12-19T19:35:38.630Z",
       "id": "supermassive-black-hole-pair-record-check"
+    },
+    "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html": {
+      "slug": "what-is-fluctuation-engineering-how-light-in-the-dark-can-reshap",
+      "topic": "What is fluctuation engineering? How light in the dark can reshape materials",
+      "outcome": "publicada",
+      "at": "2026-12-19T19:37:19.037Z",
+      "id": "fluctuation-engineering-dark-cavity-limits"
     }
   },
   "publishes": [
-    {
-      "id": "clipper-picks-up-speed-from-earth-and-pays-for-instruments",
-      "at": "2026-11-26T01:30:42.360Z",
-      "score": 6.8
-    },
     {
       "id": "simulated-moon-dust-grows-a-potato-root-fine",
       "at": "2026-11-26T05:27:47.704Z",
@@ -1414,6 +1416,12 @@
     {
       "id": "supermassive-black-hole-pair-record-check",
       "at": "2026-12-19T19:35:38.630Z",
+      "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "fluctuation-engineering-dark-cavity-limits",
+      "at": "2026-12-19T19:37:19.037Z",
       "score": 6.4,
       "forcada": true
     }

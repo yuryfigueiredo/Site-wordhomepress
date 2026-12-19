@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-19T19:35:38.627Z",
+  "updated": "2026-12-19T19:37:19.034Z",
   "runs": {
     "analyst": {
-      "id": "supermassive-black-hole-pair-record-check",
+      "id": "fluctuation-engineering-dark-cavity-limits",
       "date": "2026-12-19",
-      "opening_move": "correction",
-      "ending_move": "small_observation",
-      "title_pattern": "binary supermassive black holes",
+      "opening_move": "document",
+      "ending_move": "consequence",
+      "title_pattern": "optical cavities use vacuum",
       "humor_lines": 0
     },
     "lab": {

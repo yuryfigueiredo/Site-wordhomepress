@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "fluctuation-engineering-dark-cavity-limits"
+        }
+      ],
+      "destination": "/a-fluctuation-engineering-dark-cavity-limits.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "supermassive-black-hole-pair-record-check"
         }
       ],
