@@ -28,3 +28,10 @@
 - **coleta** — fila: 31 pautas acumuladas (11/12 feeds ok)
 - **manutenção** — errors 0 | warnings 26
 - **peça** — nasa-terra-climate-record-continuity-risk · nota 6.8 · check verde na tentativa 1 · commit publish: ee20887
+
+# Turno manual — 2026-12-19 16:35 BRT (lote extra +3, --force-cadence autorizado pelo dono)
+
+- **manutenção** — errors 0 | warnings 26
+- **peça 1/3** — jwst-first-stars-spectrum-threshold · nota 6.4 · check verde na tentativa 1 · commit publish: 52f092c
+- **peça 2/3** — supermassive-black-hole-pair-record-check · nota 6.4 · check verde na tentativa 1 · commit publish: 510d62d
+- **peça 3/3** — fluctuation-engineering-dark-cavity-limits · nota 6.4 · check verde na tentativa 1 · commit publish: 6083c3e
