@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-19T19:33:50.887Z",
+  "updated": "2026-12-19T19:35:38.627Z",
   "runs": {
     "analyst": {
-      "id": "jwst-first-stars-spectrum-threshold",
+      "id": "supermassive-black-hole-pair-record-check",
       "date": "2026-12-19",
-      "opening_move": "scene",
-      "ending_move": "admitted_limit",
-      "title_pattern": "webb's hunt for the",
+      "opening_move": "correction",
+      "ending_move": "small_observation",
+      "title_pattern": "binary supermassive black holes",
       "humor_lines": 0
     },
     "lab": {

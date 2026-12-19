@@ -8,6 +8,14 @@
     <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Binary Supermassive Black Holes Test How Closely Galaxies Actually Merge</title>
+      <link>https://www.homeworldpress.com/article.html?id=supermassive-black-hole-pair-record-check</link>
+      <description>A ScienceDaily report on a record-breaking pair sharpens the distinction between nearby galactic nuclei and gravitationally bound binaries.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=supermassive-black-hole-pair-record-check</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Webb's Hunt for the First Stars Tests What Faint Spectra Can Prove</title>
       <link>https://www.homeworldpress.com/article.html?id=jwst-first-stars-spectrum-threshold</link>
       <description>A Space.com report on the first stellar generation puts fresh focus on how observers separate pristine gas from ordinary young galaxies.</description>
@@ -78,14 +86,6 @@
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=webb-survey-young-world-flares-moon-candidates</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Hidden Quantum State Still Has to Hold a Bit</title>
-      <link>https://www.homeworldpress.com/article.html?id=hidden-quantum-state-2d-materials-information-storage</link>
-      <description>The December report names a mechanism and leaves out the energy needed to write one bit, which is the number that decides anything.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=hidden-quantum-state-2d-materials-information-storage</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

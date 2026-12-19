@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "supermassive-black-hole-pair-record-check"
+        }
+      ],
+      "destination": "/a-supermassive-black-hole-pair-record-check.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "jwst-first-stars-spectrum-threshold"
         }
       ],

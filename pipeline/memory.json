@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:33:50.890Z",
+  "updated": "2026-12-19T19:35:38.630Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1105,14 +1105,16 @@
       "outcome": "publicada",
       "at": "2026-12-19T19:33:50.889Z",
       "id": "jwst-first-stars-spectrum-threshold"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261209235644.htm": {
+      "slug": "astronomers-discover-a-record-breaking-pair-of-supermassive-blac",
+      "topic": "Astronomers discover a record-breaking pair of supermassive black holes",
+      "outcome": "publicada",
+      "at": "2026-12-19T19:35:38.630Z",
+      "id": "supermassive-black-hole-pair-record-check"
     }
   },
   "publishes": [
-    {
-      "id": "a-fifty-dollar-pocket-reader-moves-the-risk-onto-support",
-      "at": "2026-11-25T17:29:12.736Z",
-      "score": 6.8
-    },
     {
       "id": "clipper-picks-up-speed-from-earth-and-pays-for-instruments",
       "at": "2026-11-26T01:30:42.360Z",
@@ -1406,6 +1408,12 @@
     {
       "id": "jwst-first-stars-spectrum-threshold",
       "at": "2026-12-19T19:33:50.889Z",
+      "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "supermassive-black-hole-pair-record-check",
+      "at": "2026-12-19T19:35:38.630Z",
       "score": 6.4,
       "forcada": true
     }

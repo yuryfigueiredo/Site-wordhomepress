@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:33:48.874Z",
+  "updated": "2026-12-19T19:35:36.995Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -5081,6 +5081,44 @@
           "pts": 1,
           "max": 1,
           "why": "Argues that confirming first-generation stars requires ruling out detector sensitivity limits and dust before headlines claim victory."
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-19"
+    },
+    "supermassive-black-hole-pair-record-check": {
+      "score": 6.4,
+      "note": "6.4/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.5,
+          "max": 1.5,
+          "why": "fonte mais recente há 7 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 25% com chandra-black-hole-pair-x-ray-evidence"
+        },
+        "craft": {
+          "pts": 1.6,
+          "max": 2,
+          "why": "ritmo e léxico medidos (80%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Argues that record-breaking black hole pair headlines must be checked for physical binding and line-of-sight chance alignments."
         }
       },
       "source": "auto",
