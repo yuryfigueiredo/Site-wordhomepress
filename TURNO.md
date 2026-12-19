@@ -16,3 +16,9 @@
 - **peça** — nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst · nota 7.3 · check verde na 2ª tentativa (1ª: [image], resolvida com find-cover) · commit publish: 5899fd9
 - **capa** — index-hero: +1 (Roman's Wide Census Tests Why Little Red Dots Vanish, 7.3 ≥ 6.5 · rodada 2026-12-18T12:23)
 - **fim** — 1/2 hoje; commits locais aguardando push aprovado pelo dono. Primeira rodada da mão manual (GUIA-POSTAGEM.md); Actions desabilitado (disabled_manually).
+
+# Turno manual — 2026-12-19 02:05 BRT
+
+- **coleta** — fila: 29 pautas acumuladas (11/12 feeds ok)
+- **manutenção** — errors 0 | warnings 26
+- **peça** — small-near-earth-asteroids-fast-spin-limit · nota 6.8 · check verde na tentativa 2 · commit publish: f817fca
