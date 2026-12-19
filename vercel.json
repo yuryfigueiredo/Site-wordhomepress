@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "jwst-first-stars-spectrum-threshold"
+        }
+      ],
+      "destination": "/a-jwst-first-stars-spectrum-threshold.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "nasa-terra-climate-record-continuity-risk"
         }
       ],

@@ -8,6 +8,14 @@
     <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Webb's Hunt for the First Stars Tests What Faint Spectra Can Prove</title>
+      <link>https://www.homeworldpress.com/article.html?id=jwst-first-stars-spectrum-threshold</link>
+      <description>A Space.com report on the first stellar generation puts fresh focus on how observers separate pristine gas from ordinary young galaxies.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=jwst-first-stars-spectrum-threshold</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>NASA's Terra Satellite Shows Why Long Climate Records Outlive Single Missions</title>
       <link>https://www.homeworldpress.com/article.html?id=nasa-terra-climate-record-continuity-risk</link>
       <description>An anniversary note on Terra's 1999 launch highlights the fragility of multi-decade Earth observation baselines.</description>
@@ -77,14 +85,6 @@
       <description>The December report names a mechanism and leaves out the energy needed to write one bit, which is the number that decides anything.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=hidden-quantum-state-2d-materials-information-storage</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Reactor Borrowed for Artemis Could Return Enceladus Samples</title>
-      <link>https://www.homeworldpress.com/article.html?id=serene-borrows-the-artemis-reactor-for-enceladus</link>
-      <description>The SERENE concept reaches the Saturn system in 5.5 years on tanker refueling and ion thrusters. The harder number is 250 degrees for six hours, the bake every returned sample must survive.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=serene-borrows-the-artemis-reactor-for-enceladus</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

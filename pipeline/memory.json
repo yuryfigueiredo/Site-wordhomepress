@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:24:15.575Z",
+  "updated": "2026-12-19T19:33:50.890Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1098,14 +1098,16 @@
       "outcome": "publicada",
       "at": "2026-12-19T18:24:15.575Z",
       "id": "nasa-terra-climate-record-continuity-risk"
+    },
+    "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars": {
+      "slug": "the-james-webb-space-telescope-is-finally-leading-astronomers-to",
+      "topic": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
+      "outcome": "publicada",
+      "at": "2026-12-19T19:33:50.889Z",
+      "id": "jwst-first-stars-spectrum-threshold"
     }
   },
   "publishes": [
-    {
-      "id": "chromosome-editing-workflow-moves-the-bottleneck-into-tissue-culture",
-      "at": "2026-11-25T13:30:26.460Z",
-      "score": 6.8
-    },
     {
       "id": "a-fifty-dollar-pocket-reader-moves-the-risk-onto-support",
       "at": "2026-11-25T17:29:12.736Z",
@@ -1400,6 +1402,12 @@
       "id": "nasa-terra-climate-record-continuity-risk",
       "at": "2026-12-19T18:24:15.575Z",
       "score": 6.8
+    },
+    {
+      "id": "jwst-first-stars-spectrum-threshold",
+      "at": "2026-12-19T19:33:50.889Z",
+      "score": 6.4,
+      "forcada": true
     }
   ]
 }

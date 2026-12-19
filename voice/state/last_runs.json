@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-19T18:24:15.573Z",
+  "updated": "2026-12-19T19:33:50.887Z",
   "runs": {
     "analyst": {
-      "id": "nasa-terra-climate-record-continuity-risk",
+      "id": "jwst-first-stars-spectrum-threshold",
       "date": "2026-12-19",
-      "opening_move": "dry_contrast",
-      "ending_move": "flat_statement",
-      "title_pattern": "nasa's terra satellite shows",
+      "opening_move": "scene",
+      "ending_move": "admitted_limit",
+      "title_pattern": "webb's hunt for the",
       "humor_lines": 0
     },
     "lab": {
