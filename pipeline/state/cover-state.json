@@ -1,38 +1,6 @@
 {
-  "currentCoverId": "small-near-earth-asteroids-fast-spin-limit",
+  "currentCoverId": "nasa-terra-climate-record-continuity-risk",
   "changes": [
-    {
-      "at": "2026-12-05T05:29:09.500Z",
-      "dia": "2026-12-05",
-      "rodada": "2026-12-05T02:23",
-      "id": "gemini-7-endurance-flight-outweighs-rendezvous-first",
-      "tipo": "do dia",
-      "era": "liars-rule-holly-black-folk-of-the-air-return"
-    },
-    {
-      "at": "2026-12-05T09:28:08.824Z",
-      "dia": "2026-12-05",
-      "rodada": "2026-12-05T06:23",
-      "id": "liars-rule-holly-black-folk-of-the-air-return",
-      "tipo": "rotacionada",
-      "era": "gemini-7-endurance-flight-outweighs-rendezvous-first"
-    },
-    {
-      "at": "2026-12-05T13:31:25.119Z",
-      "dia": "2026-12-05",
-      "rodada": "2026-12-05T10:23",
-      "id": "martian-crater-ice-walls-set-the-loss-rate",
-      "tipo": "do dia",
-      "era": "liars-rule-holly-black-folk-of-the-air-return"
-    },
-    {
-      "at": "2026-12-05T17:34:07.736Z",
-      "dia": "2026-12-05",
-      "rodada": "2026-12-05T14:23",
-      "id": "organic-haze-exoplanet-skies-slow-reactors",
-      "tipo": "do dia",
-      "era": "martian-crater-ice-walls-set-the-loss-rate"
-    },
     {
       "at": "2026-12-09T01:34:46.706Z",
       "dia": "2026-12-08",
@@ -152,6 +120,14 @@
       "id": "small-near-earth-asteroids-fast-spin-limit",
       "tipo": "do dia",
       "era": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst"
+    },
+    {
+      "at": "2026-12-19T18:24:14.050Z",
+      "dia": "2026-12-19",
+      "rodada": "2026-12-19T12:23",
+      "id": "nasa-terra-climate-record-continuity-risk",
+      "tipo": "do dia",
+      "era": "small-near-earth-asteroids-fast-spin-limit"
     }
   ],
   "capaVistas": [
@@ -262,6 +238,7 @@
     "webb-exomoon-claim-transit-timing-test",
     "mars-odyssey-relay-margin-retirement",
     "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
-    "small-near-earth-asteroids-fast-spin-limit"
+    "small-near-earth-asteroids-fast-spin-limit",
+    "nasa-terra-climate-record-continuity-risk"
   ]
 }

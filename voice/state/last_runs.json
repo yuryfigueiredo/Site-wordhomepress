@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-19T05:07:25.602Z",
+  "updated": "2026-12-19T18:24:15.573Z",
   "runs": {
     "analyst": {
-      "id": "small-near-earth-asteroids-fast-spin-limit",
+      "id": "nasa-terra-climate-record-continuity-risk",
       "date": "2026-12-19",
-      "opening_move": "object",
-      "ending_move": "verification",
-      "title_pattern": "fast-spinning asteroids force planetary",
+      "opening_move": "dry_contrast",
+      "ending_move": "flat_statement",
+      "title_pattern": "nasa's terra satellite shows",
       "humor_lines": 0
     },
     "lab": {

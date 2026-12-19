@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "nasa-terra-climate-record-continuity-risk"
+        }
+      ],
+      "destination": "/a-nasa-terra-climate-record-continuity-risk.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "small-near-earth-asteroids-fast-spin-limit"
         }
       ],

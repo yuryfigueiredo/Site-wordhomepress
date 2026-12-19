@@ -8,6 +8,14 @@
     <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>NASA's Terra Satellite Shows Why Long Climate Records Outlive Single Missions</title>
+      <link>https://www.homeworldpress.com/article.html?id=nasa-terra-climate-record-continuity-risk</link>
+      <description>An anniversary note on Terra's 1999 launch highlights the fragility of multi-decade Earth observation baselines.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=nasa-terra-climate-record-continuity-risk</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Fast-Spinning Asteroids Force Planetary Defense Models to Drop Rubble Assumptions</title>
       <link>https://www.homeworldpress.com/article.html?id=small-near-earth-asteroids-fast-spin-limit</link>
       <description>A secondary Phys.org report on rapid rotation puts fresh pressure on loose-pile impact simulations and spacecraft anchoring plans.</description>
@@ -77,14 +85,6 @@
       <description>The SERENE concept reaches the Saturn system in 5.5 years on tanker refueling and ion thrusters. The harder number is 250 degrees for six hours, the bake every returned sample must survive.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=serene-borrows-the-artemis-reactor-for-enceladus</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Apollo 17 Closed a Century of Crewed Moon Flight</title>
-      <link>https://www.homeworldpress.com/article.html?id=apollo-17-closed-a-century-of-moon-flight</link>
-      <description>The anniversary label says last crewed flight to the Moon of the twentieth century. That narrower sentence is the one worth keeping, and it changes what a return would have to prove.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=apollo-17-closed-a-century-of-moon-flight</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

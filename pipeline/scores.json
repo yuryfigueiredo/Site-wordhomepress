@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:07:24.053Z",
+  "updated": "2026-12-19T18:24:13.947Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -5005,6 +5005,44 @@
           "pts": 1,
           "max": 1,
           "why": "Argues planetary defense planners should drop rubble-pile defaults for small near-Earth asteroids until radar proves otherwise."
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-19"
+    },
+    "nasa-terra-climate-record-continuity-risk": {
+      "score": 6.8,
+      "note": "6.8/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.5,
+          "max": 1.5,
+          "why": "fonte mais recente há 2 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 14% com surveyor-6-lunar-hop-first-surface-launch"
+        },
+        "craft": {
+          "pts": 2,
+          "max": 2,
+          "why": "ritmo e léxico medidos (100%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Argues that long-lived Earth observation flagships create calibration continuity risk whenever agencies delay overlapping successors."
         }
       },
       "source": "auto",
