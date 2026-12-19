@@ -1,22 +1,6 @@
 {
-  "currentCoverId": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
+  "currentCoverId": "small-near-earth-asteroids-fast-spin-limit",
   "changes": [
-    {
-      "at": "2026-12-04T17:28:46.828Z",
-      "dia": "2026-12-04",
-      "rodada": "2026-12-04T14:23",
-      "id": "electron-microscopy-hard-limit-moves-to-the-sample",
-      "tipo": "rotacionada",
-      "era": "giant-atom-buys-geometry-not-size"
-    },
-    {
-      "at": "2026-12-04T21:29:37.671Z",
-      "dia": "2026-12-04",
-      "rodada": "2026-12-04T18:23",
-      "id": "liars-rule-holly-black-folk-of-the-air-return",
-      "tipo": "do dia",
-      "era": "electron-microscopy-hard-limit-moves-to-the-sample"
-    },
     {
       "at": "2026-12-05T05:29:09.500Z",
       "dia": "2026-12-05",
@@ -160,6 +144,14 @@
       "id": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
       "tipo": "do dia",
       "era": "europa-clipper-earth-images-cruise-calibration"
+    },
+    {
+      "at": "2026-12-19T05:07:24.155Z",
+      "dia": "2026-12-18",
+      "rodada": "2026-12-18T20:23",
+      "id": "small-near-earth-asteroids-fast-spin-limit",
+      "tipo": "do dia",
+      "era": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst"
     }
   ],
   "capaVistas": [
@@ -269,6 +261,7 @@
     "europa-clipper-earth-images-cruise-calibration",
     "webb-exomoon-claim-transit-timing-test",
     "mars-odyssey-relay-margin-retirement",
-    "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst"
+    "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
+    "small-near-earth-asteroids-fast-spin-limit"
   ]
 }

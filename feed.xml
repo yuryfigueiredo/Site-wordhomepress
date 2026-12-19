@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fast-Spinning Asteroids Force Planetary Defense Models to Drop Rubble Assumptions</title>
+      <link>https://www.homeworldpress.com/article.html?id=small-near-earth-asteroids-fast-spin-limit</link>
+      <description>A secondary Phys.org report on rapid rotation puts fresh pressure on loose-pile impact simulations and spacecraft anchoring plans.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=small-near-earth-asteroids-fast-spin-limit</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Roman's Wide Census Tests Why Little Red Dots Vanish</title>
       <link>https://www.homeworldpress.com/article.html?id=nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst</link>
@@ -77,14 +85,6 @@
       <description>The anniversary label says last crewed flight to the Moon of the twentieth century. That narrower sentence is the one worth keeping, and it changes what a return would have to prove.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=apollo-17-closed-a-century-of-moon-flight</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Telescope Queues Decide the Life of a Bizarre Giant Planet</title>
-      <link>https://www.homeworldpress.com/article.html?id=telescope-queues-decide-bizarre-giant-planet</link>
-      <description>A syndicated release announces a deadline without naming a planet, a clock or a mechanism. Which of the two clocks is running determines whether the object is a target or a rumor.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=telescope-queues-decide-bizarre-giant-planet</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

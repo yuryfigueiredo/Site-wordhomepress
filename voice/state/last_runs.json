@@ -1,15 +1,15 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-18T15:54:04.420Z",
+  "updated": "2026-12-19T05:07:25.602Z",
   "runs": {
     "analyst": {
-      "id": "mars-odyssey-relay-margin-retirement",
-      "date": "2026-12-10",
-      "opening_move": "dated_fact",
-      "ending_move": "consequence",
-      "title_pattern": "mars odyssey's retirement exposes",
-      "humor_lines": 1
+      "id": "small-near-earth-asteroids-fast-spin-limit",
+      "date": "2026-12-19",
+      "opening_move": "object",
+      "ending_move": "verification",
+      "title_pattern": "fast-spinning asteroids force planetary",
+      "humor_lines": 0
     },
     "lab": {
       "id": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",

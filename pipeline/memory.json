@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:54:04.423Z",
+  "updated": "2026-12-19T05:07:25.606Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1084,14 +1084,16 @@
       "outcome": "publicada",
       "at": "2026-12-18T15:54:04.422Z",
       "id": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst"
+    },
+    "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html": {
+      "slug": "most-small-near-earth-asteroids-are-spinning-wildly-fast",
+      "topic": "Most small near-Earth asteroids are spinning wildly fast",
+      "outcome": "publicada",
+      "at": "2026-12-19T05:07:25.606Z",
+      "id": "small-near-earth-asteroids-fast-spin-limit"
     }
   },
   "publishes": [
-    {
-      "id": "hubble-new-view-ngc-4394-depth-is-a-budget-claim",
-      "at": "2026-11-25T05:30:29.851Z",
-      "score": 6.3
-    },
     {
       "id": "deep-water-salp-forces-old-nets-to-account-for-absences",
       "at": "2026-11-25T09:29:09.628Z",
@@ -1386,6 +1388,11 @@
       "id": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
       "at": "2026-12-18T15:54:04.422Z",
       "score": 7.3
+    },
+    {
+      "id": "small-near-earth-asteroids-fast-spin-limit",
+      "at": "2026-12-19T05:07:25.606Z",
+      "score": 6.8
     }
   ]
 }
