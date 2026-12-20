@@ -35,3 +35,9 @@
 - **peça 1/3** — jwst-first-stars-spectrum-threshold · nota 6.4 · check verde na tentativa 1 · commit publish: 52f092c
 - **peça 2/3** — supermassive-black-hole-pair-record-check · nota 6.4 · check verde na tentativa 1 · commit publish: 510d62d
 - **peça 3/3** — fluctuation-engineering-dark-cavity-limits · nota 6.4 · check verde na tentativa 1 · commit publish: 6083c3e
+
+# Turno manual — 2026-12-20 12:26 BRT
+
+- **coleta** — fila: 26 pautas acumuladas (11/12 feeds ok)
+- **manutenção** — errors 0 | warnings 27
+- **peça** — roman-telescope-first-images-calibration-test · nota 6.4 · check verde na tentativa 1 · commit publish: be5121a
