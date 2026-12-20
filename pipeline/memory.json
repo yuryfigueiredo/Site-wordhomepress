@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:37:19.037Z",
+  "updated": "2026-12-20T15:26:24.848Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1119,14 +1119,16 @@
       "outcome": "publicada",
       "at": "2026-12-19T19:37:19.037Z",
       "id": "fluctuation-engineering-dark-cavity-limits"
+    },
+    "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html": {
+      "slug": "first-images-from-roman-telescope-foretell-bright-future",
+      "topic": "First images from Roman telescope foretell bright future",
+      "outcome": "publicada",
+      "at": "2026-12-20T15:26:24.847Z",
+      "id": "roman-telescope-first-images-calibration-test"
     }
   },
   "publishes": [
-    {
-      "id": "simulated-moon-dust-grows-a-potato-root-fine",
-      "at": "2026-11-26T05:27:47.704Z",
-      "score": 6.8
-    },
     {
       "id": "dark-matter-telescope-anomaly-arrives-before-its-number",
       "at": "2026-11-26T09:28:40.178Z",
@@ -1424,6 +1426,11 @@
       "at": "2026-12-19T19:37:19.037Z",
       "score": 6.4,
       "forcada": true
+    },
+    {
+      "id": "roman-telescope-first-images-calibration-test",
+      "at": "2026-12-20T15:26:24.847Z",
+      "score": 6.4
     }
   ]
 }

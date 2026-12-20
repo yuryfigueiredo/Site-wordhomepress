@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-19T19:37:19.034Z",
+  "updated": "2026-12-20T15:26:24.845Z",
   "runs": {
     "analyst": {
-      "id": "fluctuation-engineering-dark-cavity-limits",
-      "date": "2026-12-19",
-      "opening_move": "document",
-      "ending_move": "consequence",
-      "title_pattern": "optical cavities use vacuum",
+      "id": "roman-telescope-first-images-calibration-test",
+      "date": "2026-12-20",
+      "opening_move": "dated_fact",
+      "ending_move": "verification",
+      "title_pattern": "roman telescope first images",
       "humor_lines": 0
     },
     "lab": {

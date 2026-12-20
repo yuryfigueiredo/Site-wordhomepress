@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "nasa-terra-climate-record-continuity-risk",
+  "currentCoverId": "small-near-earth-asteroids-fast-spin-limit",
   "changes": [
     {
       "at": "2026-12-09T01:34:46.706Z",
@@ -128,6 +128,14 @@
       "id": "nasa-terra-climate-record-continuity-risk",
       "tipo": "do dia",
       "era": "small-near-earth-asteroids-fast-spin-limit"
+    },
+    {
+      "at": "2026-12-20T15:26:23.494Z",
+      "dia": "2026-12-20",
+      "rodada": "2026-12-20T12:23",
+      "id": "small-near-earth-asteroids-fast-spin-limit",
+      "tipo": "rotacionada",
+      "era": "nasa-terra-climate-record-continuity-risk"
     }
   ],
   "capaVistas": [

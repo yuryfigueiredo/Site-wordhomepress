@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Roman Telescope First Images Preview Wide Surveys Before Calibration Finishes</title>
+      <link>https://www.homeworldpress.com/article.html?id=roman-telescope-first-images-calibration-test</link>
+      <description>A December 19 Phys.org report on Roman's opening frames separates early visual confirmation from calibrated wide-field survey precision.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=roman-telescope-first-images-calibration-test</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Optical Cavities Use Vacuum Fluctuations to Test Materials Without Lasers</title>
       <link>https://www.homeworldpress.com/article.html?id=fluctuation-engineering-dark-cavity-limits</link>
@@ -77,14 +85,6 @@
       <description>The frames are worth what a known-answer test is worth, which is more than the item implies and less than the thumbnail suggests.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=europa-clipper-earth-images-cruise-calibration</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chandra Confirms a Black Hole Pair by Reading Its Hot Gas</title>
-      <link>https://www.homeworldpress.com/article.html?id=chandra-black-hole-pair-x-ray-evidence</link>
-      <description>The confirmation is a spectroscopic argument about obscured nuclei, and the record it claims belongs to an unstated quantity.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=chandra-black-hole-pair-x-ray-evidence</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
