@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "small-near-earth-asteroids-fast-spin-limit",
+  "currentCoverId": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
   "changes": [
     {
       "at": "2026-12-09T01:34:46.706Z",
@@ -136,6 +136,14 @@
       "id": "small-near-earth-asteroids-fast-spin-limit",
       "tipo": "rotacionada",
       "era": "nasa-terra-climate-record-continuity-risk"
+    },
+    {
+      "at": "2026-12-21T03:26:59.934Z",
+      "dia": "2026-12-20",
+      "rodada": "2026-12-20T20:23",
+      "id": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
+      "tipo": "rotacionada",
+      "era": "small-near-earth-asteroids-fast-spin-limit"
     }
   ],
   "capaVistas": [

@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-20T15:26:24.845Z",
+  "updated": "2026-12-21T03:27:04.039Z",
   "runs": {
     "analyst": {
-      "id": "roman-telescope-first-images-calibration-test",
-      "date": "2026-12-20",
-      "opening_move": "dated_fact",
-      "ending_move": "verification",
-      "title_pattern": "roman telescope first images",
+      "id": "gaia-exoplanet-candidates-astrometry-filter",
+      "date": "2026-12-21",
+      "opening_move": "dry_contrast",
+      "ending_move": "flat_statement",
+      "title_pattern": "gaia's exoplanet data drop",
       "humor_lines": 0
     },
     "lab": {

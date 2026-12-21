@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Gaia's Exoplanet Data Drop Shifts Planet Hunting From Alerts to Filtering</title>
+      <link>https://www.homeworldpress.com/article.html?id=gaia-exoplanet-candidates-astrometry-filter</link>
+      <description>A December 20 Phys.org report on thousands of Gaia candidates spotlights the difference between statistical catalogs and confirmed worlds.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=gaia-exoplanet-candidates-astrometry-filter</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Roman Telescope First Images Preview Wide Surveys Before Calibration Finishes</title>
       <link>https://www.homeworldpress.com/article.html?id=roman-telescope-first-images-calibration-test</link>
@@ -77,14 +85,6 @@
       <description>The hedged wording of the announcement is the accurate part, and the deciding evidence is a schedule of transit times rather than a sharper picture.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=webb-exomoon-claim-transit-timing-test</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Europa Clipper's Camera Turns Back to a Known Answer</title>
-      <link>https://www.homeworldpress.com/article.html?id=europa-clipper-earth-images-cruise-calibration</link>
-      <description>The frames are worth what a known-answer test is worth, which is more than the item implies and less than the thumbnail suggests.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=europa-clipper-earth-images-cruise-calibration</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

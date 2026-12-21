@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:26:24.848Z",
+  "updated": "2026-12-21T03:27:04.044Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1126,14 +1126,16 @@
       "outcome": "publicada",
       "at": "2026-12-20T15:26:24.847Z",
       "id": "roman-telescope-first-images-calibration-test"
+    },
+    "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html": {
+      "slug": "thousands-of-new-potential-planets-outside-the-solar-system-anno",
+      "topic": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+      "outcome": "publicada",
+      "at": "2026-12-21T03:27:04.043Z",
+      "id": "gaia-exoplanet-candidates-astrometry-filter"
     }
   },
   "publishes": [
-    {
-      "id": "dark-matter-telescope-anomaly-arrives-before-its-number",
-      "at": "2026-11-26T09:28:40.178Z",
-      "score": 6.8
-    },
     {
       "id": "carbon-nanotubes-give-rival-electron-models-a-common-test",
       "at": "2026-11-26T13:28:02.861Z",
@@ -1430,6 +1432,11 @@
     {
       "id": "roman-telescope-first-images-calibration-test",
       "at": "2026-12-20T15:26:24.847Z",
+      "score": 6.4
+    },
+    {
+      "id": "gaia-exoplanet-candidates-astrometry-filter",
+      "at": "2026-12-21T03:27:04.043Z",
       "score": 6.4
     }
   ]
