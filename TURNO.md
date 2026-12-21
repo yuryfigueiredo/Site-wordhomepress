@@ -49,3 +49,13 @@
 - **peça 1/3** — gaia-exoplanet-candidates-astrometry-filter · nota 6.4 · check verde na tentativa 1 · commit publish: d9ce964
 - **peça 2/3** — film-crew-experience-box-office-limits · nota 6.4 · check verde na tentativa 1 · commit publish: 90cce3f (--force-cadence)
 - **peça 3/3** — spotted-lanternfly-fluid-control-limits · nota 6.4 · check verde na tentativa 2 · commit publish: 5d670d1 (--force-cadence)
+
+# Turno manual — 2026-12-21 14:10 BRT (lote +5, --force-cadence autorizado pelo dono)
+
+- **coleta** — fila: 38 pautas acumuladas (11/12 feeds ok)
+- **manutenção** — errors 0 | warnings 27
+- **peça 1/5** — exoplanet-direct-imaging-contrast-wall · nota 6.4 · check verde na tentativa 1 · commit publish: f0319ce
+- **peça 2/5** — lunar-gravity-human-sleep-signal-check · nota 6.4 · check verde na tentativa 2 · commit publish: 2a92d47
+- **peça 3/5** — salty-ice-shelf-creep-models · nota 6.4 · check verde na tentativa 1 · commit publish: 0fe5038
+- **peça 4/5** — titan-icy-clouds-organic-chemistry-limits · nota 6.4 · check verde na tentativa 2 · commit publish: 52edf96
+- **peça 5/5** — face-on-mars-resolution-shadow-illusion · nota 6.4 · check verde na tentativa 1 · commit publish: 7459c8c
