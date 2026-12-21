@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
+  "currentCoverId": "mars-odyssey-relay-margin-retirement",
   "changes": [
     {
       "at": "2026-12-09T01:34:46.706Z",
@@ -144,6 +144,14 @@
       "id": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
       "tipo": "rotacionada",
       "era": "small-near-earth-asteroids-fast-spin-limit"
+    },
+    {
+      "at": "2026-12-21T17:06:41.193Z",
+      "dia": "2026-12-21",
+      "rodada": "2026-12-21T12:23",
+      "id": "mars-odyssey-relay-margin-retirement",
+      "tipo": "rotacionada",
+      "era": "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst"
     }
   ],
   "capaVistas": [

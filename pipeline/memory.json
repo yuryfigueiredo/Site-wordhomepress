@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:29:26.012Z",
+  "updated": "2026-12-21T17:06:42.670Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1147,14 +1147,16 @@
       "outcome": "publicada",
       "at": "2026-12-21T03:29:26.012Z",
       "id": "spotted-lanternfly-fluid-control-limits"
+    },
+    "https://phys.org/news/2026-12-revolution-exoplanet-imaging.html": {
+      "slug": "a-revolution-in-exoplanet-direct-imaging",
+      "topic": "A revolution in exoplanet direct imaging",
+      "outcome": "publicada",
+      "at": "2026-12-21T17:06:42.670Z",
+      "id": "exoplanet-direct-imaging-contrast-wall"
     }
   },
   "publishes": [
-    {
-      "id": "redesigned-insertion-enzymes-make-target-choice-the-product",
-      "at": "2026-11-27T09:29:19.649Z",
-      "score": 6.3
-    },
     {
       "id": "the-model-code-decides-what-a-headphone-discount-means",
       "at": "2026-11-27T13:29:28.090Z",
@@ -1452,6 +1454,12 @@
     {
       "id": "spotted-lanternfly-fluid-control-limits",
       "at": "2026-12-21T03:29:26.012Z",
+      "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "exoplanet-direct-imaging-contrast-wall",
+      "at": "2026-12-21T17:06:42.670Z",
       "score": 6.4,
       "forcada": true
     }

@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "exoplanet-direct-imaging-contrast-wall"
+        }
+      ],
+      "destination": "/a-exoplanet-direct-imaging-contrast-wall.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "spotted-lanternfly-fluid-control-limits"
         }
       ],

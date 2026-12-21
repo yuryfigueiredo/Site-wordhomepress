@@ -8,6 +8,14 @@
     <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Direct Exoplanet Imaging Still Hits the Starlight Contrast Wall</title>
+      <link>https://www.homeworldpress.com/article.html?id=exoplanet-direct-imaging-contrast-wall</link>
+      <description>A December 21 Phys.org report on direct imaging highlights the real leap in suppressing glare alongside the steep gap to Earth-like worlds.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=exoplanet-direct-imaging-contrast-wall</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Spotted Lanternfly Fluid Mechanics Suggest Targeted Controls Beyond Broad Sprays</title>
       <link>https://www.homeworldpress.com/article.html?id=spotted-lanternfly-fluid-control-limits</link>
       <description>A December 20 Phys.org report on insect excretion physics points toward selective pest management while field trials remain unproven.</description>
@@ -78,14 +86,6 @@
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=small-near-earth-asteroids-fast-spin-limit</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Roman's Wide Census Tests Why Little Red Dots Vanish</title>
-      <link>https://www.homeworldpress.com/article.html?id=nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst</link>
-      <description>JWST's narrow deep fields miss the rare survivors. Roman's area can count the population at cosmic noon and catch the quasar transition.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
