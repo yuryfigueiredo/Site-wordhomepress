@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-21T03:28:15.990Z",
+  "updated": "2026-12-21T03:29:26.009Z",
   "runs": {
     "analyst": {
-      "id": "film-crew-experience-box-office-limits",
+      "id": "spotted-lanternfly-fluid-control-limits",
       "date": "2026-12-21",
-      "opening_move": "scene",
-      "ending_move": "admitted_limit",
-      "title_pattern": "experienced film crews cut",
+      "opening_move": "object",
+      "ending_move": "verification",
+      "title_pattern": "spotted lanternfly fluid mechanics",
       "humor_lines": 0
     },
     "lab": {

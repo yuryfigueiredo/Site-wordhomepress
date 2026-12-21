@@ -8,6 +8,14 @@
     <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Spotted Lanternfly Fluid Mechanics Suggest Targeted Controls Beyond Broad Sprays</title>
+      <link>https://www.homeworldpress.com/article.html?id=spotted-lanternfly-fluid-control-limits</link>
+      <description>A December 20 Phys.org report on insect excretion physics points toward selective pest management while field trials remain unproven.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=spotted-lanternfly-fluid-control-limits</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Experienced Film Crews Cut Production Friction Better Than They Predict Hits</title>
       <link>https://www.homeworldpress.com/article.html?id=film-crew-experience-box-office-limits</link>
       <description>A December 20 Phys.org Q&amp;A headline puts fresh spotlight on what veteran behind-the-scenes teams can and cannot control at the ticket window.</description>
@@ -78,14 +86,6 @@
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mars Odyssey's Retirement Exposes the Relay Fleet Beneath It</title>
-      <link>https://www.homeworldpress.com/article.html?id=mars-odyssey-relay-margin-retirement</link>
-      <description>A record-setting orbiter stops servicing the surface, and every rover schedule quietly inherits the missing relay margin.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=mars-odyssey-relay-margin-retirement</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

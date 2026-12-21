@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "spotted-lanternfly-fluid-control-limits"
+        }
+      ],
+      "destination": "/a-spotted-lanternfly-fluid-control-limits.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "film-crew-experience-box-office-limits"
         }
       ],

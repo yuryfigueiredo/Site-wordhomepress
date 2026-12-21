@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:28:15.994Z",
+  "updated": "2026-12-21T03:29:26.012Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1140,14 +1140,16 @@
       "outcome": "publicada",
       "at": "2026-12-21T03:28:15.994Z",
       "id": "film-crew-experience-box-office-limits"
+    },
+    "https://phys.org/news/2026-12-lanternflies-pee-ways-invasive-insects.html": {
+      "slug": "studying-spotted-lanternflies-pee-could-help-researchers-devise-",
+      "topic": "Studying spotted lanternflies' pee could help researchers devise ways to control these invasive insects",
+      "outcome": "publicada",
+      "at": "2026-12-21T03:29:26.012Z",
+      "id": "spotted-lanternfly-fluid-control-limits"
     }
   },
   "publishes": [
-    {
-      "id": "black-friday-card-percentages-describe-one-button",
-      "at": "2026-11-26T23:32:46.901Z",
-      "score": 7.5
-    },
     {
       "id": "redesigned-insertion-enzymes-make-target-choice-the-product",
       "at": "2026-11-27T09:29:19.649Z",
@@ -1444,6 +1446,12 @@
     {
       "id": "film-crew-experience-box-office-limits",
       "at": "2026-12-21T03:28:15.994Z",
+      "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "spotted-lanternfly-fluid-control-limits",
+      "at": "2026-12-21T03:29:26.012Z",
       "score": 6.4,
       "forcada": true
     }
