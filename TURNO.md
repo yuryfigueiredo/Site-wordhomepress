@@ -41,3 +41,11 @@
 - **coleta** — fila: 26 pautas acumuladas (11/12 feeds ok)
 - **manutenção** — errors 0 | warnings 27
 - **peça** — roman-telescope-first-images-calibration-test · nota 6.4 · check verde na tentativa 1 · commit publish: be5121a
+
+# Turno manual — 2026-12-21 00:28 BRT (lote +3; peças 2 e 3 com --force-cadence autorizado pelo dono)
+
+- **coleta** — fila: 12 pautas acumuladas (11/12 feeds ok)
+- **manutenção** — errors 0 | warnings 27
+- **peça 1/3** — gaia-exoplanet-candidates-astrometry-filter · nota 6.4 · check verde na tentativa 1 · commit publish: d9ce964
+- **peça 2/3** — film-crew-experience-box-office-limits · nota 6.4 · check verde na tentativa 1 · commit publish: 90cce3f (--force-cadence)
+- **peça 3/3** — spotted-lanternfly-fluid-control-limits · nota 6.4 · check verde na tentativa 2 · commit publish: 5d670d1 (--force-cadence)
