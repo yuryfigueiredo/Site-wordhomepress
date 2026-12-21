@@ -8,6 +8,14 @@
     <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Salt Inside Deep Ice Shelves Changes How Fast Glaciers Actually Flow</title>
+      <link>https://www.homeworldpress.com/article.html?id=salty-ice-shelf-creep-models</link>
+      <description>A December 21 Phys.org report on salty ice-shelf layers underscores why micro-scale brine physics alters sea-level modeling.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=salty-ice-shelf-creep-models</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Lunar Gravity Sleep Studies Need Stronger Controls Than Monthly Patterns</title>
       <link>https://www.homeworldpress.com/article.html?id=lunar-gravity-human-sleep-signal-check</link>
       <description>A December 16 Space.com headline linking lunar gravity to human sleep revives a long debate between correlation, light exposure, and physical plausibility.</description>
@@ -77,14 +85,6 @@
       <description>A Space.com report on the first stellar generation puts fresh focus on how observers separate pristine gas from ordinary young galaxies.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=jwst-first-stars-spectrum-threshold</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NASA's Terra Satellite Shows Why Long Climate Records Outlive Single Missions</title>
-      <link>https://www.homeworldpress.com/article.html?id=nasa-terra-climate-record-continuity-risk</link>
-      <description>An anniversary note on Terra's 1999 launch highlights the fragility of multi-decade Earth observation baselines.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=nasa-terra-climate-record-continuity-risk</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

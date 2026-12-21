@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "salty-ice-shelf-creep-models"
+        }
+      ],
+      "destination": "/a-salty-ice-shelf-creep-models.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "lunar-gravity-human-sleep-signal-check"
         }
       ],
