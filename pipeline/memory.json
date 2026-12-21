@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:06:42.670Z",
+  "updated": "2026-12-21T17:07:48.171Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1154,14 +1154,21 @@
       "outcome": "publicada",
       "at": "2026-12-21T17:06:42.670Z",
       "id": "exoplanet-direct-imaging-contrast-wall"
+    },
+    "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests": {
+      "slug": "good-night-moon-lunar-gravity-affects-human-sleep-patterns-study",
+      "topic": "Good night, moon: Lunar gravity affects human sleep patterns, study suggests",
+      "outcome": "publicada",
+      "at": "2026-12-21T17:07:48.171Z",
+      "id": "lunar-gravity-human-sleep-signal-check"
+    },
+    "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study": {
+      "outcome": "publicada",
+      "at": "2026-12-21T17:07:48.171Z",
+      "id": "lunar-gravity-human-sleep-signal-check"
     }
   },
   "publishes": [
-    {
-      "id": "the-model-code-decides-what-a-headphone-discount-means",
-      "at": "2026-11-27T13:29:28.090Z",
-      "score": 6.8
-    },
     {
       "id": "a-galaxy-statistic-asks-the-ocean-where-its-water-connects",
       "at": "2026-11-27T17:30:50.188Z",
@@ -1460,6 +1467,12 @@
     {
       "id": "exoplanet-direct-imaging-contrast-wall",
       "at": "2026-12-21T17:06:42.670Z",
+      "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "lunar-gravity-human-sleep-signal-check",
+      "at": "2026-12-21T17:07:48.171Z",
       "score": 6.4,
       "forcada": true
     }

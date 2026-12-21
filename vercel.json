@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "lunar-gravity-human-sleep-signal-check"
+        }
+      ],
+      "destination": "/a-lunar-gravity-human-sleep-signal-check.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "exoplanet-direct-imaging-contrast-wall"
         }
       ],

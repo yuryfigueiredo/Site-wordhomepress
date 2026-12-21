@@ -8,6 +8,14 @@
     <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Lunar Gravity Sleep Studies Need Stronger Controls Than Monthly Patterns</title>
+      <link>https://www.homeworldpress.com/article.html?id=lunar-gravity-human-sleep-signal-check</link>
+      <description>A December 16 Space.com headline linking lunar gravity to human sleep revives a long debate between correlation, light exposure, and physical plausibility.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=lunar-gravity-human-sleep-signal-check</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Direct Exoplanet Imaging Still Hits the Starlight Contrast Wall</title>
       <link>https://www.homeworldpress.com/article.html?id=exoplanet-direct-imaging-contrast-wall</link>
       <description>A December 21 Phys.org report on direct imaging highlights the real leap in suppressing glare alongside the steep gap to Earth-like worlds.</description>
@@ -77,14 +85,6 @@
       <description>An anniversary note on Terra's 1999 launch highlights the fragility of multi-decade Earth observation baselines.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=nasa-terra-climate-record-continuity-risk</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fast-Spinning Asteroids Force Planetary Defense Models to Drop Rubble Assumptions</title>
-      <link>https://www.homeworldpress.com/article.html?id=small-near-earth-asteroids-fast-spin-limit</link>
-      <description>A secondary Phys.org report on rapid rotation puts fresh pressure on loose-pile impact simulations and spacecraft anchoring plans.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=small-near-earth-asteroids-fast-spin-limit</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

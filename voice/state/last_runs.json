@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-21T17:06:42.667Z",
+  "updated": "2026-12-21T17:07:48.168Z",
   "runs": {
     "analyst": {
-      "id": "exoplanet-direct-imaging-contrast-wall",
+      "id": "lunar-gravity-human-sleep-signal-check",
       "date": "2026-12-21",
-      "opening_move": "dry_contrast",
-      "ending_move": "flat_statement",
-      "title_pattern": "direct exoplanet imaging still",
+      "opening_move": "correction",
+      "ending_move": "small_observation",
+      "title_pattern": "lunar gravity sleep studies",
       "humor_lines": 0
     },
     "lab": {
