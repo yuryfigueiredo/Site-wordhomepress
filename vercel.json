@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "titan-icy-clouds-organic-chemistry-limits"
+        }
+      ],
+      "destination": "/a-titan-icy-clouds-organic-chemistry-limits.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "salty-ice-shelf-creep-models"
         }
       ],
