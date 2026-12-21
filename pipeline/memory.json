@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:09:37.685Z",
+  "updated": "2026-12-21T17:10:25.058Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1180,14 +1180,16 @@
       "outcome": "publicada",
       "at": "2026-12-21T17:09:37.684Z",
       "id": "titan-icy-clouds-organic-chemistry-limits"
+    },
+    "https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars": {
+      "slug": "whats-the-real-story-behind-the-infamous-face-on-mars",
+      "topic": "What's the real story behind the infamous 'Face on Mars'?",
+      "outcome": "publicada",
+      "at": "2026-12-21T17:10:25.058Z",
+      "id": "face-on-mars-resolution-shadow-illusion"
     }
   },
   "publishes": [
-    {
-      "id": "moon-salad-trials-measure-the-chamber-not-the-crop",
-      "at": "2026-11-28T01:27:54.139Z",
-      "score": 6.8
-    },
     {
       "id": "broken-heat-records-test-the-archive",
       "at": "2026-11-28T05:28:00.167Z",
@@ -1489,6 +1491,12 @@
     {
       "id": "titan-icy-clouds-organic-chemistry-limits",
       "at": "2026-12-21T17:09:37.684Z",
+      "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "face-on-mars-resolution-shadow-illusion",
+      "at": "2026-12-21T17:10:25.058Z",
       "score": 6.4,
       "forcada": true
     }

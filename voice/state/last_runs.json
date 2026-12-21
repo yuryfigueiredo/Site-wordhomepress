@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-21T17:09:37.681Z",
+  "updated": "2026-12-21T17:10:25.055Z",
   "runs": {
     "analyst": {
-      "id": "titan-icy-clouds-organic-chemistry-limits",
+      "id": "face-on-mars-resolution-shadow-illusion",
       "date": "2026-12-21",
-      "opening_move": "dated_fact",
-      "ending_move": "verification",
-      "title_pattern": "titan's icy clouds expand",
+      "opening_move": "scene",
+      "ending_move": "admitted_limit",
+      "title_pattern": "mars face myth shows",
       "humor_lines": 0
     },
     "lab": {
