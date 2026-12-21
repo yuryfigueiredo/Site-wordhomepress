@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:27:04.044Z",
+  "updated": "2026-12-21T03:28:15.994Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1133,14 +1133,16 @@
       "outcome": "publicada",
       "at": "2026-12-21T03:27:04.043Z",
       "id": "gaia-exoplanet-candidates-astrometry-filter"
+    },
+    "https://phys.org/news/2026-12-qa-crew-affect-office-success.html": {
+      "slug": "q-a-how-does-a-film-crews-experience-affect-box-office-success-o",
+      "topic": "Q&A: How does a film crew's experience affect box office success—or failure?",
+      "outcome": "publicada",
+      "at": "2026-12-21T03:28:15.994Z",
+      "id": "film-crew-experience-box-office-limits"
     }
   },
   "publishes": [
-    {
-      "id": "carbon-nanotubes-give-rival-electron-models-a-common-test",
-      "at": "2026-11-26T13:28:02.861Z",
-      "score": 6.8
-    },
     {
       "id": "black-friday-card-percentages-describe-one-button",
       "at": "2026-11-26T23:32:46.901Z",
@@ -1438,6 +1440,12 @@
       "id": "gaia-exoplanet-candidates-astrometry-filter",
       "at": "2026-12-21T03:27:04.043Z",
       "score": 6.4
+    },
+    {
+      "id": "film-crew-experience-box-office-limits",
+      "at": "2026-12-21T03:28:15.994Z",
+      "score": 6.4,
+      "forcada": true
     }
   ]
 }

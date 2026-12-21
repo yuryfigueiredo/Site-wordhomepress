@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-21T03:27:04.039Z",
+  "updated": "2026-12-21T03:28:15.990Z",
   "runs": {
     "analyst": {
-      "id": "gaia-exoplanet-candidates-astrometry-filter",
+      "id": "film-crew-experience-box-office-limits",
       "date": "2026-12-21",
-      "opening_move": "dry_contrast",
-      "ending_move": "flat_statement",
-      "title_pattern": "gaia's exoplanet data drop",
+      "opening_move": "scene",
+      "ending_move": "admitted_limit",
+      "title_pattern": "experienced film crews cut",
       "humor_lines": 0
     },
     "lab": {

@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "film-crew-experience-box-office-limits"
+        }
+      ],
+      "destination": "/a-film-crew-experience-box-office-limits.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "gaia-exoplanet-candidates-astrometry-filter"
         }
       ],
