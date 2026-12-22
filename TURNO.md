@@ -59,3 +59,13 @@
 - **peça 3/5** — salty-ice-shelf-creep-models · nota 6.4 · check verde na tentativa 1 · commit publish: 0fe5038
 - **peça 4/5** — titan-icy-clouds-organic-chemistry-limits · nota 6.4 · check verde na tentativa 2 · commit publish: 52edf96
 - **peça 5/5** — face-on-mars-resolution-shadow-illusion · nota 6.4 · check verde na tentativa 1 · commit publish: 7459c8c
+
+# Turno manual — 2026-12-22 01:28 BRT (lote +5; peças 2–5 com --force-cadence autorizado pelo dono)
+
+- **coleta** — fila: 25 pautas acumuladas (10/12 feeds ok)
+- **manutenção** — errors 0 | warnings 28
+- **peça 1/5** — nasa-odyssey-final-mars-crater-frames · nota 6.4 · check verde na tentativa 1 · commit publish: 1eb6474
+- **peça 2/5** — dungeon-crawler-carl-movie-series-split · nota 6.4 · check verde na tentativa 2 · commit publish: 20635cd (--force-cadence)
+- **peça 3/5** — linux-7-4-amd-hdmi-2-1-open-driver · nota 6.4 · check verde na tentativa 1 · commit publish: 216bdba (--force-cadence)
+- **peça 4/5** — nasa-solar-storm-30-minute-forecast-test · nota 6.4 · check verde na tentativa 2 · commit publish: 9ca9a38 (--force-cadence)
+- **peça 5/5** — commercial-lunar-landings-command-authority · nota 6.4 · check verde na tentativa 1 · commit publish: 1ce2315 (--force-cadence)
