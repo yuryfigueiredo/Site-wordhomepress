@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:25:21.757Z",
+  "updated": "2026-12-22T04:26:29.182Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1210,14 +1210,14 @@
       "outcome": "publicada",
       "at": "2026-12-22T04:25:21.757Z",
       "id": "linux-7-4-amd-hdmi-2-1-open-driver"
+    },
+    "https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html": {
+      "outcome": "publicada",
+      "at": "2026-12-22T04:26:29.182Z",
+      "id": "nasa-solar-storm-30-minute-forecast-test"
     }
   },
   "publishes": [
-    {
-      "id": "moon-aerogel-answers-a-cost-question-before-a-conductivity-one",
-      "at": "2026-11-28T16:34:22.452Z",
-      "score": 8.5
-    },
     {
       "id": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion",
       "at": "2026-11-29T01:27:39.093Z",
@@ -1522,6 +1522,12 @@
     {
       "id": "linux-7-4-amd-hdmi-2-1-open-driver",
       "at": "2026-12-22T04:25:21.757Z",
+      "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "nasa-solar-storm-30-minute-forecast-test",
+      "at": "2026-12-22T04:26:29.182Z",
       "score": 6.4,
       "forcada": true
     }

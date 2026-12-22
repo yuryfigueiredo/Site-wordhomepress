@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:25:19.881Z",
+  "updated": "2026-12-22T04:26:26.997Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -5613,6 +5613,44 @@
           "pts": 1,
           "max": 1,
           "why": "Argues that Linux 7.4 AMD HDMI 2.1 support marks a major open-driver milestone while kernel rollout and GPU limits still matter."
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-22"
+    },
+    "nasa-solar-storm-30-minute-forecast-test": {
+      "score": 6.4,
+      "note": "6.4/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.5,
+          "max": 1.5,
+          "why": "fonte mais recente há 1 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 21% com nasa-odyssey-final-mars-crater-frames"
+        },
+        "craft": {
+          "pts": 1.6,
+          "max": 2,
+          "why": "ritmo e léxico medidos (80%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Argues that a single 30-minute solar storm arrival forecast proves multi-angle geometry works, while multi-storm accuracy remains unproven."
         }
       },
       "source": "auto",
