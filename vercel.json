@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "linux-7-4-amd-hdmi-2-1-open-driver"
+        }
+      ],
+      "destination": "/a-linux-7-4-amd-hdmi-2-1-open-driver.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "dungeon-crawler-carl-movie-series-split"
         }
       ],
