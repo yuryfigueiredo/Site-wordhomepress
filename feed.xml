@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NASA Odyssey's Final Crater Frames Close a Decades-Long Orbital Watch</title>
+      <link>https://www.homeworldpress.com/article.html?id=nasa-odyssey-final-mars-crater-frames</link>
+      <description>A December 21 Phys.org report on Odyssey's closing Martian frames marks the end of an irreplaceable long-term baseline.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=nasa-odyssey-final-mars-crater-frames</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Mars Face Myth Shows How Low Resolution and Shadow Manufacture Monuments</title>
       <link>https://www.homeworldpress.com/article.html?id=face-on-mars-resolution-shadow-illusion</link>
@@ -78,14 +86,6 @@
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=roman-telescope-first-images-calibration-test</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Optical Cavities Use Vacuum Fluctuations to Test Materials Without Lasers</title>
-      <link>https://www.homeworldpress.com/article.html?id=fluctuation-engineering-dark-cavity-limits</link>
-      <description>A Phys.org explainer headline highlights the promise of reshaping matter in the dark alongside the steep gap between lab cavities and usable devices.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=fluctuation-engineering-dark-cavity-limits</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

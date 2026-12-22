@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:10:25.058Z",
+  "updated": "2026-12-22T04:23:07.646Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1187,14 +1187,16 @@
       "outcome": "publicada",
       "at": "2026-12-21T17:10:25.058Z",
       "id": "face-on-mars-resolution-shadow-illusion"
+    },
+    "https://phys.org/news/2026-12-nasa-odyssey-images-mars-cratered.html": {
+      "slug": "nasa-odysseys-final-images-of-mars-show-cratered-landscape",
+      "topic": "NASA Odyssey's final images of Mars show cratered landscape",
+      "outcome": "publicada",
+      "at": "2026-12-22T04:23:07.646Z",
+      "id": "nasa-odyssey-final-mars-crater-frames"
     }
   },
   "publishes": [
-    {
-      "id": "broken-heat-records-test-the-archive",
-      "at": "2026-11-28T05:28:00.167Z",
-      "score": 6.8
-    },
     {
       "id": "smart-telescope-discount-forces-a-skipped-comparison",
       "at": "2026-11-28T09:29:45.603Z",
@@ -1499,6 +1501,11 @@
       "at": "2026-12-21T17:10:25.058Z",
       "score": 6.4,
       "forcada": true
+    },
+    {
+      "id": "nasa-odyssey-final-mars-crater-frames",
+      "at": "2026-12-22T04:23:07.646Z",
+      "score": 6.4
     }
   ]
 }
