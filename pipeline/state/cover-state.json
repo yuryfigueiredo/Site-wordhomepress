@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "webb-exomoon-claim-transit-timing-test",
+  "currentCoverId": "europa-clipper-earth-images-cruise-calibration",
   "changes": [
     {
       "at": "2026-12-09T01:34:46.706Z",
@@ -160,6 +160,14 @@
       "id": "webb-exomoon-claim-transit-timing-test",
       "tipo": "rotacionada",
       "era": "mars-odyssey-relay-margin-retirement"
+    },
+    {
+      "at": "2026-12-22T22:04:48.539Z",
+      "dia": "2026-12-22",
+      "rodada": "2026-12-22T12:23",
+      "id": "europa-clipper-earth-images-cruise-calibration",
+      "tipo": "rotacionada",
+      "era": "webb-exomoon-claim-transit-timing-test"
     }
   ],
   "capaVistas": [

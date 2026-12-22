@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-22T04:27:26.099Z",
+  "updated": "2026-12-22T22:04:50.184Z",
   "runs": {
     "analyst": {
-      "id": "commercial-lunar-landings-command-authority",
+      "id": "legend-of-zelda-live-action-trailer-test",
       "date": "2026-12-22",
-      "opening_move": "document",
-      "ending_move": "consequence",
-      "title_pattern": "commercial lunar landings test",
+      "opening_move": "scene",
+      "ending_move": "flat_statement",
+      "title_pattern": "first legend of zelda",
       "humor_lines": 0
     },
     "lab": {

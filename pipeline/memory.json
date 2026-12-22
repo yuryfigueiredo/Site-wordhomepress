@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:27:26.104Z",
+  "updated": "2026-12-22T22:04:50.187Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1220,14 +1220,14 @@
       "outcome": "publicada",
       "at": "2026-12-22T04:27:26.104Z",
       "id": "commercial-lunar-landings-command-authority"
+    },
+    "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer": {
+      "outcome": "publicada",
+      "at": "2026-12-22T22:04:50.187Z",
+      "id": "legend-of-zelda-live-action-trailer-test"
     }
   },
   "publishes": [
-    {
-      "id": "a-smart-telescope-deal-list-reports-how-few-were-tested",
-      "at": "2026-11-29T05:27:03.632Z",
-      "score": 6.8
-    },
     {
       "id": "birdbuddy-feeders-held-their-black-friday-price",
       "at": "2026-11-29T09:29:38.917Z",
@@ -1534,6 +1534,12 @@
     {
       "id": "commercial-lunar-landings-command-authority",
       "at": "2026-12-22T04:27:26.104Z",
+      "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "legend-of-zelda-live-action-trailer-test",
+      "at": "2026-12-22T22:04:50.187Z",
       "score": 6.4,
       "forcada": true
     }

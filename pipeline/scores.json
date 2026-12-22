@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:27:23.722Z",
+  "updated": "2026-12-22T22:04:48.393Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -5689,6 +5689,44 @@
           "pts": 1,
           "max": 1,
           "why": "Argues that commercial lunar partnerships require unambiguous NASA abort authority and unfiltered safety telemetry."
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-22"
+    },
+    "legend-of-zelda-live-action-trailer-test": {
+      "score": 6.4,
+      "note": "6.4/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.5,
+          "max": 1.5,
+          "why": "fonte mais recente há 1 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 18% com gaia-exoplanet-candidates-astrometry-filter"
+        },
+        "craft": {
+          "pts": 1.6,
+          "max": 2,
+          "why": "ritmo e léxico medidos (80%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Argues that adapting Zelda to live action tests tonal restraint and silence far more than special-effects scale."
         }
       },
       "source": "auto",
