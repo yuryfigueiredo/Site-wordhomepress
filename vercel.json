@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "dungeon-crawler-carl-movie-series-split"
+        }
+      ],
+      "destination": "/a-dungeon-crawler-carl-movie-series-split.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "nasa-odyssey-final-mars-crater-frames"
         }
       ],

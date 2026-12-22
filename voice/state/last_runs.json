@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-22T04:23:07.643Z",
+  "updated": "2026-12-22T04:24:38.478Z",
   "runs": {
     "analyst": {
-      "id": "nasa-odyssey-final-mars-crater-frames",
+      "id": "dungeon-crawler-carl-movie-series-split",
       "date": "2026-12-22",
-      "opening_move": "object",
-      "ending_move": "flat_statement",
-      "title_pattern": "nasa odyssey's final crater",
+      "opening_move": "dry_contrast",
+      "ending_move": "admitted_limit",
+      "title_pattern": "parallel dungeon crawler carl",
       "humor_lines": 0
     },
     "lab": {

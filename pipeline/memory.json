@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:23:07.646Z",
+  "updated": "2026-12-22T04:24:38.482Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1194,14 +1194,20 @@
       "outcome": "publicada",
       "at": "2026-12-22T04:23:07.646Z",
       "id": "nasa-odyssey-final-mars-crater-frames"
+    },
+    "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended": {
+      "slug": "the-final-images-from-nasas-mars-odyssey-orbiter-include-the-cra",
+      "topic": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "outcome": "em_andamento",
+      "at": "2026-12-22T04:23:22.715Z"
+    },
+    "https://reactormag.com/taika-waititi-direct-dungeon-crawler-carl-movie": {
+      "outcome": "publicada",
+      "at": "2026-12-22T04:24:38.481Z",
+      "id": "dungeon-crawler-carl-movie-series-split"
     }
   },
   "publishes": [
-    {
-      "id": "smart-telescope-discount-forces-a-skipped-comparison",
-      "at": "2026-11-28T09:29:45.603Z",
-      "score": 7.3
-    },
     {
       "id": "late-apple-deals-report-channel-trouble-before-savings",
       "at": "2026-11-28T13:30:04.337Z",
@@ -1506,6 +1512,12 @@
       "id": "nasa-odyssey-final-mars-crater-frames",
       "at": "2026-12-22T04:23:07.646Z",
       "score": 6.4
+    },
+    {
+      "id": "dungeon-crawler-carl-movie-series-split",
+      "at": "2026-12-22T04:24:38.481Z",
+      "score": 6.4,
+      "forcada": true
     }
   ]
 }
