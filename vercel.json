@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "iss-crew-dragon-relocation-starliner-port"
+        }
+      ],
+      "destination": "/a-iss-crew-dragon-relocation-starliner-port.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "nasa-skyfall-mars-helicopter-wind-tunnel"
         }
       ],

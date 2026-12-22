@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-22T22:05:34.712Z",
+  "updated": "2026-12-22T22:06:59.409Z",
   "runs": {
     "analyst": {
-      "id": "nasa-skyfall-mars-helicopter-wind-tunnel",
+      "id": "iss-crew-dragon-relocation-starliner-port",
       "date": "2026-12-22",
-      "opening_move": "object",
-      "ending_move": "verification",
-      "title_pattern": "nasa skyfall wind-tunnel tests",
+      "opening_move": "dated_fact",
+      "ending_move": "consequence",
+      "title_pattern": "crew dragon port swap",
       "humor_lines": 0
     },
     "lab": {

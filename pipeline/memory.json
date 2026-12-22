@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:05:34.716Z",
+  "updated": "2026-12-22T22:06:59.412Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1230,14 +1230,14 @@
       "outcome": "publicada",
       "at": "2026-12-22T22:05:34.716Z",
       "id": "nasa-skyfall-mars-helicopter-wind-tunnel"
+    },
+    "https://www.space.com/space-exploration/international-space-station/astronauts-move-spacex-crew-dragon-capsule-at-iss-to-make-room-for-boeings-starliner-video": {
+      "outcome": "publicada",
+      "at": "2026-12-22T22:06:59.412Z",
+      "id": "iss-crew-dragon-relocation-starliner-port"
     }
   },
   "publishes": [
-    {
-      "id": "james-webb-nearly-pristine-galaxy-rests-on-an-absence",
-      "at": "2026-11-29T13:34:51.890Z",
-      "score": 6.8
-    },
     {
       "id": "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu",
       "at": "2026-11-29T23:31:37.816Z",
@@ -1546,6 +1546,12 @@
     {
       "id": "nasa-skyfall-mars-helicopter-wind-tunnel",
       "at": "2026-12-22T22:05:34.716Z",
+      "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "iss-crew-dragon-relocation-starliner-port",
+      "at": "2026-12-22T22:06:59.412Z",
       "score": 6.4,
       "forcada": true
     }

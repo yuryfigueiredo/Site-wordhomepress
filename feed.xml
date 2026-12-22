@@ -8,6 +8,14 @@
     <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Crew Dragon Port Swap Shows How Tightly ISS Docking Traffic Runs</title>
+      <link>https://www.homeworldpress.com/article.html?id=iss-crew-dragon-relocation-starliner-port</link>
+      <description>A December 21 port relocation by SpaceX's Crew-13 astronauts highlights how crowded station docks shape commercial crew schedules.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=iss-crew-dragon-relocation-starliner-port</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>NASA SkyFall Wind-Tunnel Tests Challenge Midair Mars Helicopter Deployment</title>
       <link>https://www.homeworldpress.com/article.html?id=nasa-skyfall-mars-helicopter-wind-tunnel</link>
       <description>A December 22 Space.com report on wind-tunnel tests for three SkyFall Mars helicopters separates ground validation from thin-air release risk.</description>
@@ -77,14 +85,6 @@
       <description>A December 21 Phys.org report on icy cloud chemistry frames Titan's haze as an active chemical factory while keeping habitability claims disciplined.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=titan-icy-clouds-organic-chemistry-limits</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Salt Inside Deep Ice Shelves Changes How Fast Glaciers Actually Flow</title>
-      <link>https://www.homeworldpress.com/article.html?id=salty-ice-shelf-creep-models</link>
-      <description>A December 21 Phys.org report on salty ice-shelf layers underscores why micro-scale brine physics alters sea-level modeling.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=salty-ice-shelf-creep-models</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
