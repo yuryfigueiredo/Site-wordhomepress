@@ -8,6 +8,14 @@
     <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Shark Immune Genes Expand Conservation Monitoring Beyond Simple Head Counts</title>
+      <link>https://www.homeworldpress.com/article.html?id=shark-immune-genes-conservation-tools</link>
+      <description>A December 22 Phys.org report on shark immune-gene diversity highlights why genetic resilience matters alongside raw population surveys.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=shark-immune-genes-conservation-tools</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Crew Dragon Port Swap Shows How Tightly ISS Docking Traffic Runs</title>
       <link>https://www.homeworldpress.com/article.html?id=iss-crew-dragon-relocation-starliner-port</link>
       <description>A December 21 port relocation by SpaceX's Crew-13 astronauts highlights how crowded station docks shape commercial crew schedules.</description>
@@ -77,14 +85,6 @@
       <description>A December 21 Space.com revisit of the Face on Mars explains why human pattern recognition outpaces grainy orbital imagery.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=face-on-mars-resolution-shadow-illusion</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Titan's Icy Clouds Expand Where Prebiotic Chemistry Could Actually Begin</title>
-      <link>https://www.homeworldpress.com/article.html?id=titan-icy-clouds-organic-chemistry-limits</link>
-      <description>A December 21 Phys.org report on icy cloud chemistry frames Titan's haze as an active chemical factory while keeping habitability claims disciplined.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=titan-icy-clouds-organic-chemistry-limits</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

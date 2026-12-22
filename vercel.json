@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "shark-immune-genes-conservation-tools"
+        }
+      ],
+      "destination": "/a-shark-immune-genes-conservation-tools.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "iss-crew-dragon-relocation-starliner-port"
         }
       ],

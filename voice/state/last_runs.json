@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-22T22:06:59.409Z",
+  "updated": "2026-12-22T22:07:59.835Z",
   "runs": {
     "analyst": {
-      "id": "iss-crew-dragon-relocation-starliner-port",
+      "id": "shark-immune-genes-conservation-tools",
       "date": "2026-12-22",
-      "opening_move": "dated_fact",
-      "ending_move": "consequence",
-      "title_pattern": "crew dragon port swap",
+      "opening_move": "dry_contrast",
+      "ending_move": "admitted_limit",
+      "title_pattern": "shark immune genes expand",
       "humor_lines": 0
     },
     "lab": {

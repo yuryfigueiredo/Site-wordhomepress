@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:06:59.412Z",
+  "updated": "2026-12-22T22:07:59.838Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1235,14 +1235,14 @@
       "outcome": "publicada",
       "at": "2026-12-22T22:06:59.412Z",
       "id": "iss-crew-dragon-relocation-starliner-port"
+    },
+    "https://phys.org/news/2026-12-shark-immune-genes-tools.html": {
+      "outcome": "publicada",
+      "at": "2026-12-22T22:07:59.838Z",
+      "id": "shark-immune-genes-conservation-tools"
     }
   },
   "publishes": [
-    {
-      "id": "these-early-cyber-monday-gaming-laptop-deals-offer-the-most-gpu",
-      "at": "2026-11-29T23:31:37.816Z",
-      "score": 7.3
-    },
     {
       "id": "cleaner-mars-north-pole-ice-raises-the-bar-for-polar-layers",
       "at": "2026-11-30T05:28:37.376Z",
@@ -1552,6 +1552,12 @@
     {
       "id": "iss-crew-dragon-relocation-starliner-port",
       "at": "2026-12-22T22:06:59.412Z",
+      "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "shark-immune-genes-conservation-tools",
+      "at": "2026-12-22T22:07:59.838Z",
       "score": 6.4,
       "forcada": true
     }
