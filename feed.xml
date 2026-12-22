@@ -8,6 +8,14 @@
     <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Snow Crystals Reveal How Hidden Internal Layers Shape Outer Symmetry</title>
+      <link>https://www.homeworldpress.com/article.html?id=snow-crystals-hidden-internal-patterns</link>
+      <description>A December 22 Phys.org summary of a Communications Engineering study points beneath smooth ice faces to explain branching snowflake geometry.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=snow-crystals-hidden-internal-patterns</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Shark Immune Genes Expand Conservation Monitoring Beyond Simple Head Counts</title>
       <link>https://www.homeworldpress.com/article.html?id=shark-immune-genes-conservation-tools</link>
       <description>A December 22 Phys.org report on shark immune-gene diversity highlights why genetic resilience matters alongside raw population surveys.</description>
@@ -78,14 +86,6 @@
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=nasa-odyssey-final-mars-crater-frames</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mars Face Myth Shows How Low Resolution and Shadow Manufacture Monuments</title>
-      <link>https://www.homeworldpress.com/article.html?id=face-on-mars-resolution-shadow-illusion</link>
-      <description>A December 21 Space.com revisit of the Face on Mars explains why human pattern recognition outpaces grainy orbital imagery.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=face-on-mars-resolution-shadow-illusion</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

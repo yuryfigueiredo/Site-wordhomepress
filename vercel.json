@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "snow-crystals-hidden-internal-patterns"
+        }
+      ],
+      "destination": "/a-snow-crystals-hidden-internal-patterns.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "shark-immune-genes-conservation-tools"
         }
       ],

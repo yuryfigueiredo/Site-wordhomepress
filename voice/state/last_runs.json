@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-22T22:07:59.835Z",
+  "updated": "2026-12-22T22:09:03.687Z",
   "runs": {
     "analyst": {
-      "id": "shark-immune-genes-conservation-tools",
+      "id": "snow-crystals-hidden-internal-patterns",
       "date": "2026-12-22",
-      "opening_move": "dry_contrast",
-      "ending_move": "admitted_limit",
-      "title_pattern": "shark immune genes expand",
+      "opening_move": "scene",
+      "ending_move": "small_observation",
+      "title_pattern": "snow crystals reveal how",
       "humor_lines": 0
     },
     "lab": {
