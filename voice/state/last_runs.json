@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-22T22:04:50.184Z",
+  "updated": "2026-12-22T22:05:34.712Z",
   "runs": {
     "analyst": {
-      "id": "legend-of-zelda-live-action-trailer-test",
+      "id": "nasa-skyfall-mars-helicopter-wind-tunnel",
       "date": "2026-12-22",
-      "opening_move": "scene",
-      "ending_move": "flat_statement",
-      "title_pattern": "first legend of zelda",
+      "opening_move": "object",
+      "ending_move": "verification",
+      "title_pattern": "nasa skyfall wind-tunnel tests",
       "humor_lines": 0
     },
     "lab": {

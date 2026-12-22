@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:04:50.187Z",
+  "updated": "2026-12-22T22:05:34.716Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1225,14 +1225,14 @@
       "outcome": "publicada",
       "at": "2026-12-22T22:04:50.187Z",
       "id": "legend-of-zelda-live-action-trailer-test"
+    },
+    "https://www.space.com/technology/aerospace/nasa-tests-skyfall-mars-helicopters-in-wind-tunnel-ahead-of-daring-midair-deployment-video": {
+      "outcome": "publicada",
+      "at": "2026-12-22T22:05:34.716Z",
+      "id": "nasa-skyfall-mars-helicopter-wind-tunnel"
     }
   },
   "publishes": [
-    {
-      "id": "birdbuddy-feeders-held-their-black-friday-price",
-      "at": "2026-11-29T09:29:38.917Z",
-      "score": 6.3
-    },
     {
       "id": "james-webb-nearly-pristine-galaxy-rests-on-an-absence",
       "at": "2026-11-29T13:34:51.890Z",
@@ -1540,6 +1540,12 @@
     {
       "id": "legend-of-zelda-live-action-trailer-test",
       "at": "2026-12-22T22:04:50.187Z",
+      "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "nasa-skyfall-mars-helicopter-wind-tunnel",
+      "at": "2026-12-22T22:05:34.716Z",
       "score": 6.4,
       "forcada": true
     }

@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "nasa-skyfall-mars-helicopter-wind-tunnel"
+        }
+      ],
+      "destination": "/a-nasa-skyfall-mars-helicopter-wind-tunnel.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "legend-of-zelda-live-action-trailer-test"
         }
       ],
