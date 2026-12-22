@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "commercial-lunar-landings-command-authority"
+        }
+      ],
+      "destination": "/a-commercial-lunar-landings-command-authority.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "nasa-solar-storm-30-minute-forecast-test"
         }
       ],

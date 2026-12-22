@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-22T04:26:29.175Z",
+  "updated": "2026-12-22T04:27:26.099Z",
   "runs": {
     "analyst": {
-      "id": "nasa-solar-storm-30-minute-forecast-test",
+      "id": "commercial-lunar-landings-command-authority",
       "date": "2026-12-22",
-      "opening_move": "dated_fact",
-      "ending_move": "admitted_limit",
-      "title_pattern": "a thirty-minute solar storm",
+      "opening_move": "document",
+      "ending_move": "consequence",
+      "title_pattern": "commercial lunar landings test",
       "humor_lines": 0
     },
     "lab": {

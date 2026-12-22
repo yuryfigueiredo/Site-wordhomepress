@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:26:29.182Z",
+  "updated": "2026-12-22T04:27:26.104Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1215,14 +1215,14 @@
       "outcome": "publicada",
       "at": "2026-12-22T04:26:29.182Z",
       "id": "nasa-solar-storm-30-minute-forecast-test"
+    },
+    "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots": {
+      "outcome": "publicada",
+      "at": "2026-12-22T04:27:26.104Z",
+      "id": "commercial-lunar-landings-command-authority"
     }
   },
   "publishes": [
-    {
-      "id": "event-horizon-telescope-pairs-a-jets-shape-with-its-motion",
-      "at": "2026-11-29T01:27:39.093Z",
-      "score": 6.8
-    },
     {
       "id": "a-smart-telescope-deal-list-reports-how-few-were-tested",
       "at": "2026-11-29T05:27:03.632Z",
@@ -1528,6 +1528,12 @@
     {
       "id": "nasa-solar-storm-30-minute-forecast-test",
       "at": "2026-12-22T04:26:29.182Z",
+      "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "commercial-lunar-landings-command-authority",
+      "at": "2026-12-22T04:27:26.104Z",
       "score": 6.4,
       "forcada": true
     }
