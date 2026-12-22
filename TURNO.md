@@ -69,3 +69,13 @@
 - **peça 3/5** — linux-7-4-amd-hdmi-2-1-open-driver · nota 6.4 · check verde na tentativa 1 · commit publish: 216bdba (--force-cadence)
 - **peça 4/5** — nasa-solar-storm-30-minute-forecast-test · nota 6.4 · check verde na tentativa 2 · commit publish: 9ca9a38 (--force-cadence)
 - **peça 5/5** — commercial-lunar-landings-command-authority · nota 6.4 · check verde na tentativa 1 · commit publish: 1ce2315 (--force-cadence)
+
+# Turno manual — 2026-12-22 19:08 BRT (lote +5 noite, --force-cadence autorizado pelo dono)
+
+- **coleta** — fila: 35 pautas acumuladas (11/12 feeds ok)
+- **manutenção** — errors 0 | warnings 28
+- **peça 1/5** — legend-of-zelda-live-action-trailer-test · nota 6.4 · check verde na tentativa 1 · commit publish: 32301e9 (--force-cadence)
+- **peça 2/5** — nasa-skyfall-mars-helicopter-wind-tunnel · nota 6.4 · check verde na tentativa 1 · commit publish: fe3285b (--force-cadence)
+- **peça 3/5** — iss-crew-dragon-relocation-starliner-port · nota 6.4 · check verde na tentativa 2 · commit publish: 4f1438f (--force-cadence)
+- **peça 4/5** — shark-immune-genes-conservation-tools · nota 6.4 · check verde na tentativa 2 · commit publish: 9edc2bd (--force-cadence)
+- **peça 5/5** — snow-crystals-hidden-internal-patterns · nota 6.4 · check verde na tentativa 2 · commit publish: aa2acc0 (--force-cadence)
