@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-24T21:36:54.938Z",
+  "updated": "2026-12-24T21:37:10.516Z",
   "runs": {
     "analyst": {
-      "id": "diy-hardware-custom-firmware-2026",
+      "id": "meta-ai-answers-publisher-traffic-lawsuit",
       "date": "2026-12-24",
-      "opening_move": "object",
-      "ending_move": "consequence",
-      "title_pattern": "cheap hardware and custom",
+      "opening_move": "document",
+      "ending_move": "verification",
+      "title_pattern": "unredacted lawsuit filing exposes",
       "humor_lines": 0
     },
     "lab": {

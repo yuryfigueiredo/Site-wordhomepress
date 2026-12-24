@@ -8,6 +8,14 @@
     <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Unredacted Lawsuit Filing Exposes How Platforms Weigh AI Answers Against Publishers</title>
+      <link>https://www.homeworldpress.com/article.html?id=meta-ai-answers-publisher-traffic-lawsuit</link>
+      <description>A December 24 Verge report summary notes internal Meta messages discussing how AI answers could pull readers away from the websites training those models.</description>
+      <category>culture</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=meta-ai-answers-publisher-traffic-lawsuit</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Cheap Hardware and Custom Firmware Outlast Glossy Annual Upgrade Cycles</title>
       <link>https://www.homeworldpress.com/article.html?id=diy-hardware-custom-firmware-2026</link>
       <description>A December 24 Ars Technica essay summary celebrates modest DIY gadgets and custom firmware while raising real questions about maintenance time.</description>
@@ -77,14 +85,6 @@
       <description>A December 22 Phys.org report on shark immune-gene diversity highlights why genetic resilience matters alongside raw population surveys.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=shark-immune-genes-conservation-tools</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Crew Dragon Port Swap Shows How Tightly ISS Docking Traffic Runs</title>
-      <link>https://www.homeworldpress.com/article.html?id=iss-crew-dragon-relocation-starliner-port</link>
-      <description>A December 21 port relocation by SpaceX's Crew-13 astronauts highlights how crowded station docks shape commercial crew schedules.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=iss-crew-dragon-relocation-starliner-port</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

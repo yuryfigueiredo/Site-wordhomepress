@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "meta-ai-answers-publisher-traffic-lawsuit"
+        }
+      ],
+      "destination": "/a-meta-ai-answers-publisher-traffic-lawsuit.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "diy-hardware-custom-firmware-2026"
         }
       ],
