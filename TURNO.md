@@ -89,3 +89,13 @@
 - **peça 3/5** — kobo-libra-colour-discount-screen-tradeoff · nota 6.9 · check verde na tentativa 2 · commit publish: 9627870 (--force-cadence)
 - **peça 4/5** — apollo-17-sealed-moon-rocks-sulfur · nota 6.4 · check verde na tentativa 3 · commit publish: 3712db3 (--force-cadence)
 - **peça 5/5** — curiosity-rover-longest-mars-surface-record · nota 6.9 · check verde na tentativa 2 · commit publish: 60cc350 (--force-cadence)
+
+# Turno manual — 2026-12-24 18:37 BRT (lote +5 tarde, --force-cadence autorizado pelo dono)
+
+- **coleta** — fila: 30 pautas acumuladas (11/12 feeds ok)
+- **manutenção** — errors 0 | warnings 28
+- **peça 1/5** — dune-part-three-messiah-adaptation-changes · nota 6.4 · check verde na tentativa 2 · commit publish: 57a4edd (--force-cadence)
+- **peça 2/5** — diy-hardware-custom-firmware-2026 · nota 6.4 · check verde na tentativa 2 · commit publish: 179685f (--force-cadence)
+- **peça 3/5** — meta-ai-answers-publisher-traffic-lawsuit · nota 6.4 · check verde na tentativa 1 · commit publish: 2ffc9e7 (--force-cadence)
+- **peça 4/5** — iss-christmas-eve-spacewalk-stuck-fluid-line · nota 6.4 · check verde na tentativa 1 · commit publish: 18d31ac (--force-cadence)
+- **peça 5/5** — bepicolombo-spacecraft-mercury-orbit-milestone · nota 6 · check verde na tentativa 1 · commit publish: e144394 (--force-cadence)
