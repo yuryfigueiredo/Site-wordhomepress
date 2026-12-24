@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "curiosity-rover-longest-mars-surface-record"
+        }
+      ],
+      "destination": "/a-curiosity-rover-longest-mars-surface-record.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "apollo-17-sealed-moon-rocks-sulfur"
         }
       ],

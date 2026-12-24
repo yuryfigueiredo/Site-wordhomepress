@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:21:27.127Z",
+  "updated": "2026-12-24T04:22:27.515Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1265,14 +1265,14 @@
       "outcome": "publicada",
       "at": "2026-12-24T04:21:27.127Z",
       "id": "apollo-17-sealed-moon-rocks-sulfur"
+    },
+    "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html": {
+      "outcome": "publicada",
+      "at": "2026-12-24T04:22:27.515Z",
+      "id": "curiosity-rover-longest-mars-surface-record"
     }
   },
   "publishes": [
-    {
-      "id": "price-history-cannot-prove-a-versatile-telescope",
-      "at": "2026-12-01T05:30:01.966Z",
-      "score": 6.8
-    },
     {
       "id": "discount-copy-moves-the-price-tag-and-skips-the-optics",
       "at": "2026-12-01T09:28:30.200Z",
@@ -1588,6 +1588,12 @@
       "id": "apollo-17-sealed-moon-rocks-sulfur",
       "at": "2026-12-24T04:21:27.127Z",
       "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "curiosity-rover-longest-mars-surface-record",
+      "at": "2026-12-24T04:22:27.515Z",
+      "score": 6.9,
       "forcada": true
     }
   ]

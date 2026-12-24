@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-24T04:21:27.124Z",
+  "updated": "2026-12-24T04:22:27.512Z",
   "runs": {
     "analyst": {
-      "id": "apollo-17-sealed-moon-rocks-sulfur",
+      "id": "curiosity-rover-longest-mars-surface-record",
       "date": "2026-12-24",
-      "opening_move": "object",
-      "ending_move": "admitted_limit",
-      "title_pattern": "sealed apollo 17 moon",
+      "opening_move": "dated_fact",
+      "ending_move": "small_observation",
+      "title_pattern": "curiosity's mars endurance record",
       "humor_lines": 0
     },
     "lab": {

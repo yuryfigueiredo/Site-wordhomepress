@@ -8,6 +8,14 @@
     <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Curiosity's Mars Endurance Record Exposes the Quiet Cost of Aging Hardware</title>
+      <link>https://www.homeworldpress.com/article.html?id=curiosity-rover-longest-mars-surface-record</link>
+      <description>A December 23 Phys.org report on Curiosity breaking the Martian surface longevity record highlights both extraordinary engineering and growing operational limits.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=curiosity-rover-longest-mars-surface-record</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Sealed Apollo 17 Moon Rocks Test What Preserved Ancient Sulfur Signatures</title>
       <link>https://www.homeworldpress.com/article.html?id=apollo-17-sealed-moon-rocks-sulfur</link>
       <description>A December 22 ScienceDaily report on Apollo 17 samples sealed since 1972 validates curation patience while leaving origins open between impact chemistry and early air.</description>
@@ -77,14 +85,6 @@
       <description>A December 22 Verge report on Nintendo's 40th-anniversary Zelda trailer spotlights the hard gap between sweeping world shots and playable magic.</description>
       <category>culture</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=legend-of-zelda-live-action-trailer-test</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Commercial Lunar Landings Test Who Holds Final Abort Authority Over Crews</title>
-      <link>https://www.homeworldpress.com/article.html?id=commercial-lunar-landings-command-authority</link>
-      <description>A December 21 Ars Technica report highlights NASA's insistence on maintaining command and control during privately built lunar landings.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=commercial-lunar-landings-command-authority</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
