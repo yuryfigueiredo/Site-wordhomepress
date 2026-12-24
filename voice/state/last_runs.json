@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-24T04:22:27.512Z",
+  "updated": "2026-12-24T21:35:02.333Z",
   "runs": {
     "analyst": {
-      "id": "curiosity-rover-longest-mars-surface-record",
+      "id": "dune-part-three-messiah-adaptation-changes",
       "date": "2026-12-24",
-      "opening_move": "dated_fact",
-      "ending_move": "small_observation",
-      "title_pattern": "curiosity's mars endurance record",
+      "opening_move": "dry_contrast",
+      "ending_move": "flat_statement",
+      "title_pattern": "dune part three shows",
       "humor_lines": 0
     },
     "lab": {

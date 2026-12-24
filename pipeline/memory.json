@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:22:27.515Z",
+  "updated": "2026-12-24T21:35:02.336Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1270,14 +1270,14 @@
       "outcome": "publicada",
       "at": "2026-12-24T04:22:27.515Z",
       "id": "curiosity-rover-longest-mars-surface-record"
+    },
+    "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book": {
+      "outcome": "publicada",
+      "at": "2026-12-24T21:35:02.336Z",
+      "id": "dune-part-three-messiah-adaptation-changes"
     }
   },
   "publishes": [
-    {
-      "id": "discount-copy-moves-the-price-tag-and-skips-the-optics",
-      "at": "2026-12-01T09:28:30.200Z",
-      "score": 6.8
-    },
     {
       "id": "year-end-genre-panels-sort-a-critics-reading-year",
       "at": "2026-12-01T13:32:03.691Z",
@@ -1594,6 +1594,12 @@
       "id": "curiosity-rover-longest-mars-surface-record",
       "at": "2026-12-24T04:22:27.515Z",
       "score": 6.9,
+      "forcada": true
+    },
+    {
+      "id": "dune-part-three-messiah-adaptation-changes",
+      "at": "2026-12-24T21:35:02.336Z",
+      "score": 6.4,
       "forcada": true
     }
   ]

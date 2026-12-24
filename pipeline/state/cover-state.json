@@ -1,46 +1,6 @@
 {
-  "currentCoverId": "chandra-black-hole-pair-x-ray-evidence",
+  "currentCoverId": "curiosity-rover-longest-mars-surface-record",
   "changes": [
-    {
-      "at": "2026-12-10T05:27:32.477Z",
-      "dia": "2026-12-10",
-      "rodada": "2026-12-10T02:23",
-      "id": "chandra-black-hole-pair-x-ray-evidence",
-      "tipo": "do dia",
-      "era": "apollo-17-closed-a-century-of-moon-flight"
-    },
-    {
-      "at": "2026-12-10T09:29:13.154Z",
-      "dia": "2026-12-10",
-      "rodada": "2026-12-10T06:23",
-      "id": "europa-clipper-earth-images-cruise-calibration",
-      "tipo": "do dia",
-      "era": "chandra-black-hole-pair-x-ray-evidence"
-    },
-    {
-      "at": "2026-12-10T13:30:39.141Z",
-      "dia": "2026-12-10",
-      "rodada": "2026-12-10T10:23",
-      "id": "webb-exomoon-claim-transit-timing-test",
-      "tipo": "do dia",
-      "era": "europa-clipper-earth-images-cruise-calibration"
-    },
-    {
-      "at": "2026-12-10T17:26:10.461Z",
-      "dia": "2026-12-10",
-      "rodada": "2026-12-10T14:23",
-      "id": "mars-odyssey-relay-margin-retirement",
-      "tipo": "do dia",
-      "era": "webb-exomoon-claim-transit-timing-test"
-    },
-    {
-      "at": "2026-12-10T21:23:25.289Z",
-      "dia": "2026-12-10",
-      "rodada": "2026-12-10T18:23",
-      "id": "webb-exomoon-claim-transit-timing-test",
-      "tipo": "rotacionada",
-      "era": "mars-odyssey-relay-margin-retirement"
-    },
     {
       "at": "2026-12-16T02:23:38.922Z",
       "dia": "2026-12-15",
@@ -120,6 +80,14 @@
       "id": "chandra-black-hole-pair-x-ray-evidence",
       "tipo": "rotacionada",
       "era": "europa-clipper-earth-images-cruise-calibration"
+    },
+    {
+      "at": "2026-12-24T21:35:00.723Z",
+      "dia": "2026-12-24",
+      "rodada": "2026-12-24T12:23",
+      "id": "curiosity-rover-longest-mars-surface-record",
+      "tipo": "do dia",
+      "era": "chandra-black-hole-pair-x-ray-evidence"
     }
   ],
   "capaVistas": [
@@ -231,6 +199,7 @@
     "mars-odyssey-relay-margin-retirement",
     "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
     "small-near-earth-asteroids-fast-spin-limit",
-    "nasa-terra-climate-record-continuity-risk"
+    "nasa-terra-climate-record-continuity-risk",
+    "curiosity-rover-longest-mars-surface-record"
   ]
 }

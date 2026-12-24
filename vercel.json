@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "dune-part-three-messiah-adaptation-changes"
+        }
+      ],
+      "destination": "/a-dune-part-three-messiah-adaptation-changes.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "curiosity-rover-longest-mars-surface-record"
         }
       ],
