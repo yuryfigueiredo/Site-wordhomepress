@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "iss-christmas-eve-spacewalk-stuck-fluid-line"
+        }
+      ],
+      "destination": "/a-iss-christmas-eve-spacewalk-stuck-fluid-line.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "meta-ai-answers-publisher-traffic-lawsuit"
         }
       ],

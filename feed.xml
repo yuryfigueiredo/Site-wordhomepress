@@ -8,6 +8,14 @@
     <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Stuck Fluid Line Halts ISS Cooling Repair During Christmas Eve Spacewalk</title>
+      <link>https://www.homeworldpress.com/article.html?id=iss-christmas-eve-spacewalk-stuck-fluid-line</link>
+      <description>A December 24 Space.com report summary details how NASA and CSA astronauts began replacing a failed coolant pump before hitting stubborn hardware outside the station.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=iss-christmas-eve-spacewalk-stuck-fluid-line</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Unredacted Lawsuit Filing Exposes How Platforms Weigh AI Answers Against Publishers</title>
       <link>https://www.homeworldpress.com/article.html?id=meta-ai-answers-publisher-traffic-lawsuit</link>
       <description>A December 24 Verge report summary notes internal Meta messages discussing how AI answers could pull readers away from the websites training those models.</description>
@@ -77,14 +85,6 @@
       <description>A December 22 Phys.org summary of a Communications Engineering study points beneath smooth ice faces to explain branching snowflake geometry.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=snow-crystals-hidden-internal-patterns</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Shark Immune Genes Expand Conservation Monitoring Beyond Simple Head Counts</title>
-      <link>https://www.homeworldpress.com/article.html?id=shark-immune-genes-conservation-tools</link>
-      <description>A December 22 Phys.org report on shark immune-gene diversity highlights why genetic resilience matters alongside raw population surveys.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=shark-immune-genes-conservation-tools</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
