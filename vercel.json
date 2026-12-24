@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "diy-hardware-custom-firmware-2026"
+        }
+      ],
+      "destination": "/a-diy-hardware-custom-firmware-2026.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "dune-part-three-messiah-adaptation-changes"
         }
       ],
