@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MoonFall Drones Replace Thin-Air Rotors With Rocket Hops at the South Pole</title>
+      <link>https://www.homeworldpress.com/article.html?id=moonfall-lunar-south-pole-drones-2028</link>
+      <description>A December 23 Phys.org report on JPL's MoonFall scouts ahead of 2028 contrasts Ingenuity's rotor legacy with airless lunar flight physics.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=moonfall-lunar-south-pole-drones-2028</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Snow Crystals Reveal How Hidden Internal Layers Shape Outer Symmetry</title>
       <link>https://www.homeworldpress.com/article.html?id=snow-crystals-hidden-internal-patterns</link>
@@ -77,14 +85,6 @@
       <description>A Reactor report putting Taika Waititi on a film separate from the Peacock series sharpens a real gamble around audience fatigue and tone.</description>
       <category>culture</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=dungeon-crawler-carl-movie-series-split</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>NASA Odyssey's Final Crater Frames Close a Decades-Long Orbital Watch</title>
-      <link>https://www.homeworldpress.com/article.html?id=nasa-odyssey-final-mars-crater-frames</link>
-      <description>A December 21 Phys.org report on Odyssey's closing Martian frames marks the end of an irreplaceable long-term baseline.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=nasa-odyssey-final-mars-crater-frames</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

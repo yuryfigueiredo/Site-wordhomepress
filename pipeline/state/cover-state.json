@@ -1,62 +1,6 @@
 {
-  "currentCoverId": "europa-clipper-earth-images-cruise-calibration",
+  "currentCoverId": "chandra-black-hole-pair-x-ray-evidence",
   "changes": [
-    {
-      "at": "2026-12-09T01:34:46.706Z",
-      "dia": "2026-12-08",
-      "rodada": "2026-12-08T22:23",
-      "id": "martian-crater-ice-walls-set-the-loss-rate",
-      "tipo": "rotacionada",
-      "era": "organic-haze-exoplanet-skies-slow-reactors"
-    },
-    {
-      "at": "2026-12-09T05:33:06.618Z",
-      "dia": "2026-12-09",
-      "rodada": "2026-12-09T02:23",
-      "id": "telescope-queues-decide-bizarre-giant-planet",
-      "tipo": "do dia",
-      "era": "martian-crater-ice-walls-set-the-loss-rate"
-    },
-    {
-      "at": "2026-12-09T09:26:29.592Z",
-      "dia": "2026-12-09",
-      "rodada": "2026-12-09T06:23",
-      "id": "apollo-17-closed-a-century-of-moon-flight",
-      "tipo": "do dia",
-      "era": "telescope-queues-decide-bizarre-giant-planet"
-    },
-    {
-      "at": "2026-12-09T13:24:26.434Z",
-      "dia": "2026-12-09",
-      "rodada": "2026-12-09T10:23",
-      "id": "telescope-queues-decide-bizarre-giant-planet",
-      "tipo": "rotacionada",
-      "era": "apollo-17-closed-a-century-of-moon-flight"
-    },
-    {
-      "at": "2026-12-09T17:23:22.313Z",
-      "dia": "2026-12-09",
-      "rodada": "2026-12-09T14:23",
-      "id": "serene-borrows-the-artemis-reactor-for-enceladus",
-      "tipo": "do dia",
-      "era": "telescope-queues-decide-bizarre-giant-planet"
-    },
-    {
-      "at": "2026-12-09T21:29:42.308Z",
-      "dia": "2026-12-09",
-      "rodada": "2026-12-09T18:23",
-      "id": "hidden-quantum-state-2d-materials-information-storage",
-      "tipo": "do dia",
-      "era": "serene-borrows-the-artemis-reactor-for-enceladus"
-    },
-    {
-      "at": "2026-12-10T01:24:53.340Z",
-      "dia": "2026-12-09",
-      "rodada": "2026-12-09T22:23",
-      "id": "apollo-17-closed-a-century-of-moon-flight",
-      "tipo": "rotacionada",
-      "era": "hidden-quantum-state-2d-materials-information-storage"
-    },
     {
       "at": "2026-12-10T05:27:32.477Z",
       "dia": "2026-12-10",
@@ -168,6 +112,14 @@
       "id": "europa-clipper-earth-images-cruise-calibration",
       "tipo": "rotacionada",
       "era": "webb-exomoon-claim-transit-timing-test"
+    },
+    {
+      "at": "2026-12-24T04:17:58.860Z",
+      "dia": "2026-12-23",
+      "rodada": "2026-12-23T20:23",
+      "id": "chandra-black-hole-pair-x-ray-evidence",
+      "tipo": "rotacionada",
+      "era": "europa-clipper-earth-images-cruise-calibration"
     }
   ],
   "capaVistas": [

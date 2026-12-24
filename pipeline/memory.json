@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:09:03.690Z",
+  "updated": "2026-12-24T04:18:00.584Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1245,14 +1245,14 @@
       "outcome": "publicada",
       "at": "2026-12-22T22:09:03.690Z",
       "id": "snow-crystals-hidden-internal-patterns"
+    },
+    "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html": {
+      "outcome": "publicada",
+      "at": "2026-12-24T04:18:00.583Z",
+      "id": "moonfall-lunar-south-pole-drones-2028"
     }
   },
   "publishes": [
-    {
-      "id": "lake-sediment-atomic-calendar-needs-an-independent-anchor",
-      "at": "2026-11-30T13:30:52.106Z",
-      "score": 6.8
-    },
     {
       "id": "gravitational-wave-detection-reports-mass-planets-arrive-by-model",
       "at": "2026-11-30T17:32:53.403Z",
@@ -1566,6 +1566,11 @@
       "at": "2026-12-22T22:09:03.690Z",
       "score": 6.4,
       "forcada": true
+    },
+    {
+      "id": "moonfall-lunar-south-pole-drones-2028",
+      "at": "2026-12-24T04:18:00.583Z",
+      "score": 6.4
     }
   ]
 }
