@@ -79,3 +79,13 @@
 - **peça 3/5** — iss-crew-dragon-relocation-starliner-port · nota 6.4 · check verde na tentativa 2 · commit publish: 4f1438f (--force-cadence)
 - **peça 4/5** — shark-immune-genes-conservation-tools · nota 6.4 · check verde na tentativa 2 · commit publish: 9edc2bd (--force-cadence)
 - **peça 5/5** — snow-crystals-hidden-internal-patterns · nota 6.4 · check verde na tentativa 2 · commit publish: aa2acc0 (--force-cadence)
+
+# Turno manual — 2026-12-24 01:22 BRT (lote +5; peças 2–5 com --force-cadence autorizado pelo dono)
+
+- **coleta** — fila: 22 pautas acumuladas (10/12 feeds ok)
+- **manutenção** — errors 0 | warnings 28
+- **peça 1/5** — moonfall-lunar-south-pole-drones-2028 · nota 6.4 · check verde na tentativa 2 · commit publish: c93081b
+- **peça 2/5** — quantum-interface-100-atoms-optical-fiber · nota 6.4 · check verde na tentativa 2 · commit publish: c6b6e92 (--force-cadence)
+- **peça 3/5** — kobo-libra-colour-discount-screen-tradeoff · nota 6.9 · check verde na tentativa 2 · commit publish: 9627870 (--force-cadence)
+- **peça 4/5** — apollo-17-sealed-moon-rocks-sulfur · nota 6.4 · check verde na tentativa 3 · commit publish: 3712db3 (--force-cadence)
+- **peça 5/5** — curiosity-rover-longest-mars-surface-record · nota 6.9 · check verde na tentativa 2 · commit publish: 60cc350 (--force-cadence)
