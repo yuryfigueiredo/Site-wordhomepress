@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-24T04:18:00.579Z",
+  "updated": "2026-12-24T04:19:04.274Z",
   "runs": {
     "analyst": {
-      "id": "moonfall-lunar-south-pole-drones-2028",
+      "id": "quantum-interface-100-atoms-optical-fiber",
       "date": "2026-12-24",
-      "opening_move": "dry_contrast",
-      "ending_move": "consequence",
-      "title_pattern": "moonfall drones replace thin-air",
+      "opening_move": "scene",
+      "ending_move": "verification",
+      "title_pattern": "linking over 100 atoms",
       "humor_lines": 0
     },
     "lab": {

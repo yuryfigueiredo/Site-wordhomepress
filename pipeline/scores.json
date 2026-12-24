@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:17:58.759Z",
+  "updated": "2026-12-24T04:19:01.746Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -5917,6 +5917,44 @@
           "pts": 1,
           "max": 1,
           "why": "Argues that MoonFall borrows Ingenuity's scouting mindset while facing harder vacuum propulsion, dust-plume, and polar-cold hurdles."
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-24"
+    },
+    "quantum-interface-100-atoms-optical-fiber": {
+      "score": 6.4,
+      "note": "6.4/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.5,
+          "max": 1.5,
+          "why": "fonte mais recente há 1 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 27% com nasa-solar-storm-30-minute-forecast-test"
+        },
+        "craft": {
+          "pts": 1.6,
+          "max": 2,
+          "why": "ritmo e léxico medidos (80%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Argues that coupling over 100 individually accessible atoms to one optical fiber advances quantum multiplexing while loss and crosstalk stil"
         }
       },
       "source": "auto",

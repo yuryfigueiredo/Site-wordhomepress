@@ -8,6 +8,14 @@
     <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Linking Over 100 Atoms to One Optical Fiber Tests Quantum Network Scaling</title>
+      <link>https://www.homeworldpress.com/article.html?id=quantum-interface-100-atoms-optical-fiber</link>
+      <description>A December 23 Phys.org report on Japanese researchers coupling more than 100 individually accessible atoms to a single fiber highlights real scaling progress and loss limits.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=quantum-interface-100-atoms-optical-fiber</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>MoonFall Drones Replace Thin-Air Rotors With Rocket Hops at the South Pole</title>
       <link>https://www.homeworldpress.com/article.html?id=moonfall-lunar-south-pole-drones-2028</link>
       <description>A December 23 Phys.org report on JPL's MoonFall scouts ahead of 2028 contrasts Ingenuity's rotor legacy with airless lunar flight physics.</description>
@@ -77,14 +85,6 @@
       <description>A December 21 Verge report on AMD's open Linux driver highlights real living-room gains alongside ongoing display-licensing friction.</description>
       <category>tech</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=linux-7-4-amd-hdmi-2-1-open-driver</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Parallel Dungeon Crawler Carl Adaptations Test Split-Rights Risk for Indie Sci-Fi</title>
-      <link>https://www.homeworldpress.com/article.html?id=dungeon-crawler-carl-movie-series-split</link>
-      <description>A Reactor report putting Taika Waititi on a film separate from the Peacock series sharpens a real gamble around audience fatigue and tone.</description>
-      <category>culture</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=dungeon-crawler-carl-movie-series-split</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

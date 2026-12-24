@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:18:00.584Z",
+  "updated": "2026-12-24T04:19:04.279Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1250,14 +1250,14 @@
       "outcome": "publicada",
       "at": "2026-12-24T04:18:00.583Z",
       "id": "moonfall-lunar-south-pole-drones-2028"
+    },
+    "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html": {
+      "outcome": "publicada",
+      "at": "2026-12-24T04:19:04.279Z",
+      "id": "quantum-interface-100-atoms-optical-fiber"
     }
   },
   "publishes": [
-    {
-      "id": "gravitational-wave-detection-reports-mass-planets-arrive-by-model",
-      "at": "2026-11-30T17:32:53.403Z",
-      "score": 6.8
-    },
     {
       "id": "govee-table-lamp-2-cyber-monday-discount-buying-analysis",
       "at": "2026-11-30T21:28:40.936Z",
@@ -1571,6 +1571,12 @@
       "id": "moonfall-lunar-south-pole-drones-2028",
       "at": "2026-12-24T04:18:00.583Z",
       "score": 6.4
+    },
+    {
+      "id": "quantum-interface-100-atoms-optical-fiber",
+      "at": "2026-12-24T04:19:04.279Z",
+      "score": 6.4,
+      "forcada": true
     }
   ]
 }

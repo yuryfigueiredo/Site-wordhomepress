@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "quantum-interface-100-atoms-optical-fiber"
+        }
+      ],
+      "destination": "/a-quantum-interface-100-atoms-optical-fiber.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "moonfall-lunar-south-pole-drones-2028"
         }
       ],
