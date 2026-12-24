@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "apollo-17-sealed-moon-rocks-sulfur"
+        }
+      ],
+      "destination": "/a-apollo-17-sealed-moon-rocks-sulfur.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "kobo-libra-colour-discount-screen-tradeoff"
         }
       ],

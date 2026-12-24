@@ -8,6 +8,14 @@
     <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Sealed Apollo 17 Moon Rocks Test What Preserved Ancient Sulfur Signatures</title>
+      <link>https://www.homeworldpress.com/article.html?id=apollo-17-sealed-moon-rocks-sulfur</link>
+      <description>A December 22 ScienceDaily report on Apollo 17 samples sealed since 1972 validates curation patience while leaving origins open between impact chemistry and early air.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=apollo-17-sealed-moon-rocks-sulfur</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>A Kobo Libra Colour Discount Still Turns on Color E-Ink Trade-Offs</title>
       <link>https://www.homeworldpress.com/article.html?id=kobo-libra-colour-discount-screen-tradeoff</link>
       <description>A December 23 Verge deal headline highlights $30 off the Kobo Libra Colour while leaving the key question around monochrome contrast and library lock-in intact.</description>
@@ -77,14 +85,6 @@
       <description>A December 21 Ars Technica report highlights NASA's insistence on maintaining command and control during privately built lunar landings.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=commercial-lunar-landings-command-authority</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Thirty-Minute Solar Storm Forecast Tests Whether One Event Predicts the Next</title>
-      <link>https://www.homeworldpress.com/article.html?id=nasa-solar-storm-30-minute-forecast-test</link>
-      <description>A December 21 Phys.org report on NASA's sun-watching quartet marks sharp timing progress while single-storm accuracy stays far from routine reliability.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=nasa-solar-storm-30-minute-forecast-test</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

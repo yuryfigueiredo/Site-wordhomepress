@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:20:07.812Z",
+  "updated": "2026-12-24T04:21:27.127Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1260,14 +1260,14 @@
       "outcome": "publicada",
       "at": "2026-12-24T04:20:07.812Z",
       "id": "kobo-libra-colour-discount-screen-tradeoff"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261222065140.htm": {
+      "outcome": "publicada",
+      "at": "2026-12-24T04:21:27.127Z",
+      "id": "apollo-17-sealed-moon-rocks-sulfur"
     }
   },
   "publishes": [
-    {
-      "id": "europa-ice-shell-controls-ocean-chemical-supply",
-      "at": "2026-12-01T01:28:12.707Z",
-      "score": 6.8
-    },
     {
       "id": "price-history-cannot-prove-a-versatile-telescope",
       "at": "2026-12-01T05:30:01.966Z",
@@ -1582,6 +1582,12 @@
       "id": "kobo-libra-colour-discount-screen-tradeoff",
       "at": "2026-12-24T04:20:07.812Z",
       "score": 6.9,
+      "forcada": true
+    },
+    {
+      "id": "apollo-17-sealed-moon-rocks-sulfur",
+      "at": "2026-12-24T04:21:27.127Z",
+      "score": 6.4,
       "forcada": true
     }
   ]

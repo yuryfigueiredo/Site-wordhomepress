@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-24T04:20:07.808Z",
+  "updated": "2026-12-24T04:21:27.124Z",
   "runs": {
     "analyst": {
-      "id": "kobo-libra-colour-discount-screen-tradeoff",
+      "id": "apollo-17-sealed-moon-rocks-sulfur",
       "date": "2026-12-24",
-      "opening_move": "correction",
-      "ending_move": "flat_statement",
-      "title_pattern": "a kobo libra colour",
+      "opening_move": "object",
+      "ending_move": "admitted_limit",
+      "title_pattern": "sealed apollo 17 moon",
       "humor_lines": 0
     },
     "lab": {
