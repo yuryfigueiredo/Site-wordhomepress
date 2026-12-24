@@ -8,6 +8,14 @@
     <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>A Kobo Libra Colour Discount Still Turns on Color E-Ink Trade-Offs</title>
+      <link>https://www.homeworldpress.com/article.html?id=kobo-libra-colour-discount-screen-tradeoff</link>
+      <description>A December 23 Verge deal headline highlights $30 off the Kobo Libra Colour while leaving the key question around monochrome contrast and library lock-in intact.</description>
+      <category>tech</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=kobo-libra-colour-discount-screen-tradeoff</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Linking Over 100 Atoms to One Optical Fiber Tests Quantum Network Scaling</title>
       <link>https://www.homeworldpress.com/article.html?id=quantum-interface-100-atoms-optical-fiber</link>
       <description>A December 23 Phys.org report on Japanese researchers coupling more than 100 individually accessible atoms to a single fiber highlights real scaling progress and loss limits.</description>
@@ -77,14 +85,6 @@
       <description>A December 21 Phys.org report on NASA's sun-watching quartet marks sharp timing progress while single-storm accuracy stays far from routine reliability.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=nasa-solar-storm-30-minute-forecast-test</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Linux 7.4 HDMI 2.1 Support Tests Open-Source Graphics Against Closed Standards</title>
-      <link>https://www.homeworldpress.com/article.html?id=linux-7-4-amd-hdmi-2-1-open-driver</link>
-      <description>A December 21 Verge report on AMD's open Linux driver highlights real living-room gains alongside ongoing display-licensing friction.</description>
-      <category>tech</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=linux-7-4-amd-hdmi-2-1-open-driver</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

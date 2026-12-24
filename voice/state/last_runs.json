@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-24T04:19:04.274Z",
+  "updated": "2026-12-24T04:20:07.808Z",
   "runs": {
     "analyst": {
-      "id": "quantum-interface-100-atoms-optical-fiber",
+      "id": "kobo-libra-colour-discount-screen-tradeoff",
       "date": "2026-12-24",
-      "opening_move": "scene",
-      "ending_move": "verification",
-      "title_pattern": "linking over 100 atoms",
+      "opening_move": "correction",
+      "ending_move": "flat_statement",
+      "title_pattern": "a kobo libra colour",
       "humor_lines": 0
     },
     "lab": {

@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "kobo-libra-colour-discount-screen-tradeoff"
+        }
+      ],
+      "destination": "/a-kobo-libra-colour-discount-screen-tradeoff.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "quantum-interface-100-atoms-optical-fiber"
         }
       ],

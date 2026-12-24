@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:19:04.279Z",
+  "updated": "2026-12-24T04:20:07.812Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1255,14 +1255,14 @@
       "outcome": "publicada",
       "at": "2026-12-24T04:19:04.279Z",
       "id": "quantum-interface-100-atoms-optical-fiber"
+    },
+    "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale": {
+      "outcome": "publicada",
+      "at": "2026-12-24T04:20:07.812Z",
+      "id": "kobo-libra-colour-discount-screen-tradeoff"
     }
   },
   "publishes": [
-    {
-      "id": "govee-table-lamp-2-cyber-monday-discount-buying-analysis",
-      "at": "2026-11-30T21:28:40.936Z",
-      "score": 6.8
-    },
     {
       "id": "europa-ice-shell-controls-ocean-chemical-supply",
       "at": "2026-12-01T01:28:12.707Z",
@@ -1576,6 +1576,12 @@
       "id": "quantum-interface-100-atoms-optical-fiber",
       "at": "2026-12-24T04:19:04.279Z",
       "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "kobo-libra-colour-discount-screen-tradeoff",
+      "at": "2026-12-24T04:20:07.812Z",
+      "score": 6.9,
       "forcada": true
     }
   ]
