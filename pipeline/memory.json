@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:37:24.478Z",
+  "updated": "2026-12-24T21:37:29.839Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1290,14 +1290,14 @@
       "outcome": "publicada",
       "at": "2026-12-24T21:37:24.477Z",
       "id": "iss-christmas-eve-spacewalk-stuck-fluid-line"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261210215136.htm": {
+      "outcome": "publicada",
+      "at": "2026-12-24T21:37:29.839Z",
+      "id": "bepicolombo-spacecraft-mercury-orbit-milestone"
     }
   },
   "publishes": [
-    {
-      "id": "exoplanet-haze-headline-asks-for-a-sink",
-      "at": "2026-12-02T05:29:34.675Z",
-      "score": 6.8
-    },
     {
       "id": "simulated-skies-teach-a-quasar-classifier",
       "at": "2026-12-02T09:28:15.011Z",
@@ -1618,6 +1618,12 @@
       "id": "iss-christmas-eve-spacewalk-stuck-fluid-line",
       "at": "2026-12-24T21:37:24.477Z",
       "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "bepicolombo-spacecraft-mercury-orbit-milestone",
+      "at": "2026-12-24T21:37:29.839Z",
+      "score": 6,
       "forcada": true
     }
   ]

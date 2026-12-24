@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:37:21.044Z",
+  "updated": "2026-12-24T21:37:27.173Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -6221,6 +6221,44 @@
           "pts": 1,
           "max": 1,
           "why": "Argues that orbital maintenance hinges on small stubborn mechanical joints rather than grand schedules, exposing real aging-hardware trade-o"
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-24"
+    },
+    "bepicolombo-spacecraft-mercury-orbit-milestone": {
+      "score": 6,
+      "note": "6/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.2,
+          "max": 1.5,
+          "why": "fonte mais recente há 15 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 19% com luna-26-orbit-and-landing-are-different-problems"
+        },
+        "craft": {
+          "pts": 1.6,
+          "max": 2,
+          "why": "ritmo e léxico medidos (80%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Argues that patient dual-orbiter navigation at Mercury beats flashy short-cruise sprints because simultaneous vantage points resolve inner-p"
         }
       },
       "source": "auto",

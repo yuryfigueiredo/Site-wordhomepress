@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "bepicolombo-spacecraft-mercury-orbit-milestone"
+        }
+      ],
+      "destination": "/a-bepicolombo-spacecraft-mercury-orbit-milestone.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "iss-christmas-eve-spacewalk-stuck-fluid-line"
         }
       ],

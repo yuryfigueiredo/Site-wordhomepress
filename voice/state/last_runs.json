@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-24T21:37:24.472Z",
+  "updated": "2026-12-24T21:37:29.834Z",
   "runs": {
     "analyst": {
-      "id": "iss-christmas-eve-spacewalk-stuck-fluid-line",
+      "id": "bepicolombo-spacecraft-mercury-orbit-milestone",
       "date": "2026-12-24",
-      "opening_move": "scene",
-      "ending_move": "admitted_limit",
-      "title_pattern": "stuck fluid line halts",
+      "opening_move": "dated_fact",
+      "ending_move": "consequence",
+      "title_pattern": "bepicolombo deploys separate orbiters",
       "humor_lines": 0
     },
     "lab": {
