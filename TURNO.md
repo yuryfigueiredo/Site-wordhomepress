@@ -99,3 +99,13 @@
 - **peça 3/5** — meta-ai-answers-publisher-traffic-lawsuit · nota 6.4 · check verde na tentativa 1 · commit publish: 2ffc9e7 (--force-cadence)
 - **peça 4/5** — iss-christmas-eve-spacewalk-stuck-fluid-line · nota 6.4 · check verde na tentativa 1 · commit publish: 18d31ac (--force-cadence)
 - **peça 5/5** — bepicolombo-spacecraft-mercury-orbit-milestone · nota 6 · check verde na tentativa 1 · commit publish: e144394 (--force-cadence)
+
+# Turno manual — 2026-12-25 18:38 BRT (lote +5; peças 2–5 com --force-cadence autorizado pelo dono)
+
+- **coleta** — fila: 20 pautas acumuladas (11/12 feeds ok)
+- **manutenção** — errors 0 | warnings 29
+- **peça 1/5** — hubble-star-magnetic-field-siphoning-planet-atmosphere · nota 6.4 · check verde na tentativa 1 · commit publish: 265f395
+- **peça 2/5** — ai-decipher-ancient-babylonian-astronomical-diaries · nota 6.4 · check verde na tentativa 4 · commit publish: 555f479 (--force-cadence)
+- **peça 3/5** — anthropic-opted-out-claude-traces-rl-environments · nota 6.4 · check verde na tentativa 4 · commit publish: 08fc440 (--force-cadence)
+- **peça 4/5** — planet-x2-twice-earth-mass-beyond-neptune · nota 6 · check verde na tentativa 4 · commit publish: faf0a98 (--force-cadence)
+- **peça 5/5** — dune-sandworm-burrowing-probe-underground-exploration · nota 6.4 · check verde na tentativa 5 · commit publish: ff352d1 (--force-cadence)
