@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "planet-x2-twice-earth-mass-beyond-neptune"
+        }
+      ],
+      "destination": "/a-planet-x2-twice-earth-mass-beyond-neptune.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "anthropic-opted-out-claude-traces-rl-environments"
         }
       ],

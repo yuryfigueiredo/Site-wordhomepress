@@ -8,6 +8,14 @@
     <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Simulations Point to a Possible Earth-Scale Planet Hiding Beyond Neptune</title>
+      <link>https://www.homeworldpress.com/article.html?id=planet-x2-twice-earth-mass-beyond-neptune</link>
+      <description>A December 14 ScienceDaily summary reports computer simulations suggesting a hypothetical world named Planet X2 could explain strange orbits in the outer solar system.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=planet-x2-twice-earth-mass-beyond-neptune</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Privacy Policy Wording Sparks Questions Over Opted-Out Claude Traces</title>
       <link>https://www.homeworldpress.com/article.html?id=anthropic-opted-out-claude-traces-rl-environments</link>
       <description>A December 25 Hacker News thread examines how Anthropic's privacy policy separates model training from improving services and building RL environments.</description>
@@ -77,14 +85,6 @@
       <description>A December 23 Phys.org report on Curiosity breaking the Martian surface longevity record highlights both extraordinary engineering and growing operational limits.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=curiosity-rover-longest-mars-surface-record</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sealed Apollo 17 Moon Rocks Test What Preserved Ancient Sulfur Signatures</title>
-      <link>https://www.homeworldpress.com/article.html?id=apollo-17-sealed-moon-rocks-sulfur</link>
-      <description>A December 22 ScienceDaily report on Apollo 17 samples sealed since 1972 validates curation patience while leaving origins open between impact chemistry and early air.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=apollo-17-sealed-moon-rocks-sulfur</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:37:22.209Z",
+  "updated": "2026-12-25T21:37:26.981Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1310,14 +1310,14 @@
       "outcome": "publicada",
       "at": "2026-12-25T21:37:22.208Z",
       "id": "anthropic-opted-out-claude-traces-rl-environments"
+    },
+    "https://www.sciencedaily.com/releases/2026/12/261214013817.htm": {
+      "outcome": "publicada",
+      "at": "2026-12-25T21:37:26.981Z",
+      "id": "planet-x2-twice-earth-mass-beyond-neptune"
     }
   },
   "publishes": [
-    {
-      "id": "simulated-moon-soil-potato-tests-the-powder",
-      "at": "2026-12-03T01:30:46.399Z",
-      "score": 6.8
-    },
     {
       "id": "dark-matter-hides-in-the-reionization-degeneracy",
       "at": "2026-12-03T09:29:13.627Z",
@@ -1641,6 +1641,12 @@
       "id": "anthropic-opted-out-claude-traces-rl-environments",
       "at": "2026-12-25T21:37:22.208Z",
       "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "planet-x2-twice-earth-mass-beyond-neptune",
+      "at": "2026-12-25T21:37:26.981Z",
+      "score": 6,
       "forcada": true
     }
   ]

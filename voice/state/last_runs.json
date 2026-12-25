@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-25T21:37:22.205Z",
+  "updated": "2026-12-25T21:37:26.978Z",
   "runs": {
     "analyst": {
-      "id": "anthropic-opted-out-claude-traces-rl-environments",
+      "id": "planet-x2-twice-earth-mass-beyond-neptune",
       "date": "2026-12-25",
-      "opening_move": "document",
-      "ending_move": "small_observation",
-      "title_pattern": "privacy policy wording sparks",
+      "opening_move": "correction",
+      "ending_move": "flat_statement",
+      "title_pattern": "simulations point to a",
       "humor_lines": 0
     },
     "lab": {
