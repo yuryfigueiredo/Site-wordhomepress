@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-25T21:36:18.299Z",
+  "updated": "2026-12-25T21:37:11.111Z",
   "runs": {
     "analyst": {
-      "id": "hubble-star-magnetic-field-siphoning-planet-atmosphere",
+      "id": "ai-decipher-ancient-babylonian-astronomical-diaries",
       "date": "2026-12-25",
-      "opening_move": "scene",
-      "ending_move": "admitted_limit",
-      "title_pattern": "hubble spots stellar magnetic",
+      "opening_move": "object",
+      "ending_move": "verification",
+      "title_pattern": "researchers use ai to",
       "humor_lines": 0
     },
     "lab": {

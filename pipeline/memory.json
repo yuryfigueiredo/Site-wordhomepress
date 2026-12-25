@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:36:18.304Z",
+  "updated": "2026-12-25T21:37:11.115Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1300,14 +1300,14 @@
       "outcome": "publicada",
       "at": "2026-12-25T21:36:18.303Z",
       "id": "hubble-star-magnetic-field-siphoning-planet-atmosphere"
+    },
+    "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html": {
+      "outcome": "publicada",
+      "at": "2026-12-25T21:37:11.115Z",
+      "id": "ai-decipher-ancient-babylonian-astronomical-diaries"
     }
   },
   "publishes": [
-    {
-      "id": "change-e3-anniversary-belongs-to-a-launch-not-a-landing",
-      "at": "2026-12-02T13:27:20.545Z",
-      "score": 6.3
-    },
     {
       "id": "buy-two-get-one-prices-the-third-copy-at-zero",
       "at": "2026-12-02T17:30:33.590Z",
@@ -1630,6 +1630,12 @@
       "id": "hubble-star-magnetic-field-siphoning-planet-atmosphere",
       "at": "2026-12-25T21:36:18.303Z",
       "score": 6.4
+    },
+    {
+      "id": "ai-decipher-ancient-babylonian-astronomical-diaries",
+      "at": "2026-12-25T21:37:11.115Z",
+      "score": 6.4,
+      "forcada": true
     }
   ]
 }

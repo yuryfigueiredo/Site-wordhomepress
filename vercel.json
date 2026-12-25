@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "ai-decipher-ancient-babylonian-astronomical-diaries"
+        }
+      ],
+      "destination": "/a-ai-decipher-ancient-babylonian-astronomical-diaries.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "hubble-star-magnetic-field-siphoning-planet-atmosphere"
         }
       ],

@@ -8,6 +8,14 @@
     <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Researchers Use AI to Decipher Ancient Babylonian Astronomical Diaries</title>
+      <link>https://www.homeworldpress.com/article.html?id=ai-decipher-ancient-babylonian-astronomical-diaries</link>
+      <description>A December 25 Phys.org summary reports that researchers are applying AI to read clay tablets recording ancient moon, planet, weather, and market observations.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=ai-decipher-ancient-babylonian-astronomical-diaries</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Hubble Spots Stellar Magnetic Fields Siphoning an Exoplanet Atmosphere</title>
       <link>https://www.homeworldpress.com/article.html?id=hubble-star-magnetic-field-siphoning-planet-atmosphere</link>
       <description>A December 25 Phys.org summary reports signs that a host star's magnetic field is pulling gas away from a young close-in exoplanet.</description>
@@ -77,14 +85,6 @@
       <description>A December 23 Verge deal headline highlights $30 off the Kobo Libra Colour while leaving the key question around monochrome contrast and library lock-in intact.</description>
       <category>tech</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=kobo-libra-colour-discount-screen-tradeoff</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Linking Over 100 Atoms to One Optical Fiber Tests Quantum Network Scaling</title>
-      <link>https://www.homeworldpress.com/article.html?id=quantum-interface-100-atoms-optical-fiber</link>
-      <description>A December 23 Phys.org report on Japanese researchers coupling more than 100 individually accessible atoms to a single fiber highlights real scaling progress and loss limits.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=quantum-interface-100-atoms-optical-fiber</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
