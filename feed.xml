@@ -8,6 +8,14 @@
     <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Dune Sandworm Mechanics Inspire Self-Burrowing Probes for Underground Exploration</title>
+      <link>https://www.homeworldpress.com/article.html?id=dune-sandworm-burrowing-probe-underground-exploration</link>
+      <description>A December 25 Space.com summary reports a self-burrowing probe modeled on Dune's sandworms to study what lies beneath Earth's surface and undersea floors.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=dune-sandworm-burrowing-probe-underground-exploration</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Simulations Point to a Possible Earth-Scale Planet Hiding Beyond Neptune</title>
       <link>https://www.homeworldpress.com/article.html?id=planet-x2-twice-earth-mass-beyond-neptune</link>
       <description>A December 14 ScienceDaily summary reports computer simulations suggesting a hypothetical world named Planet X2 could explain strange orbits in the outer solar system.</description>
@@ -77,14 +85,6 @@
       <description>A December 24 Space.com comparison of Dune: Part Three and Dune: Messiah raises the classic tension between agility on screen and fidelity on the page.</description>
       <category>culture</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=dune-part-three-messiah-adaptation-changes</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Curiosity's Mars Endurance Record Exposes the Quiet Cost of Aging Hardware</title>
-      <link>https://www.homeworldpress.com/article.html?id=curiosity-rover-longest-mars-surface-record</link>
-      <description>A December 23 Phys.org report on Curiosity breaking the Martian surface longevity record highlights both extraordinary engineering and growing operational limits.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=curiosity-rover-longest-mars-surface-record</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

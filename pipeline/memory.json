@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:37:26.981Z",
+  "updated": "2026-12-25T21:37:36.299Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1315,14 +1315,14 @@
       "outcome": "publicada",
       "at": "2026-12-25T21:37:26.981Z",
       "id": "planet-x2-twice-earth-mass-beyond-neptune"
+    },
+    "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration": {
+      "outcome": "publicada",
+      "at": "2026-12-25T21:37:36.298Z",
+      "id": "dune-sandworm-burrowing-probe-underground-exploration"
     }
   },
   "publishes": [
-    {
-      "id": "dark-matter-hides-in-the-reionization-degeneracy",
-      "at": "2026-12-03T09:29:13.627Z",
-      "score": 6.8
-    },
     {
       "id": "almanacs-compress-a-solar-mission-into-one-date",
       "at": "2026-12-03T13:28:20.628Z",
@@ -1647,6 +1647,12 @@
       "id": "planet-x2-twice-earth-mass-beyond-neptune",
       "at": "2026-12-25T21:37:26.981Z",
       "score": 6,
+      "forcada": true
+    },
+    {
+      "id": "dune-sandworm-burrowing-probe-underground-exploration",
+      "at": "2026-12-25T21:37:36.298Z",
+      "score": 6.4,
       "forcada": true
     }
   ]
