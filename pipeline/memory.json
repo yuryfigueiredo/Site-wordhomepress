@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:37:29.839Z",
+  "updated": "2026-12-25T21:36:18.304Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1295,14 +1295,14 @@
       "outcome": "publicada",
       "at": "2026-12-24T21:37:29.839Z",
       "id": "bepicolombo-spacecraft-mercury-orbit-milestone"
+    },
+    "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html": {
+      "outcome": "publicada",
+      "at": "2026-12-25T21:36:18.303Z",
+      "id": "hubble-star-magnetic-field-siphoning-planet-atmosphere"
     }
   },
   "publishes": [
-    {
-      "id": "simulated-skies-teach-a-quasar-classifier",
-      "at": "2026-12-02T09:28:15.011Z",
-      "score": 6.8
-    },
     {
       "id": "change-e3-anniversary-belongs-to-a-launch-not-a-landing",
       "at": "2026-12-02T13:27:20.545Z",
@@ -1625,6 +1625,11 @@
       "at": "2026-12-24T21:37:29.839Z",
       "score": 6,
       "forcada": true
+    },
+    {
+      "id": "hubble-star-magnetic-field-siphoning-planet-atmosphere",
+      "at": "2026-12-25T21:36:18.303Z",
+      "score": 6.4
     }
   ]
 }

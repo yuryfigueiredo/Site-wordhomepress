@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hubble Spots Stellar Magnetic Fields Siphoning an Exoplanet Atmosphere</title>
+      <link>https://www.homeworldpress.com/article.html?id=hubble-star-magnetic-field-siphoning-planet-atmosphere</link>
+      <description>A December 25 Phys.org summary reports signs that a host star's magnetic field is pulling gas away from a young close-in exoplanet.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=hubble-star-magnetic-field-siphoning-planet-atmosphere</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>BepiColombo Deploys Separate Orbiters at Mercury After Years of Patient Navigation</title>
       <link>https://www.homeworldpress.com/article.html?id=bepicolombo-spacecraft-mercury-orbit-milestone</link>
@@ -77,14 +85,6 @@
       <description>A December 23 Phys.org report on Japanese researchers coupling more than 100 individually accessible atoms to a single fiber highlights real scaling progress and loss limits.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=quantum-interface-100-atoms-optical-fiber</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>MoonFall Drones Replace Thin-Air Rotors With Rocket Hops at the South Pole</title>
-      <link>https://www.homeworldpress.com/article.html?id=moonfall-lunar-south-pole-drones-2028</link>
-      <description>A December 23 Phys.org report on JPL's MoonFall scouts ahead of 2028 contrasts Ingenuity's rotor legacy with airless lunar flight physics.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=moonfall-lunar-south-pole-drones-2028</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

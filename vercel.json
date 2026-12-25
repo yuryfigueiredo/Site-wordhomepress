@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "hubble-star-magnetic-field-siphoning-planet-atmosphere"
+        }
+      ],
+      "destination": "/a-hubble-star-magnetic-field-siphoning-planet-atmosphere.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "bepicolombo-spacecraft-mercury-orbit-milestone"
         }
       ],

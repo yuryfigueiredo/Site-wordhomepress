@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "curiosity-rover-longest-mars-surface-record",
+  "currentCoverId": "kobo-libra-colour-discount-screen-tradeoff",
   "changes": [
     {
       "at": "2026-12-16T02:23:38.922Z",
@@ -88,6 +88,14 @@
       "id": "curiosity-rover-longest-mars-surface-record",
       "tipo": "do dia",
       "era": "chandra-black-hole-pair-x-ray-evidence"
+    },
+    {
+      "at": "2026-12-25T21:36:16.425Z",
+      "dia": "2026-12-25",
+      "rodada": "2026-12-25T12:23",
+      "id": "kobo-libra-colour-discount-screen-tradeoff",
+      "tipo": "do dia",
+      "era": "curiosity-rover-longest-mars-surface-record"
     }
   ],
   "capaVistas": [
@@ -200,6 +208,7 @@
     "nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst",
     "small-near-earth-asteroids-fast-spin-limit",
     "nasa-terra-climate-record-continuity-risk",
-    "curiosity-rover-longest-mars-surface-record"
+    "curiosity-rover-longest-mars-surface-record",
+    "kobo-libra-colour-discount-screen-tradeoff"
   ]
 }
