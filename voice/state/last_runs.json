@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-25T21:37:11.111Z",
+  "updated": "2026-12-25T21:37:22.205Z",
   "runs": {
     "analyst": {
-      "id": "ai-decipher-ancient-babylonian-astronomical-diaries",
+      "id": "anthropic-opted-out-claude-traces-rl-environments",
       "date": "2026-12-25",
-      "opening_move": "object",
-      "ending_move": "verification",
-      "title_pattern": "researchers use ai to",
+      "opening_move": "document",
+      "ending_move": "small_observation",
+      "title_pattern": "privacy policy wording sparks",
       "humor_lines": 0
     },
     "lab": {

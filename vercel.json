@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "anthropic-opted-out-claude-traces-rl-environments"
+        }
+      ],
+      "destination": "/a-anthropic-opted-out-claude-traces-rl-environments.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "ai-decipher-ancient-babylonian-astronomical-diaries"
         }
       ],

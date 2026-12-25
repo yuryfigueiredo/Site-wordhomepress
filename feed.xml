@@ -8,6 +8,14 @@
     <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Privacy Policy Wording Sparks Questions Over Opted-Out Claude Traces</title>
+      <link>https://www.homeworldpress.com/article.html?id=anthropic-opted-out-claude-traces-rl-environments</link>
+      <description>A December 25 Hacker News thread examines how Anthropic's privacy policy separates model training from improving services and building RL environments.</description>
+      <category>tech</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=anthropic-opted-out-claude-traces-rl-environments</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Researchers Use AI to Decipher Ancient Babylonian Astronomical Diaries</title>
       <link>https://www.homeworldpress.com/article.html?id=ai-decipher-ancient-babylonian-astronomical-diaries</link>
       <description>A December 25 Phys.org summary reports that researchers are applying AI to read clay tablets recording ancient moon, planet, weather, and market observations.</description>
@@ -77,14 +85,6 @@
       <description>A December 22 ScienceDaily report on Apollo 17 samples sealed since 1972 validates curation patience while leaving origins open between impact chemistry and early air.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=apollo-17-sealed-moon-rocks-sulfur</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Kobo Libra Colour Discount Still Turns on Color E-Ink Trade-Offs</title>
-      <link>https://www.homeworldpress.com/article.html?id=kobo-libra-colour-discount-screen-tradeoff</link>
-      <description>A December 23 Verge deal headline highlights $30 off the Kobo Libra Colour while leaving the key question around monochrome contrast and library lock-in intact.</description>
-      <category>tech</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=kobo-libra-colour-discount-screen-tradeoff</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
