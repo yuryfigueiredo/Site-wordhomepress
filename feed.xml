@@ -8,6 +8,14 @@
     <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Fast Screening Model Evaluates Underground Carbon Storage Before Full Physics Runs</title>
+      <link>https://www.homeworldpress.com/article.html?id=surrogate-model-screens-co2-storage-scenarios</link>
+      <description>A December 26 Phys.org summary reports a faster model that screens geological CO2 storage scenarios by tracking mobile, dissolved, and trapped carbon.</description>
+      <category>tech</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=surrogate-model-screens-co2-storage-scenarios</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Possible First Exomoon Detection Highlights How Hard Small Worlds Are to Confirm</title>
       <link>https://www.homeworldpress.com/article.html?id=first-exomoons-spotted-free-floating-planet</link>
       <description>A December 26 Ars Technica summary reports that astronomers may have spotted the first exomoons, while noting uncertainty over whether the host planet orbits a star.</description>
@@ -77,14 +85,6 @@
       <description>A December 10 ScienceDaily summary reports that BepiColombo separated two independent spacecraft into Mercury orbit, trading quick headlines for sustained inner-planet science.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=bepicolombo-spacecraft-mercury-orbit-milestone</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Stuck Fluid Line Halts ISS Cooling Repair During Christmas Eve Spacewalk</title>
-      <link>https://www.homeworldpress.com/article.html?id=iss-christmas-eve-spacewalk-stuck-fluid-line</link>
-      <description>A December 24 Space.com report summary details how NASA and CSA astronauts began replacing a failed coolant pump before hitting stubborn hardware outside the station.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=iss-christmas-eve-spacewalk-stuck-fluid-line</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

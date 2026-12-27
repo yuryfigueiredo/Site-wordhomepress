@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:23:49.025Z",
+  "updated": "2026-12-27T01:23:52.813Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -6563,6 +6563,44 @@
           "pts": 1,
           "max": 1,
           "why": "Argues that tentative exomoon detections matter less as instant trophies than as stress tests of faint-signal verification."
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-27"
+    },
+    "surrogate-model-screens-co2-storage-scenarios": {
+      "score": 6.4,
+      "note": "6.4/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 1.5,
+          "max": 1.5,
+          "why": "fonte mais recente há 1 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 20% com ai-decipher-ancient-babylonian-astronomical-diaries"
+        },
+        "craft": {
+          "pts": 1.6,
+          "max": 2,
+          "why": "ritmo e léxico medidos (80%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Argues that fast screening models belong at the front of subsurface workflows to filter poor sites, never as replacements for full-physics s"
         }
       },
       "source": "auto",

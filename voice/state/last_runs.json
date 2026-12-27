@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-27T01:23:50.875Z",
+  "updated": "2026-12-27T01:23:54.845Z",
   "runs": {
     "analyst": {
-      "id": "first-exomoons-spotted-free-floating-planet",
+      "id": "surrogate-model-screens-co2-storage-scenarios",
       "date": "2026-12-27",
-      "opening_move": "correction",
-      "ending_move": "admitted_limit",
-      "title_pattern": "possible first exomoon detection",
+      "opening_move": "document",
+      "ending_move": "consequence",
+      "title_pattern": "fast screening model evaluates",
       "humor_lines": 0
     },
     "lab": {

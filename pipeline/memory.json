@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:23:50.879Z",
+  "updated": "2026-12-27T01:23:54.850Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1335,14 +1335,14 @@
       "outcome": "publicada",
       "at": "2026-12-27T01:23:50.879Z",
       "id": "first-exomoons-spotted-free-floating-planet"
+    },
+    "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html": {
+      "outcome": "publicada",
+      "at": "2026-12-27T01:23:54.849Z",
+      "id": "surrogate-model-screens-co2-storage-scenarios"
     }
   },
   "publishes": [
-    {
-      "id": "cyber-monday-cuts-prices-not-exit-pupil-width",
-      "at": "2026-12-04T05:36:05.863Z",
-      "score": 6.8
-    },
     {
       "id": "electron-microscopy-hard-limit-moves-to-the-sample",
       "at": "2026-12-04T09:27:53.695Z",
@@ -1669,6 +1669,12 @@
     {
       "id": "first-exomoons-spotted-free-floating-planet",
       "at": "2026-12-27T01:23:50.879Z",
+      "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "surrogate-model-screens-co2-storage-scenarios",
+      "at": "2026-12-27T01:23:54.849Z",
       "score": 6.4,
       "forcada": true
     }
