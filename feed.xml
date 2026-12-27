@@ -8,6 +8,14 @@
     <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Possible First Exomoon Detection Highlights How Hard Small Worlds Are to Confirm</title>
+      <link>https://www.homeworldpress.com/article.html?id=first-exomoons-spotted-free-floating-planet</link>
+      <description>A December 26 Ars Technica summary reports that astronomers may have spotted the first exomoons, while noting uncertainty over whether the host planet orbits a star.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=first-exomoons-spotted-free-floating-planet</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Laser Color Alone Redirects Electrons Escaping From a Single Molecule</title>
       <link>https://www.homeworldpress.com/article.html?id=laser-color-redirects-electrons-single-molecule</link>
       <description>A December 26 Phys.org summary reports that researchers led by Hirofumi Yanagisawa steered electrons from a single molecule by changing light color without moving the beam.</description>
@@ -77,14 +85,6 @@
       <description>A December 24 Space.com report summary details how NASA and CSA astronauts began replacing a failed coolant pump before hitting stubborn hardware outside the station.</description>
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=iss-christmas-eve-spacewalk-stuck-fluid-line</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Unredacted Lawsuit Filing Exposes How Platforms Weigh AI Answers Against Publishers</title>
-      <link>https://www.homeworldpress.com/article.html?id=meta-ai-answers-publisher-traffic-lawsuit</link>
-      <description>A December 24 Verge report summary notes internal Meta messages discussing how AI answers could pull readers away from the websites training those models.</description>
-      <category>culture</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=meta-ai-answers-publisher-traffic-lawsuit</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

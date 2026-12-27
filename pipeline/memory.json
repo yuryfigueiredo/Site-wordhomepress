@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:23:29.080Z",
+  "updated": "2026-12-27T01:23:50.879Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1330,14 +1330,14 @@
       "outcome": "publicada",
       "at": "2026-12-27T01:23:29.080Z",
       "id": "laser-color-redirects-electrons-single-molecule"
+    },
+    "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons": {
+      "outcome": "publicada",
+      "at": "2026-12-27T01:23:50.879Z",
+      "id": "first-exomoons-spotted-free-floating-planet"
     }
   },
   "publishes": [
-    {
-      "id": "vanishing-sea-ice-endangers-unname-antartic-isopods",
-      "at": "2026-12-03T21:33:00.642Z",
-      "score": 6.8
-    },
     {
       "id": "cyber-monday-cuts-prices-not-exit-pupil-width",
       "at": "2026-12-04T05:36:05.863Z",
@@ -1663,6 +1663,12 @@
     {
       "id": "laser-color-redirects-electrons-single-molecule",
       "at": "2026-12-27T01:23:29.080Z",
+      "score": 6.4,
+      "forcada": true
+    },
+    {
+      "id": "first-exomoons-spotted-free-floating-planet",
+      "at": "2026-12-27T01:23:50.879Z",
       "score": 6.4,
       "forcada": true
     }

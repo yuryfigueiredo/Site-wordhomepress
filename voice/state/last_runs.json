@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-27T01:23:29.077Z",
+  "updated": "2026-12-27T01:23:50.875Z",
   "runs": {
     "analyst": {
-      "id": "laser-color-redirects-electrons-single-molecule",
+      "id": "first-exomoons-spotted-free-floating-planet",
       "date": "2026-12-27",
-      "opening_move": "object",
-      "ending_move": "flat_statement",
-      "title_pattern": "laser color alone redirects",
+      "opening_move": "correction",
+      "ending_move": "admitted_limit",
+      "title_pattern": "possible first exomoon detection",
       "humor_lines": 0
     },
     "lab": {
