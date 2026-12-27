@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:37:36.299Z",
+  "updated": "2026-12-27T01:23:25.341Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1320,14 +1320,14 @@
       "outcome": "publicada",
       "at": "2026-12-25T21:37:36.298Z",
       "id": "dune-sandworm-burrowing-probe-underground-exploration"
+    },
+    "https://www.theguardian.com/stage/2026/aug/14/tatsuya-fujiwara-philippe-decoufle-haruki-murakami-hard-boiled-wonderland-and-the-end-of-the-world": {
+      "outcome": "publicada",
+      "at": "2026-12-27T01:23:25.341Z",
+      "id": "murakami-hard-boiled-wonderland-stage-adaptation"
     }
   },
   "publishes": [
-    {
-      "id": "almanacs-compress-a-solar-mission-into-one-date",
-      "at": "2026-12-03T13:28:20.628Z",
-      "score": 6.8
-    },
     {
       "id": "luna-26-orbit-and-landing-are-different-problems",
       "at": "2026-12-03T17:27:53.426Z",
@@ -1654,6 +1654,11 @@
       "at": "2026-12-25T21:37:36.298Z",
       "score": 6.4,
       "forcada": true
+    },
+    {
+      "id": "murakami-hard-boiled-wonderland-stage-adaptation",
+      "at": "2026-12-27T01:23:25.341Z",
+      "score": 5.2
     }
   ]
 }

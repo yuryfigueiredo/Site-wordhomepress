@@ -1,5 +1,5 @@
 {
-  "currentCoverId": "kobo-libra-colour-discount-screen-tradeoff",
+  "currentCoverId": "nasa-terra-climate-record-continuity-risk",
   "changes": [
     {
       "at": "2026-12-16T02:23:38.922Z",
@@ -96,6 +96,14 @@
       "id": "kobo-libra-colour-discount-screen-tradeoff",
       "tipo": "do dia",
       "era": "curiosity-rover-longest-mars-surface-record"
+    },
+    {
+      "at": "2026-12-27T01:23:23.637Z",
+      "dia": "2026-12-26",
+      "rodada": "2026-12-26T20:23",
+      "id": "nasa-terra-climate-record-continuity-risk",
+      "tipo": "rotacionada",
+      "era": "kobo-libra-colour-discount-screen-tradeoff"
     }
   ],
   "capaVistas": [

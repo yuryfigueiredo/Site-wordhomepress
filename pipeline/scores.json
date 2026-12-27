@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:37:34.224Z",
+  "updated": "2026-12-27T01:23:23.533Z",
   "scores": {
     "brandon-sanderson-sci-fi-publishing-empire-2026": {
       "score": 7,
@@ -6453,6 +6453,44 @@
       },
       "source": "auto",
       "date": "2026-12-25"
+    },
+    "murakami-hard-boiled-wonderland-stage-adaptation": {
+      "score": 5.2,
+      "note": "5.2/10 — analysis_only −0,5; ponto fraco: commercial (sem produto nem caixa de afiliado)",
+      "breakdown": {
+        "evidence": {
+          "pts": 0.8,
+          "max": 2.5,
+          "why": "1 fonte(s), 1 domínio(s), 0 primária(s)"
+        },
+        "timeliness": {
+          "pts": 0.3,
+          "max": 1.5,
+          "why": "fonte mais recente há 135 dia(s)"
+        },
+        "novelty": {
+          "pts": 2,
+          "max": 2,
+          "why": "sobrepõe 20% com legend-of-zelda-live-action-trailer-test"
+        },
+        "craft": {
+          "pts": 1.6,
+          "max": 2,
+          "why": "ritmo e léxico medidos (80%)"
+        },
+        "commercial": {
+          "pts": 0,
+          "max": 1,
+          "why": "sem produto nem caixa de afiliado"
+        },
+        "judgment": {
+          "pts": 1,
+          "max": 1,
+          "why": "Argues that staging cryptic speculative fiction succeeds only through physical choreography and restraint rather than spoken exposition."
+        }
+      },
+      "source": "auto",
+      "date": "2026-12-27"
     }
   }
 }

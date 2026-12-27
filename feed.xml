@@ -5,8 +5,16 @@
     <link>https://www.homeworldpress.com/</link>
     <description>Independent editorial coverage of sci-fi literature, technology, space science, and tested buyer's guides.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Stage Adaptation Tests How Murakami's Split-World Novel Translates to Live Theater</title>
+      <link>https://www.homeworldpress.com/article.html?id=murakami-hard-boiled-wonderland-stage-adaptation</link>
+      <description>A Guardian feature summary follows a Japanese company touring a stage adaptation of Hard-Boiled Wonderland and the End of the World.</description>
+      <category>culture</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=murakami-hard-boiled-wonderland-stage-adaptation</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Dune Sandworm Mechanics Inspire Self-Burrowing Probes for Underground Exploration</title>
       <link>https://www.homeworldpress.com/article.html?id=dune-sandworm-burrowing-probe-underground-exploration</link>
@@ -77,14 +85,6 @@
       <description>A December 24 Ars Technica essay summary celebrates modest DIY gadgets and custom firmware while raising real questions about maintenance time.</description>
       <category>tech</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=diy-hardware-custom-firmware-2026</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dune Part Three Shows Why Loose Film Adaptations Beat Literal Book Checklists</title>
-      <link>https://www.homeworldpress.com/article.html?id=dune-part-three-messiah-adaptation-changes</link>
-      <description>A December 24 Space.com comparison of Dune: Part Three and Dune: Messiah raises the classic tension between agility on screen and fidelity on the page.</description>
-      <category>culture</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=dune-part-three-messiah-adaptation-changes</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

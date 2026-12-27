@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "murakami-hard-boiled-wonderland-stage-adaptation"
+        }
+      ],
+      "destination": "/a-murakami-hard-boiled-wonderland-stage-adaptation.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "dune-sandworm-burrowing-probe-underground-exploration"
         }
       ],
