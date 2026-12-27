@@ -109,3 +109,13 @@
 - **peça 3/5** — anthropic-opted-out-claude-traces-rl-environments · nota 6.4 · check verde na tentativa 4 · commit publish: 08fc440 (--force-cadence)
 - **peça 4/5** — planet-x2-twice-earth-mass-beyond-neptune · nota 6 · check verde na tentativa 4 · commit publish: faf0a98 (--force-cadence)
 - **peça 5/5** — dune-sandworm-burrowing-probe-underground-exploration · nota 6.4 · check verde na tentativa 5 · commit publish: ff352d1 (--force-cadence)
+
+# Turno manual — 2026-12-26 22:25 BRT / 2026-12-27 01:25 UTC (lote +5; peças 2–5 com --force-cadence autorizado pelo dono)
+
+- **coleta** — fila: 25 pautas acumuladas (11/12 feeds ok)
+- **manutenção** — errors 0 | warnings 29
+- **peça 1/5** — murakami-hard-boiled-wonderland-stage-adaptation · nota 5.2 · check verde na tentativa 3 · commit publish: 177ef26
+- **peça 2/5** — first-exomoons-spotted-free-floating-planet · nota 6.4 · check verde na tentativa 3 · commit publish: fc8006d (--force-cadence)
+- **peça 3/5** — iss-second-spacewalk-replace-cooling-pump · nota 5.9 · check verde na tentativa 5 · commit publish: 7ea1a1a (--force-cadence)
+- **peça 4/5** — laser-color-redirects-electrons-single-molecule · nota 6.4 · check verde na tentativa 3 · commit publish: 78c480f (--force-cadence)
+- **peça 5/5** — surrogate-model-screens-co2-storage-scenarios · nota 6.4 · check verde na tentativa 4 · commit publish: b574cda (--force-cadence)
