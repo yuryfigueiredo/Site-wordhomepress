@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-27T01:23:54.845Z",
+  "updated": "2026-12-27T01:24:08.505Z",
   "runs": {
     "analyst": {
-      "id": "surrogate-model-screens-co2-storage-scenarios",
+      "id": "iss-second-spacewalk-replace-cooling-pump",
       "date": "2026-12-27",
-      "opening_move": "document",
-      "ending_move": "consequence",
-      "title_pattern": "fast screening model evaluates",
+      "opening_move": "dated_fact",
+      "ending_move": "small_observation",
+      "title_pattern": "astronauts prepare second spacewalk",
       "humor_lines": 0
     },
     "lab": {

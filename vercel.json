@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "iss-second-spacewalk-replace-cooling-pump"
+        }
+      ],
+      "destination": "/a-iss-second-spacewalk-replace-cooling-pump.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "surrogate-model-screens-co2-storage-scenarios"
         }
       ],

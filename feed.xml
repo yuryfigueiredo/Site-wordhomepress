@@ -8,6 +8,14 @@
     <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.homeworldpress.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Astronauts Prepare Second Spacewalk to Finish Replacing Failed ISS Cooling Pump</title>
+      <link>https://www.homeworldpress.com/article.html?id=iss-second-spacewalk-replace-cooling-pump</link>
+      <description>A December 26 Phys.org summary reports that two International Space Station astronauts will exit the airlock Sunday to continue replacing a failed cooling pump.</description>
+      <category>science</category>
+      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=iss-second-spacewalk-replace-cooling-pump</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Fast Screening Model Evaluates Underground Carbon Storage Before Full Physics Runs</title>
       <link>https://www.homeworldpress.com/article.html?id=surrogate-model-screens-co2-storage-scenarios</link>
       <description>A December 26 Phys.org summary reports a faster model that screens geological CO2 storage scenarios by tracking mobile, dissolved, and trapped carbon.</description>
@@ -78,14 +86,6 @@
       <category>science</category>
       <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=hubble-star-magnetic-field-siphoning-planet-atmosphere</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>BepiColombo Deploys Separate Orbiters at Mercury After Years of Patient Navigation</title>
-      <link>https://www.homeworldpress.com/article.html?id=bepicolombo-spacecraft-mercury-orbit-milestone</link>
-      <description>A December 10 ScienceDaily summary reports that BepiColombo separated two independent spacecraft into Mercury orbit, trading quick headlines for sustained inner-planet science.</description>
-      <category>science</category>
-      <guid isPermaLink="false">https://www.homeworldpress.com/article.html?id=bepicolombo-spacecraft-mercury-orbit-milestone</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
