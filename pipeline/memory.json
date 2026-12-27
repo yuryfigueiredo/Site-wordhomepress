@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:23:25.341Z",
+  "updated": "2026-12-27T01:23:29.080Z",
   "leads": {
     "https://www.sciencedaily.com/releases/2026/10/261007042108.htm": {
       "outcome": "publicada",
@@ -1325,14 +1325,14 @@
       "outcome": "publicada",
       "at": "2026-12-27T01:23:25.341Z",
       "id": "murakami-hard-boiled-wonderland-stage-adaptation"
+    },
+    "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html": {
+      "outcome": "publicada",
+      "at": "2026-12-27T01:23:29.080Z",
+      "id": "laser-color-redirects-electrons-single-molecule"
     }
   },
   "publishes": [
-    {
-      "id": "luna-26-orbit-and-landing-are-different-problems",
-      "at": "2026-12-03T17:27:53.426Z",
-      "score": 6.8
-    },
     {
       "id": "vanishing-sea-ice-endangers-unname-antartic-isopods",
       "at": "2026-12-03T21:33:00.642Z",
@@ -1659,6 +1659,12 @@
       "id": "murakami-hard-boiled-wonderland-stage-adaptation",
       "at": "2026-12-27T01:23:25.341Z",
       "score": 5.2
+    },
+    {
+      "id": "laser-color-redirects-electrons-single-molecule",
+      "at": "2026-12-27T01:23:29.080Z",
+      "score": 6.4,
+      "forcada": true
     }
   ]
 }

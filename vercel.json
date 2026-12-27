@@ -11,6 +11,17 @@
         {
           "type": "query",
           "key": "id",
+          "value": "laser-color-redirects-electrons-single-molecule"
+        }
+      ],
+      "destination": "/a-laser-color-redirects-electrons-single-molecule.html"
+    },
+    {
+      "source": "/article.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
           "value": "murakami-hard-boiled-wonderland-stage-adaptation"
         }
       ],

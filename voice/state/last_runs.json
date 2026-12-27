@@ -1,14 +1,14 @@
 {
   "_comment": "Memória anti-repetição do pipeline. Uma entrada por registro, sobrescrita após cada publicação. O chamador lê antes de montar o briefing e proíbe a abertura e o fecho registrados.",
   "version": 1,
-  "updated": "2026-12-27T01:23:25.338Z",
+  "updated": "2026-12-27T01:23:29.077Z",
   "runs": {
     "analyst": {
-      "id": "murakami-hard-boiled-wonderland-stage-adaptation",
+      "id": "laser-color-redirects-electrons-single-molecule",
       "date": "2026-12-27",
-      "opening_move": "scene",
-      "ending_move": "consequence",
-      "title_pattern": "stage adaptation tests how",
+      "opening_move": "object",
+      "ending_move": "flat_statement",
+      "title_pattern": "laser color alone redirects",
       "humor_lines": 0
     },
     "lab": {
