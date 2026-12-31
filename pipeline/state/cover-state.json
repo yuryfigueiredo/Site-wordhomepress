@@ -1,14 +1,6 @@
 {
-  "currentCoverId": "nasa-terra-climate-record-continuity-risk",
+  "currentCoverId": "small-near-earth-asteroids-fast-spin-limit",
   "changes": [
-    {
-      "at": "2026-12-16T02:23:38.922Z",
-      "dia": "2026-12-15",
-      "rodada": "2026-12-15T20:23",
-      "id": "europa-clipper-earth-images-cruise-calibration",
-      "tipo": "rotacionada",
-      "era": "webb-exomoon-claim-transit-timing-test"
-    },
     {
       "at": "2026-12-18T15:54:02.989Z",
       "dia": "2026-12-18",
@@ -104,6 +96,14 @@
       "id": "nasa-terra-climate-record-continuity-risk",
       "tipo": "rotacionada",
       "era": "kobo-libra-colour-discount-screen-tradeoff"
+    },
+    {
+      "at": "2026-12-31T04:12:27.331Z",
+      "dia": "2026-12-30",
+      "rodada": "2026-12-30T20:23",
+      "id": "small-near-earth-asteroids-fast-spin-limit",
+      "tipo": "rotacionada",
+      "era": "nasa-terra-climate-record-continuity-risk"
     }
   ],
   "capaVistas": [
